@@ -5,7 +5,12 @@ format:
     code-tools: false
 ---
 
-This kit gives Week 8, A3, and A4 a small future-facing weather artifact.
+::: {.callout-warning}
+## Not used in Spring 2027
+In 11 of these 12 windows the daily temperature swing is identical every day, which real weather never is. Use the [Hong Kong Climate Summary](../hong-kong-climate/README.md) and [Same Room, Two Climates](../same-room-two-climates/README.md) instead.
+:::
+
+This kit gave Week 8, A3, and A4 a small future-facing weather artifact.
 
 It does not ask students to become climate modelers. It gives them hourly weather windows they can inspect, plot, threshold, and compare.
 

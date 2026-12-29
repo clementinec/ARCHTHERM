@@ -6,21 +6,26 @@
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-html.min.css" rel="stylesheet" data-mode="light">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.4.544">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.10.19">
 
-  <title>ARCH7XXX: Thermal Fields in Architecture - Week 7 - EnergyPlus As Exposure-State Generator</title>
+  <title>ARCHTHERM: Thermal Fields in Architecture – Session 7 - What The Envelope Lets Through</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
   <link rel="stylesheet" href="../site_libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="../site_libs/revealjs/dist/reveal.css">
   <style>
-    code{white-space: pre-wrap;}
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -29,209 +34,11 @@
       vertical-align: middle;
     }
   </style>
-  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto.css">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-c5b26fa554f65ef0d5657ecaf0c669f7.css">
   <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
-  <style type="text/css">
-
-  .callout {
-    margin-top: 1em;
-    margin-bottom: 1em;  
-    border-radius: .25rem;
-  }
-
-  .callout.callout-style-simple { 
-    padding: 0em 0.5em;
-    border-left: solid #acacac .3rem;
-    border-right: solid 1px silver;
-    border-top: solid 1px silver;
-    border-bottom: solid 1px silver;
-    display: flex;
-  }
-
-  .callout.callout-style-default {
-    border-left: solid #acacac .3rem;
-    border-right: solid 1px silver;
-    border-top: solid 1px silver;
-    border-bottom: solid 1px silver;
-  }
-
-  .callout .callout-body-container {
-    flex-grow: 1;
-  }
-
-  .callout.callout-style-simple .callout-body {
-    font-size: 1rem;
-    font-weight: 400;
-  }
-
-  .callout.callout-style-default .callout-body {
-    font-size: 0.9rem;
-    font-weight: 400;
-  }
-
-  .callout.callout-titled.callout-style-simple .callout-body {
-    margin-top: 0.2em;
-  }
-
-  .callout:not(.callout-titled) .callout-body {
-      display: flex;
-  }
-
-  .callout:not(.no-icon).callout-titled.callout-style-simple .callout-content {
-    padding-left: 1.6em;
-  }
-
-  .callout.callout-titled .callout-header {
-    padding-top: 0.2em;
-    margin-bottom: -0.2em;
-  }
-
-  .callout.callout-titled .callout-title  p {
-    margin-top: 0.5em;
-    margin-bottom: 0.5em;
-  }
-    
-  .callout.callout-titled.callout-style-simple .callout-content  p {
-    margin-top: 0;
-  }
-
-  .callout.callout-titled.callout-style-default .callout-content  p {
-    margin-top: 0.7em;
-  }
-
-  .callout.callout-style-simple div.callout-title {
-    border-bottom: none;
-    font-size: .9rem;
-    font-weight: 600;
-    opacity: 75%;
-  }
-
-  .callout.callout-style-default  div.callout-title {
-    border-bottom: none;
-    font-weight: 600;
-    opacity: 85%;
-    font-size: 0.9rem;
-    padding-left: 0.5em;
-    padding-right: 0.5em;
-  }
-
-  .callout.callout-style-default div.callout-content {
-    padding-left: 0.5em;
-    padding-right: 0.5em;
-  }
-
-  .callout.callout-style-simple .callout-icon::before {
-    height: 1rem;
-    width: 1rem;
-    display: inline-block;
-    content: "";
-    background-repeat: no-repeat;
-    background-size: 1rem 1rem;
-  }
-
-  .callout.callout-style-default .callout-icon::before {
-    height: 0.9rem;
-    width: 0.9rem;
-    display: inline-block;
-    content: "";
-    background-repeat: no-repeat;
-    background-size: 0.9rem 0.9rem;
-  }
-
-  .callout-title {
-    display: flex
-  }
-    
-  .callout-icon::before {
-    margin-top: 1rem;
-    padding-right: .5rem;
-  }
-
-  .callout.no-icon::before {
-    display: none !important;
-  }
-
-  .callout.callout-titled .callout-body > .callout-content > :last-child {
-    padding-bottom: 0.5rem;
-    margin-bottom: 0;
-  }
-
-  .callout.callout-titled .callout-icon::before {
-    margin-top: .5rem;
-    padding-right: .5rem;
-  }
-
-  .callout:not(.callout-titled) .callout-icon::before {
-    margin-top: 1rem;
-    padding-right: .5rem;
-  }
-
-  /* Callout Types */
-
-  div.callout-note {
-    border-left-color: #4582ec !important;
-  }
-
-  div.callout-note .callout-icon::before {
-    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAIKADAAQAAAABAAAAIAAAAACshmLzAAAEU0lEQVRYCcVXTWhcVRQ+586kSUMMxkyaElstCto2SIhitS5Ek8xUKV2poatCcVHtUlFQk8mbaaziwpWgglJwVaquitBOfhQXFlqlzSJpFSpIYyXNjBNiTCck7x2/8/LeNDOZxDuEkgOXe++553zfefee+/OYLOXFk3+1LLrRdiO81yNqZ6K9cG0P3MeFaMIQjXssE8Z1JzLO9ls20MBZX7oG8w9GxB0goaPrW5aNMp1yOZIa7Wv6o2ykpLtmAPs/vrG14Z+6d4jpbSKuhdcSyq9wGMPXjonwmESXrriLzFGOdDBLB8Y6MNYBu0dRokSygMA/mrun8MGFN3behm6VVAwg4WR3i6FvYK1T7MHo9BK7ydH+1uurECoouk5MPRyVSBrBHMYwVobG2aOXM07sWrn5qgB60rc6mcwIDJtQrnrEr44kmy+UO9r0u9O5/YbkS9juQckLed3DyW2XV/qWBBB3ptvI8EUY3I9p/67OW+g967TNr3Sotn3IuVlfMLVnsBwH4fsnebJvyGm5GeIUA3jljERmrv49SizPYuq+z7c2H/jlGC+Ghhupn/hcapqmcudB9jwJ/3jvnvu6vu5lVzF1fXyZuZZ7U8nRmVzytvT+H3kilYvH09mLWrQdwFSsFEsxFVs5fK7A0g8gMZjbif4ACpKbjv7gNGaD8bUrlk8x+KRflttr22JEMRUbTUwwDQScyzPgedQHZT0xnx7ujw2jfVfExwYHwOsDTjLdJ2ebmeQIlJ7neo41s/DrsL3kl+W2lWvAga0tR3zueGr6GL78M3ifH0rGXrBC2aAR8uYcIA5gwV8zIE8onoh8u0Fca/ciF7j1uOzEnqcIm59sEXoGc0+z6+H45V1CvAvHcD7THztu669cnp+L0okAeIc6zjbM/24LgGM1gZk7jnRu1aQWoU9sfUOuhrmtaPIO3YY1KLLWZaEO5TKUbMY5zx8W9UJ6elpLwKXbsaZ4EFl7B4bMtDv0iRipKoDQT2sNQI9b1utXFdYisi+wzZ/ri/1m7QfDgEuvgUUEIJPq3DhX/5DWNqIXDOweC2wvIR90Oq3lDpdMIgD2r0dXvGdsEW5H6x6HLRJYU7C69VefO1x8Gde1ZFSJLfWS1jbCnhtOPxmpfv2LXOA2Xk2tvnwKKPFuZ/oRmwBwqRQDcKNeVQkYcOjtWVBuM/JuYw5b6isojIkYxyYAFn5K7ZBF10fea52y8QltAg6jnMqNHFBmGkQ1j+U43HMi2xMar1Nv0zGsf1s8nUsmUtPOOrbFIR8bHFDMB5zL13Gmr/kGlCkUzedTzzmzsaJXhYawnA3UmARpiYj5ooJZiUoxFRtK3X6pgNPv+IZVPcnwbOl6f+aBaO1CNvPW9n9LmCp01nuSaTRF2YxHqZ8DYQT6WsXT+RD6eUztwYLZ8rM+rcPxamv1VQzFUkzFXvkiVrySGQgJNvXHJAxiU3/NwiC03rSf05VBaPtu/Z7/B8Yn/w7eguloAAAAAElFTkSuQmCC');
-  }
-
-  div.callout-note.callout-style-default .callout-title {
-    background-color: #dae6fb
-  }
-
-  div.callout-important {
-    border-left-color: #d9534f !important;
-  }
-
-  div.callout-important .callout-icon::before {
-    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAIKADAAQAAAABAAAAIAAAAACshmLzAAAEKklEQVRYCcVXTWhcVRS+575MJym48A+hSRFr00ySRQhURRfd2HYjk2SSTokuBCkU2o0LoSKKraKIBTcuFCoidGFD08nkBzdREbpQ1EDNIv8qSGMFUboImMSZd4/f9zJv8ibJMC8xJQfO3HPPPef7zrvvvnvviIkpC9nsw0UttFunbUhpFzFtarSd6WJkStVMw5xyVqYTvkwfzuf/5FgtkVoB0729j1rjXwThS7Vio+Mo6DNnvLfahoZ+i/o32lULuJ3NNiz7q6+pyAUkJaFF6JwaM2lUJlV0MlnQn5aTRbEu0SEqHUa0A4AdiGuB1kFXRfVyg5d87+Dg4DL6m2TLAub60ilj7A1Ec4odSAc8X95sHh7+ZRPCFo6Fnp7HfU/fBng/hi10CjCnWnJjsxvDNxWw0NfV6Rv5GgP3I3jGWXumdTD/3cbEOP2ZbOZp69yniG3FQ9z1jD7bnBu9Fc2tKGC2q+uAJOQHBDRiZX1x36o7fWBs7J9ownbtO+n0/qWkvW7UPIfc37WgT6ZGR++EOJyeQDSb9UB+DZ1G6DdLDzyS+b/kBCYGsYgJbSQHuThGKRcw5xdeQf8YdNHsc6ePXrlSYMBuSIAFTGAtQo+VuALo4BX83N190NWZWbynBjhOHsmNfFWLeL6v+ynsA58zDvvAC8j5PkbOcXCMg2PZFk3q8MjI7WAG/Dp9AwP7jdGBOOQkAvlFUB+irtm16I1Zw9YBcpGTGXYmk3kQIC/Cds55l+iMI3jqhjAuaoe+am2Jw5GT3Nbz3CkE12NavmzN5+erJW7046n/CH1RO/RVa8lBLozXk9uqykkGAyRXLWlLv5jyp4RFsG5vGVzpDLnIjTWgnRy2Rr+tDKvRc7Y8AyZq10jj8DqXdnIRNtFZb+t/ZRtXcDiVnzpqx8mPcDWxgARUqx0W1QB9MeUZiNrV4qP+Ehc+BpNgATsTX8ozYKL2NtFYAHc84fG7ndxUPr+AR/iQSns7uSUufAymwDOb2+NjK27lEFocm/EE2WpyIy/Hi66MWuMKJn8RvxIcj87IM5Vh9663ziW36kR0HNenXuxmfaD8JC7tfKbrhFr7LiZCrMjrzTeGx+PmkosrkNzW94ObzwocJ7A1HokLolY+AvkTiD/q1H0cN48c5EL8Crkttsa/AXQVDmutfyku0E7jShx49XqV3MFK8IryDhYVbj7Sj2P2eBxwcXoe8T8idsKKPRcnZw1b+slFTubwUwhktrfnAt7J++jwQtLZcm3sr9LQrjRzz6cfMv9aLvgmnAGvpoaGLxM4mAEaLV7iAzQ3oU0IvD5x9ix3yF2RAAuYAOO2f7PEFWCXZ4C9Pb2UsgDeVnFSpbFK7/IWu7TPTvBqzbGdCHOJQSxiEjt6IyZmxQyEJHv6xyQsYk//moVFsN2zP6fRImjfq7/n/wFDguUQFNEwugAAAABJRU5ErkJggg==');
-  }
-
-  div.callout-important.callout-style-default .callout-title {
-    background-color: #f7dddc
-  }
-
-  div.callout-warning {
-    border-left-color: #f0ad4e !important;
-  }
-
-  div.callout-warning .callout-icon::before {
-    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAIKADAAQAAAABAAAAIAAAAACshmLzAAAETklEQVRYCeVWW2gcVRg+58yaTUnizqbipZeX4uWhBEniBaoUX1Ioze52t7sRq6APio9V9MEaoWlVsFasRq0gltaAPuxms8lu0gcviE/FFOstVbSIxgcv6SU7EZqmdc7v9+9mJtNks51NTUH84ed889/PP+cmxP+d5FIbMJmNbpREu4WUkiTtCicKny0l1pIKmBzovF2S+hIJHX8iEu3hZJ5lNZGqyRrGSIQpq15AzF28jgpeY6yk6GVdrfFqdrD6Iw+QlB8g0YS2g7dyQmXM/IDhBhT0UCiRf59lfqmmDvzRt6kByV/m4JjtzuaujMUM2c5Z2d6JdKrRb3K2q6mA+oYVz8JnDdKPmmNthzkAk/lN63sYPgevrguc72aZX/L9C6x09GYyxBgCX4NlvyGUHOKELlm5rXeR1kchuChJt4SSwyddZRXgvwMGvYo4QSlk3/zkHD8UHxwVJA6zjZZqP8v8kK8OWLnIZtLyCAJagYC4rTGW/9Pqj92N/c+LUaAj27movwbi19tk/whRCIE7Q9vyI6yvRpftAKVTdUjOW40X3h5OXsKCdmFcx0xlLJoSuQngnrJe7Kcjm4OMq9FlC7CMmScQANuNvjfP3PjGXDBaUQmbp296S5L4DrpbrHN1T87ZVEZVCzg1FF0Ft+dKrlLukI+/c9ENo+TvlTDbYFvuKPtQ9+l052rXrgKoWkDAFnvh0wTOmYn8R5f4k/jN/fZiCM1tQx9jQQ4ANhqG4hiL0qIFTGViG9DKB7GYzgubnpofgYRwO+DFjh0Zin2m4b/97EDkXkc+f6xYAPX0KK2I/7fUQuwzuwo/L3AkcjugPNixC8cHf0FyPjWlItmLxWw4Ou9YsQCr5fijMGoD/zpdRy95HRysyXA74MWOnscpO4j2y3HAVisw85hX5+AFBRSHt4ShfLFkIMXTqyKFc46xdzQM6XbAi702a7sy04J0+feReMFKp5q9esYLCqAZYw/k14E/xcLLsFElaornTuJB0svMuJINy8xkIYuL+xPAlWRceH6+HX7THJ0djLUom46zREu7tTkxwmf/FdOZ/sh6Q8qvEAiHpm4PJ4a/doJe0gH1t+aHRgCzOvBvJedEK5OFE5jpm4AGP2a8Dxe3gGJ/pAutug9Gp6he92CsSsWBaEcxGx0FHytmIpuqGkOpldqNYQK8cSoXvd+xLxXADw0kf6UkJNFtdo5MOgaLjiQOQHcn+A6h5NuL2s0qsC2LOM75PcF3yr5STuBSAcGG+meA14K/CI21HcS4LBT6tv0QAh8Dr5l93AhZzG5ZJ4VxAqdZUEl9z7WJ4aN+svMvwHHL21UKTd1mqvChH7/Za5xzXBBKrUcB0TQ+Ulgkfbi/H/YT5EptrGzsEK7tR1B7ln9BBwckYfMiuSqklSznIuoIIOM42MQO+QnduCoFCI0bpkzjCjddHPN/F+2Yu+sd9bKNpVwHhbS3LluK/0zgfwD0xYI5dXuzlQAAAABJRU5ErkJggg==');
-  }
-
-  div.callout-warning.callout-style-default .callout-title {
-    background-color: #fcefdc
-  }
-
-  div.callout-tip {
-    border-left-color: #02b875 !important;
-  }
-
-  div.callout-tip .callout-icon::before {
-    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAIKADAAQAAAABAAAAIAAAAACshmLzAAADr0lEQVRYCe1XTWgTQRj9ZjZV8a9SPIkKgj8I1bMHsUWrqYLVg4Ue6v9BwZOxSYsIerFao7UiUryIqJcqgtpimhbBXoSCVxUFe9CTiogUrUp2Pt+3aUI2u5vdNh4dmMzOzHvvezuz8xNFM0mjnbXaNu1MvFWRXkXEyE6aYOYJpdW4IXuA4r0fo8qqSMDBU0v1HJUgVieAXxzCsdE/YJTdFcVIZQNMyhruOMJKXYFoLfIfIvVIMWdsrd+Rpd86ZmyzzjJmLStqRn0v8lzkb4rVIXvnpScOJuAn2ACC65FkPzEdEy4TPWRLJ2h7z4cArXzzaOdKlbOvKKX25Wl00jSnrwVxAg3o4dRxhO13RBSdNvH0xSARv3adTXbBdTf64IWO2vH0LT+cv4GR1DJt+DUItaQogeBX/chhbTBxEiZ6gftlDNXTrvT7co4ub5A6gp9HIcHvzTa46OS5fBeP87Qm0fQkr4FsYgVQ7Qg+ZayaDg9jhg1GkWj8RG6lkeSacrrHgDaxdoBiZPg+NXV/KifMuB6//JmYH4CntVEHy/keA6x4h4CU5oFy8GzrBS18cLJMXcljAKB6INjWsRcuZBWVaS3GDrqB7rdapVIeA+isQ57Eev9eCqzqOa81CY05VLd6SamW2wA2H3SiTbnbSxmzfp7WtKZkqy4mdyAlGx7ennghYf8voqp9cLSgKdqNfa6RdRsAAkPwRuJZNbpByn+RrJi1RXTwdi8RQF6ymDwGMAtZ6TVE+4uoKh+MYkcLsT0Hk8eAienbiGdjJHZTpmNjlbFJNKDVAp2fJlYju6IreQxQ08UJDNYdoLSl6AadO+fFuCQqVMB1NJwPm69T04Wv5WhfcWyfXQB+wXRs1pt+nCknRa0LVzSA/2B+a9+zQJadb7IyyV24YAxKp2Jqs3emZTuNnKxsah+uabKbMk7CbTgJx/zIgQYErIeTKRQ9yD9wxVof5YolPHqaWo7TD6tJlh7jQnK5z2n3+fGdggIOx2kaa2YI9QWarc5Ce1ipNWMKeSG4DysFF52KBmTNMmn5HqCFkwy34rDg05gDwgH3bBi+sgFhN/e8QvRn8kbamCOhgrZ9GJhFDgfcMHzFb6BAtjKpFhzTjwv1KCVuxHvCbsSiEz4CANnj84cwHdFXAbAOJ4LTSAawGWFn5tDhLMYz6nWeU2wJfIhmIJBefcd/A5FWQWGgrWzyORZ3Q6HuV+Jf0Bj+BTX69fm1zWgK7By1YTXchFDORywnfQ7GpzOo6S+qECrsx2ifVQAAAABJRU5ErkJggg==');
-  }
-
-  div.callout-tip.callout-style-default .callout-title {
-    background-color: #ccf1e3
-  }
-
-  div.callout-caution {
-    border-left-color: #fd7e14 !important;
-  }
-
-  div.callout-caution .callout-icon::before {
-    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAIKADAAQAAAABAAAAIAAAAACshmLzAAACV0lEQVRYCdVWzWoUQRCuqp2ICBLJXgITZL1EfQDBW/bkzUMUD7klD+ATSHBEfAIfQO+iXsWDxJsHL96EHAwhgzlkg8nBg25XWb0zIb0zs9muYYWkoKeru+vn664fBqElyZNuyh167NXJ8Ut8McjbmEraKHkd7uAnAFku+VWdb3reSmRV8PKSLfZ0Gjn3a6Xlcq9YGb6tADjn+lUfTXtVmaZ1KwBIvFI11rRXlWlatwIAAv2asaa9mlB9wwygiDX26qaw1yYPzFXg2N1GgG0FMF8Oj+VIx7E/03lHx8UhvYyNZLN7BwSPgekXXLribw7w5/c8EF+DBK5idvDVYtEEwMeYefjjLAdEyQ3M9nfOkgnPTEkYU+sxMq0BxNR6jExrAI31H1rzvLEfRIdgcv1XEdj6QTQAS2wtstEALLG1yEZ3QhH6oDX7ExBSFEkFINXH98NTrme5IOaaA7kIfiu2L8A3qhH9zRbukdCqdsA98TdElyeMe5BI8Rs2xHRIsoTSSVFfCFCWGPn9XHb4cdobRIWABNf0add9jakDjQJpJ1bTXOJXnnRXHRf+dNL1ZV1MBRCXhMbaHqGI1JkKIL7+i8uffuP6wVQAzO7+qVEbF6NbS0LJureYcWXUUhH66nLR5rYmva+2tjRFtojkM2aD76HEGAD3tPtKM309FJg5j/K682ywcWJ3PASCcycH/22u+Bh7Aa0ehM2Fu4z0SAE81HF9RkB21c5bEn4Dzw+/qNOyXr3DCTQDMBOdhi4nAgiFDGCinIa2owCEChUwD8qzd03PG+qdW/4fDzjUMcE1ZpIAAAAASUVORK5CYII=');
-  }
-
-  div.callout-caution.callout-style-default .callout-title {
-    background-color: #ffe5d0
-  }
-
-  </style>
   <style type="text/css">
     .reveal div.sourceCode {
       margin: 0;
@@ -325,453 +132,392 @@
     <div class="slides">
 
 <section id="title-slide" class="quarto-title-block center">
-  <h1 class="title">Week 7 - EnergyPlus As Exposure-State Generator</h1>
-  <p class="subtitle">Hourly states, output variables, and model limits</p>
+  <h1 class="title">Session 7 - What The Envelope Lets Through</h1>
+  <p class="subtitle">Sun, conduction, air and moisture, and how to read a simulation</p>
 
 <div class="quarto-title-authors">
 </div>
 
 </section>
-<section id="second-half-frame" class="slide level2 center">
-<h2>Second Half Frame</h2>
-<p>By the end of Week 9, A3 should show when a thermal condition accumulates, persists, exceeds a threshold, or fails to dissipate.</p>
-<p>Week 7 adds one controlled route for producing that evidence: an inspectable hourly state log from EnergyPlus or from provided EnergyPlus outputs.</p>
+<section>
+<section id="session-7" class="title-slide slide level1 center">
+<h1>Session 7</h1>
+<p>What the envelope lets through</p>
+<p><strong>Where does the heat get in?</strong></p>
+<p><span class="tag time">Building</span> <span class="tag action">A3 in progress</span></p>
+</section>
+<section id="today" class="slide level2 center">
+<h2>Today</h2>
+<div class="progress-row">
+<div>
+<p>A1 climate brief</p>
+</div>
+<div>
+<p>A2 radiant section</p>
+</div>
+<div class="active">
+<p>A3 two climates</p>
+</div>
+<div>
+<p>A4 design move</p>
+</div>
+</div>
+<ul>
+<li>Your check-in answers, and what changes because of them</li>
+<li>The four ways heat crosses an envelope</li>
+<li>How to read an hourly simulation without believing everything it says</li>
+</ul>
+<aside class="notes">
+<p>Start with one or two concrete changes from the halfway check-in.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="first-guess" class="slide level2 activity center">
+<h2>First Guess</h2>
+<p>A top-floor room in Hong Kong. West window. Bare concrete roof. Two people, a few lights.</p>
+<p>At 3:30 pm in July, rank these from <strong>most</strong> heat to <strong>least</strong>:</p>
+<ul>
+<li>the people</li>
+<li>the sun through the window</li>
+<li>the lights and devices</li>
+</ul>
+<p>Then guess: how many people would it take to equal the window?</p>
+<p>Credit is for trying.</p>
+</section>
+<section id="the-window-wins" class="slide level2 center">
+<h2>The Window Wins</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Heat into the room, average July day, 3-4 pm</th>
+<th style="text-align: right;"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sun through 5 m² of clear west glass</td>
+<td style="text-align: right;"><strong>about 1,700 W</strong></td>
+</tr>
+<tr class="even">
+<td>Same window with an outside screen</td>
+<td style="text-align: right;">about 190 W</td>
+</tr>
+<tr class="odd">
+<td>Two people at rest</td>
+<td style="text-align: right;">about 200 W</td>
+</tr>
+</tbody>
+</table>
 <div class="key">
-<p>EnergyPlus is used here as an exposure-state generator. Not truth. Not magic. Not a software credential or design answer.</p>
+<p>One unshaded west window heats the room like seventeen people.</p>
 </div>
-<div class="artifact">
-<p>Class starter route: <a href="../starter_kits/energyplus-exposure-state/README.html">A3 EnergyPlus Exposure-State Kit</a>. Use the checked CSV if EnergyPlus is not installed; rerun the script only if the local setup is ready.</p>
-</div>
-<div class="artifact">
-<p>Calculation route: <a href="../starter_kits/temporal-degree-hours/README.html">A3 Temporal Degree-Hours Kit</a>. Use it to turn the EnergyPlus CSV, a Honeybee export, or another hourly table into failure hours and degree-hours.</p>
-</div>
-</section>
-<section id="week-6-pulse-check-response" class="slide level2 center">
-<h2>Week 6 Pulse Check Response</h2>
-<p>Start by naming one adjustment from the Week 6 pulse check:</p>
-<ul>
-<li>which concept needs more support</li>
-<li>which tool route will be supported in lab</li>
-<li>which A3 evidence requirement will stay fixed</li>
-<li>which optional extension will remain optional</li>
-</ul>
 <div class="caption">
-<p>The course standard is a defensible thermal argument, not maximum software complexity.</p>
+<p>From the course’s Hong Kong room, simulated in EnergyPlus with a 2020s sAMY typical year. The room is used in the next five sessions.</p>
 </div>
 </section>
-<section id="what-is-an-exposure-state" class="slide level2 center">
-<h2>What Is An Exposure State?</h2>
-<p>An exposure state is a time-stamped description of the thermal condition the body or zone receives.</p>
-<p><span class="math display">\[
-s_t =
-\left[
-T_{a,t},
-T_{mrt,t},
-T_{op,t},
-RH_t,
-Q_{solar,t},
-Q_{internal,t},
-Q_{HVAC,t}
-\right]
-\]</span></p>
-<p>Where:</p>
-<ul>
-<li><span class="math inline">\(T_a\)</span> is zone air temperature</li>
-<li><span class="math inline">\(T_{mrt}\)</span> is mean radiant temperature</li>
-<li><span class="math inline">\(T_{op}\)</span> is operative temperature</li>
-<li><span class="math inline">\(RH\)</span> is relative humidity</li>
-<li>the heat terms help explain why the state changed</li>
-</ul>
-</section>
-<section id="the-core-distinction" class="slide level2 key center">
-<h2>The Core Distinction</h2>
-<p>EnergyPlus does not prove that a space is comfortable.</p>
-<p>It can help you produce a structured sequence:</p>
-<ul>
-<li>hour</li>
-<li>weather boundary</li>
-<li>zone state</li>
-<li>surface and radiant condition</li>
-<li>system response, if modeled</li>
-<li>residual burden under a threshold</li>
-</ul>
-<p>That sequence becomes A3 evidence when you interpret it as build-up, lag, exceedance, or dissipation.</p>
-</section>
-<section id="minimal-model-logic" class="slide level2 center">
-<h2>Minimal Model Logic</h2>
-<p>For this course, a useful EnergyPlus model needs enough structure to explain a thermal sequence:</p>
-<ul>
-<li>weather file or design period</li>
-<li>zone geometry</li>
-<li>constructions and surface exposure</li>
-<li>window and shade assumptions</li>
-<li>internal gains and schedules</li>
-<li>ventilation, infiltration, or service state</li>
-<li>output variables at hourly resolution</li>
-</ul>
-<div class="caption">
-<p>More model detail is useful only when it changes the architectural interpretation.</p>
-</div>
-</section>
-<section id="draw-the-system-boundary" class="slide level2 center">
-<h2>Draw The System Boundary</h2>
-<p>Before interpreting any output, draw the box around the thermal system.</p>
-<table>
+<section id="four-ways-in" class="slide level2 center">
+<h2>Four Ways In</h2>
+<table class="caption-top">
 <colgroup>
 <col style="width: 33%">
 <col style="width: 33%">
 <col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Path</th>
+<th>First estimate</th>
+<th>What you can draw</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Sun through glass</strong></td>
+<td>area × sun × share let through</td>
+<td>outside shade, less glass, better glass</td>
+</tr>
+<tr class="even">
+<td><strong>Through walls and roof</strong></td>
+<td><span class="math inline">\(U \times A \times \Delta T\)</span></td>
+<td>insulation, pale finish, shade on the surface</td>
+</tr>
+<tr class="odd">
+<td><strong>With the air</strong></td>
+<td>how fast air changes × temperature difference</td>
+<td>openings, sealing, timing</td>
+</tr>
+<tr class="even">
+<td><strong>With moisture</strong></td>
+<td>humid air meeting a cold surface</td>
+<td>keep surfaces warm, let cavities dry</td>
+</tr>
+</tbody>
+</table>
+<div class="key">
+<p>Shade on the outside stops heat before it enters. A blind on the inside traps most of it in the room.</p>
+</div>
+</section>
+<section id="try-the-numbers-the-roof" class="slide level2 center">
+<h2>Try The Numbers: The Roof</h2>
+<p><span class="math display">\[
+Q = U \times A \times \Delta T
+\]</span></p>
+<p>A 30 m² roof in the sun, outside face 20 °C hotter than the room:</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Roof</th>
+<th style="text-align: right;">U-value</th>
+<th style="text-align: right;">Heat coming in</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>150 mm bare concrete</td>
+<td style="text-align: right;">3.7</td>
+<td style="text-align: right;"><strong>about 2,200 W</strong></td>
+</tr>
+<tr class="even">
+<td>with 75 mm insulation</td>
+<td style="text-align: right;">0.4</td>
+<td style="text-align: right;"><strong>about 240 W</strong></td>
+</tr>
+</tbody>
+</table>
+<div class="key">
+<p>The U-value is how easily heat passes through each square meter. Smaller is better.</p>
+</div>
+</section>
+<section id="ventilation-is-not-cooling" class="slide level2 center">
+<h2>Ventilation Is Not Cooling</h2>
+<p>Opening a window brings in fresh air.</p>
+<p>In a Hong Kong summer it can also bring in:</p>
+<ul>
+<li>heat, when it is hotter outside than in;</li>
+<li>moisture, nearly all summer;</li>
+<li>drafts near the opening;</li>
+<li>nothing at all to the person, if the air takes a shortcut.</li>
+</ul>
+<div class="key">
+<p>Fresh air, moving air and cool air are three different things. Say which one you mean.</p>
+</div>
+</section>
+<section id="moisture-stays-too" class="slide level2 center">
+<h2>Moisture Stays Too</h2>
+<p>Damp settles in corners, cupboards, cavities and porous finishes.</p>
+<div class="equation-card">
+<p>When to worry:</p>
+<div class="big-equation">
+moisture risk = source + cold surface + weak drying path + time
+</div>
+</div>
+<p>What this means:</p>
+<ul>
+<li>the room can read dry while the wardrobe grows mold;</li>
+<li>over-cooled rooms put condensation on the outside of their own walls;</li>
+<li>porous finishes soak up moisture, then hold it;</li>
+<li>still air dries slowly.</li>
+</ul>
+<div class="key">
+<p>On your section, mark where moisture gets in, and how it gets out.</p>
+</div>
+</section>
+<section id="what-a-simulation-gives-you" class="slide level2 center">
+<h2>What A Simulation Gives You</h2>
+<p>A building simulation is a very fast bookkeeper. For every hour of the year it adds up heat in and heat out, and reports:</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Column</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Outdoor air temperature</td>
+<td>from the weather file</td>
+</tr>
+<tr class="even">
+<td>Air temperature</td>
+<td>the room’s air, assumed the same everywhere</td>
+</tr>
+<tr class="odd">
+<td>Mean radiant temperature</td>
+<td>the average of the surfaces around you</td>
+</tr>
+<tr class="even">
+<td><strong>Operative temperature</strong></td>
+<td>the two combined. <strong>Use this one.</strong></td>
+</tr>
+<tr class="odd">
+<td>Relative humidity</td>
+<td>moisture, at that air temperature</td>
+</tr>
+</tbody>
+</table>
+<div class="key">
+<p>It is very good at comparing two versions of the same room. It is much less good at telling you the exact temperature.</p>
+</div>
+</section>
+<section id="say-what-is-in-the-box" class="slide level2 center">
+<h2>Say What Is In The Box</h2>
+<p>Before you trust any result, fill in this table.</p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Boundary</th>
-<th>Student must state</th>
-<th>Why it matters</th>
+<th>For the course’s Hong Kong room</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>spatial</td>
-<td>room, zone, threshold, facade edge, bench, body position</td>
-<td>defines where the claim applies</td>
+<td><strong>Space</strong></td>
+<td>one top-floor room, 5 × 6 × 3 m, west window; neighbors at the same temperature</td>
 </tr>
 <tr class="even">
-<td>temporal</td>
-<td>timestep, start/end, preheat, recovery, occupied hours</td>
-<td>defines when failure can be seen</td>
+<td><strong>Time</strong></td>
+<td>every hour of one year</td>
 </tr>
 <tr class="odd">
-<td>climate</td>
-<td>weather file, measured period, design day, future-adjusted file</td>
-<td>defines the outside condition</td>
+<td><strong>Climate</strong></td>
+<td>Hong Kong, typical year, 2020s or 2080s</td>
 </tr>
 <tr class="even">
-<td>service</td>
-<td>passive, fan-assisted, conditioned, mixed-mode, refuge</td>
-<td>separates architecture from system masking</td>
+<td><strong>People and windows</strong></td>
+<td>two people at night; windows open when it is cooler outside; no AC</td>
 </tr>
 <tr class="odd">
-<td>evidence</td>
-<td>measured, simulated, assumed, excluded</td>
-<td>keeps the claim honest</td>
+<td><strong>Not included</strong></td>
+<td>furniture, a fan, sun landing on the person, neighbors with AC, the worst heatwave</td>
 </tr>
 </tbody>
 </table>
 <div class="key">
-<p>A3 is not only a time-series assignment. It is an argument about what is inside the system boundary and what was left outside.</p>
+<p>You need this table for A3. “Not included” is the row most people forget.</p>
 </div>
 </section>
-<section id="from-snapshot-box-to-sequence-box" class="slide level2 center">
-<h2>From Snapshot Box To Sequence Box</h2>
-<p>The weak version is a thermal snapshot:</p>
-<blockquote>
-<p>one room, one hour, one weather condition, one output.</p>
-</blockquote>
-<p>The stronger A3 version is a sequence:</p>
-<blockquote>
-<p>one condition tracked across a declared window, with the weather boundary and service state visible.</p>
-</blockquote>
-<div class="equation-card">
-<p>The boundary can be written simply:</p>
-<div class="big-equation">
-A3 system = [space, body/use, weather window, service state, threshold]
-</div>
-</div>
-</section>
-<section id="air-based-models-have-different-promises" class="slide level2 center">
-<h2>Air-Based Models Have Different Promises</h2>
-<p>Not every tool is solving the same physical question.</p>
-<table>
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Model type</th>
-<th>What it usually gives</th>
-<th>What to distrust</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>zone heat-balance model</td>
-<td>hourly air/radiant/humidity/load state</td>
-<td>local drafts, stagnant pockets, detailed flow path</td>
-</tr>
-<tr class="even">
-<td>airflow network</td>
-<td>pressure-driven exchange between zones/nodes</td>
-<td>fine-grained occupied-zone velocity field</td>
-</tr>
-<tr class="odd">
-<td>CFD / Navier-Stokes solver</td>
-<td>spatial velocity, pressure, and turbulence fields</td>
-<td>boundary assumptions, mesh dependence, false precision</td>
-</tr>
-<tr class="even">
-<td>reduced-order model</td>
-<td>fast approximation or surrogate</td>
-<td>out-of-range behavior and hidden training assumptions</td>
-</tr>
-</tbody>
-</table>
+<section id="what-it-cannot-tell-you" class="slide level2 center">
+<h2>What It Cannot Tell You</h2>
+<p>A simulation cannot show:</p>
+<ul>
+<li>how a particular person’s body copes</li>
+<li>whether people like the room</li>
+<li>whether it matches a real room, unless someone measured it</li>
+<li>where the breeze goes inside the room</li>
+<li>which future will happen</li>
+<li>whether the design is good</li>
+<li>whether your assumptions were right</li>
+</ul>
 <div class="key">
-<p>The right model depends on the design claim. A whole-zone output cannot prove a local draft; a CFD image cannot prove comfort without thermal and body assumptions.</p>
+<p>So we use it to compare, and we always say what we assumed.</p>
 </div>
 </section>
-<section id="heat-balance-handle" class="slide level2 equation-card center">
-<h2>Heat Balance Handle</h2>
-<p>EnergyPlus solves a detailed heat balance. For architectural interpretation, keep this simplified balance visible:</p>
-<p><span class="math display">\[
-C_z \frac{dT_z}{dt}
-=
-Q_{solar}
-+ Q_{internal}
-+ Q_{envelope}
-+ Q_{HVAC}
-- Q_{loss}
-\]</span></p>
-<p>Read it as a design question:</p>
-<ul>
-<li>Which gains are driving the state?</li>
-<li>Which losses are available?</li>
-<li>Where is storage delaying the peak?</li>
-<li>Which term can an architect change?</li>
-</ul>
-</section>
-<section id="navier-stokes-as-a-design-warning" class="slide level2 center">
-<h2>Navier-Stokes As A Design Warning</h2>
-<p>If the claim is about where air actually moves, the governing physics shifts toward mass and momentum.</p>
-<div class="equation-card">
-<p>Continuity, simplified:</p>
-<div class="big-equation">
-∇ · <strong>u</strong> = 0
-</div>
-<p>Momentum, simplified:</p>
-<div class="big-equation">
-ρ(∂<strong>u</strong>/∂t + <strong>u</strong> · ∇<strong>u</strong>) = -∇p + μ∇<sup>2</sup><strong>u</strong> + <strong>F</strong>
-</div>
-<p>Here <code>u</code> is velocity, <code>p</code> is pressure, <code>rho</code> is density, and <code>mu</code> is viscosity.</p>
-</div>
-<div class="warning">
-<p>Architecture takeaway: airflow claims depend on openings, pressure, obstructions, heat plumes, boundary conditions, and turbulence assumptions. A smooth CFD rendering can still be wrong.</p>
+<section id="break" class="slide level2 center">
+<h2>Break</h2>
+<div class="single-claim">
+<p>Ten minutes. Have your A3 room ready: orientation, window size, roof, walls.</p>
 </div>
 </section>
-<section id="where-cfd-helps-and-where-it-does-not" class="slide level2 center">
-<h2>Where CFD Helps And Where It Does Not</h2>
-<p>Use CFD or OpenFOAM/Butterfly-style workflows only for bounded questions:</p>
-<ul>
-<li>does air reach the occupied zone?</li>
-<li>does a fan or opening change the flow path?</li>
-<li>does a partition block cross ventilation?</li>
-<li>does a courtyard trap or flush air?</li>
-<li>where might a local draft occur?</li>
-</ul>
-<p>Do not use CFD as visual decoration. A useful airflow model needs a clear boundary condition, mesh/solver note, and design decision.</p>
-<div class="artifact">
-<p>For A3, CFD is optional. A clear hourly state log plus an honest airflow limitation is stronger than an unverified flow image.</p>
-</div>
-</section>
-<section id="air-radiant-operative-humidity" class="slide level2 center">
-<h2>Air, Radiant, Operative, Humidity</h2>
-<p>Do not collapse the output table into one temperature column.</p>
-<table>
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Output</th>
-<th>Course use</th>
-<th>Architectural question</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><span class="math inline">\(T_a\)</span></td>
-<td>air state</td>
-<td>Is the zone air itself beyond the threshold?</td>
-</tr>
-<tr class="even">
-<td><span class="math inline">\(T_{mrt}\)</span></td>
-<td>radiant field</td>
-<td>Are surfaces or solar exposure changing body heat exchange?</td>
-</tr>
-<tr class="odd">
-<td><span class="math inline">\(T_{op}\)</span></td>
-<td>combined interpretation</td>
-<td>What does the body approximately receive?</td>
-</tr>
-<tr class="even">
-<td><span class="math inline">\(RH\)</span></td>
-<td>moisture context</td>
-<td>Is heat stress or evaporative cooling potential changing?</td>
-</tr>
-<tr class="odd">
-<td>loads/gains</td>
-<td>mechanism</td>
-<td>Which physical driver should the design address?</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="operative-temperature-reminder" class="slide level2 equation-card center">
-<h2>Operative Temperature Reminder</h2>
-<p>A simplified operative temperature is a weighted combination of air and radiant conditions:</p>
-<p><span class="math display">\[
-T_{op,t}
-\approx
-w T_{a,t}
-+ (1-w)T_{mrt,t}
-\]</span></p>
-<p>The weighting depends on air speed and heat-transfer context. In A3, state the version or output variable you used, then keep the claim within that definition.</p>
-</section>
-<section id="output-variables-to-request" class="slide level2 center">
-<h2>Output Variables To Request</h2>
-<p>Minimum useful outputs for the Week 7 lab:</p>
-<ul>
-<li>Zone Mean Air Temperature</li>
-<li>Zone Mean Radiant Temperature</li>
-<li>Zone Operative Temperature</li>
-<li>Zone Air Relative Humidity</li>
-<li>Surface Inside Face Temperature for key surfaces</li>
-<li>Zone Windows Total Transmitted Solar Radiation, where relevant</li>
-<li>Zone Ideal Loads or HVAC energy, if service state is modeled</li>
-<li>outdoor dry-bulb temperature and solar radiation from weather data</li>
-<li>ventilation, infiltration, or airflow-network outputs if the claim depends on air exchange</li>
-</ul>
-<div class="checklist">
-<p>Before plotting, confirm units, timestep, zone name, weather file, and whether the system was allowed to condition the zone.</p>
-</div>
-</section>
-<section id="from-output-table-to-a3-evidence" class="slide level2 center">
-<h2>From Output Table To A3 Evidence</h2>
-<p>A usable A3 state log has three layers:</p>
+<section id="on-your-project-find-the-biggest-way-in" class="slide level2 activity center">
+<h2>On Your Project: Find The Biggest Way In</h2>
+<p>For your room:</p>
 <ol type="1">
-<li><strong>State:</strong> hourly <span class="math inline">\(T_a\)</span>, <span class="math inline">\(T_{mrt}\)</span>, <span class="math inline">\(T_{op}\)</span>, and <span class="math inline">\(RH\)</span>.</li>
-<li><strong>Threshold:</strong> a clear target or failure line.</li>
-<li><strong>Mechanism:</strong> one explanation of gain, loss, capacity, schedule, or exposure.</li>
-<li><strong>Boundary:</strong> the spatial, temporal, climate, service, and evidence limits of the claim.</li>
+<li>Draw all four paths on the section.</li>
+<li>Estimate <strong>sun through glass</strong> and <strong>conduction</strong> with the two formulas. Rough numbers are fine.</li>
+<li>Circle the biggest one.</li>
+<li>Fill in the five-row boundary table.</li>
 </ol>
-<div class="artifact">
-<p>Artifact standard: one plot is not enough. Pair the plot with an output dictionary and a short mechanism note.</p>
-</div>
+<aside class="notes">
+<p>35 min. Give everyone 500 W/m² for afternoon sun on west or east glass and 0.8 for clear glass, 0.3 for good solar glass. That gets within the right order of magnitude.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
-<section id="degree-hours-from-hourly-states" class="slide level2 equation-card center">
-<h2>Degree-Hours From Hourly States</h2>
-<p>Use degree-hours to compare accumulated exposure rather than only the maximum value.</p>
-<p><span class="math display">\[
-DH_{\theta}
-=
-\sum_{t \in W}
-\max \left(T_{op,t} - T_{\theta}, 0 \right)\Delta t
-\]</span></p>
-<p>Where:</p>
-<ul>
-<li><span class="math inline">\(W\)</span> is the evaluation window</li>
-<li><span class="math inline">\(T_{\theta}\)</span> is the threshold</li>
-<li><span class="math inline">\(\Delta t\)</span> is the timestep in hours</li>
-<li><span class="math inline">\(T_{op,t}\)</span> can be replaced by <span class="math inline">\(T_a\)</span> or another justified variable</li>
-</ul>
-</section>
-<section id="lab-activity-hourly-state-log" class="slide level2 activity center">
-<h2>Lab Activity: Hourly State Log</h2>
-<p>Produce an A3 hourly state log for one zone or occupied position.</p>
-<p><strong>Artifact:</strong> a CSV or spreadsheet extract, an output-variable dictionary, and one time-series plot showing available thermal state variables and a threshold line for at least 72 consecutive hours. The starter kit provides outdoor dry bulb, zone air temperature, operative temperature, and setpoints; student-generated routes may add <span class="math inline">\(T_{mrt}\)</span>, RH, surface temperature, or solar outputs.</p>
-<p><strong>A3 mapping:</strong> this becomes the temporal build-up evidence for A3. It must show when the condition exceeds the threshold, where lag appears, and which variable carries the strongest design consequence.</p>
-</section>
-<section id="lab-activity-mechanism-note" class="slide level2 activity center">
-<h2>Lab Activity: Mechanism Note</h2>
-<p>Write a six-sentence mechanism note from the hourly state log.</p>
-<p><strong>Artifact:</strong> a short note attached to the A3 plot that names one dominant gain, one loss or missing loss, one schedule or service assumption, and one design lever.</p>
-<p><strong>A3 mapping:</strong> this note prevents the A3 plot from being only descriptive. It connects the time-series to the build-up, capacity, or dissipation mechanism that A3 assesses.</p>
-</section>
-<section id="session-2-diagnostic-round" class="slide level2 center">
-<h2>Session 2: Diagnostic Round</h2>
-<div class="round-steps">
-<div class="round-step">
-<p><strong>10 min - case scan.</strong> Choose one case where a model or output table could clarify a design claim.</p>
-</div>
-<div class="round-step">
-<p><strong>5 min - Slack post.</strong> Post the case image and the design question. Keep the output variables you would request hidden.</p>
-</div>
-<div class="round-step">
-<p><strong>20-25 min - round-table guesses.</strong> Classmates guess which outputs are needed and which output would be misleading if read alone.</p>
-</div>
-<div class="round-step">
-<p><strong>10-15 min - host reveal.</strong> The host reveals their output-variable list and explains what the model cannot prove.</p>
-</div>
-</div>
-</section>
-<section id="week-7-hint-level" class="slide level2 center">
-<h2>Week 7 Hint Level</h2>
-<p>::: {.hint-card thinner} Hints are moderate.</p>
-<p>Guess through outputs:</p>
-<ul>
-<li><code>Ta</code>, <code>T_mrt</code>, <code>T_op</code>, RH;</li>
-<li>key surface temperature;</li>
-<li>solar gains;</li>
-<li>service state or ideal loads;</li>
-<li>ventilation/infiltration assumption;</li>
-<li>whether local airflow would require a different model;</li>
-<li>time window and timestep. :::</li>
-</ul>
-</section>
-<section id="reading-a-plot-rigorously" class="slide level2 center">
-<h2>Reading A Plot Rigorously</h2>
-<p>When you inspect a time-series, do not stop at the highest point.</p>
-<p>Check:</p>
-<ul>
-<li>first exceedance hour</li>
-<li>last exceedance hour</li>
-<li>tail hours after the weather peak</li>
-<li>difference between <span class="math inline">\(T_a\)</span> and <span class="math inline">\(T_{mrt}\)</span></li>
-<li>difference between <span class="math inline">\(T_{op}\)</span> and the threshold</li>
-<li>whether humidity changes the severity of the claim</li>
-<li>whether the modeled system masked or revealed the burden</li>
-</ul>
-</section>
-<section id="what-energyplus-cannot-prove" class="slide level2 center">
-<h2>What EnergyPlus Cannot Prove</h2>
-<p>EnergyPlus cannot automatically prove:</p>
-<ul>
-<li>occupant physiology</li>
-<li>subjective comfort</li>
-<li>field accuracy without calibration</li>
-<li>local air velocity or draft unless explicitly modeled with appropriate assumptions</li>
-<li>future climate certainty</li>
-<li>good architectural judgment</li>
-<li>correctness of schedules, constructions, or control assumptions</li>
-</ul>
+<section id="which-data-will-you-use-for-a3" class="slide level2 center">
+<h2>Which Data Will You Use For A3?</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Route</th>
+<th>Good if…</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>The course’s Hong Kong room</strong> (<a href="../starter_kits/same-room-two-climates/README.html">kit</a>)</td>
+<td>your room is roughly similar, or you do not want to run software. <strong>Full marks are possible.</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Your own Honeybee or EnergyPlus model</strong></td>
+<td>you already know the tools</td>
+</tr>
+<tr class="odd">
+<td><strong>Your own measurements</strong> plus the weather files</td>
+<td>your project is an existing building</td>
+</tr>
+</tbody>
+</table>
 <div class="key">
-<p>A model output is evidence only after its assumptions, variables, and limits are visible.</p>
+<p>Choose today. Nobody gets extra credit for harder software.</p>
 </div>
 </section>
-<section id="week-7-exit-ticket" class="slide level2 checklist center">
-<h2>Week 7 Exit Ticket</h2>
-<p>Before next week, each student should have:</p>
+<section id="jury-question" class="slide level2 activity center">
+<h2>Jury Question</h2>
+<p>Swap boundary tables. Ask:</p>
+<blockquote>
+<p>“What did you leave out that could change the answer?”</p>
+</blockquote>
+<aside class="notes">
+<p>10 min.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="before-session-8" class="slide level2 checklist center">
+<h2>Before Session 8</h2>
 <ul>
-<li>one selected condition for A3</li>
-<li>one evaluation window</li>
-<li>one output table or provided output route</li>
-<li>one threshold</li>
-<li>one preliminary degree-hour or failure-hour calculation</li>
-<li>one sentence naming what the model does not include</li>
+<li>Finish the boundary table for your A3 room.</li>
+<li>Choose your data route. Open the file and find the operative temperature column.</li>
+<li>Decide which hours matter: when is your person actually there?</li>
 </ul>
-<p>These items feed Week 8, where the weather file and exposure window become stress-test assumptions.</p>
 
-<div class="quarto-auto-generated-content">
+
+</section></section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
 
 </div>
-</div>
-</section>
-    </div>
-  </div>
+</div></div>
 
   <script>window.backupDefine = window.define; window.define = undefined;</script>
   <script src="../site_libs/revealjs/dist/reveal.js"></script>
@@ -800,7 +546,8 @@ DH_{\theta}
 'autoAnimateEasing': "ease",
 'autoAnimateDuration': 1,
 'autoAnimateUnmatched': true,
-'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
 'smaller': false,
  
         // Display controls in the bottom right corner
@@ -954,7 +701,7 @@ DH_{\theta}
         margin: 7.0e-2,
 
         math: {
-          mathjax: 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js',
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
           config: 'TeX-AMS_HTML-full',
           tex2jax: {
             inlineMath: [['\\(','\\)']],
@@ -981,40 +728,55 @@ DH_{\theta}
       });
     </script>
     <script id="quarto-html-after-body" type="application/javascript">
-    window.document.addEventListener("DOMContentLoaded", function (event) {
-      const toggleBodyColorMode = (bsSheetEl) => {
-        const mode = bsSheetEl.getAttribute("data-mode");
-        const bodyEl = window.document.querySelector("body");
-        if (mode === "dark") {
-          bodyEl.classList.add("quarto-dark");
-          bodyEl.classList.remove("quarto-light");
-        } else {
-          bodyEl.classList.add("quarto-light");
-          bodyEl.classList.remove("quarto-dark");
-        }
-      }
-      const toggleBodyColorPrimary = () => {
-        const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
-        if (bsSheetEl) {
-          toggleBodyColorMode(bsSheetEl);
-        }
-      }
-      toggleBodyColorPrimary();  
-      const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
-      tabsets.forEach(function(tabset) {
-        const tabby = new Tabby('#' + tabset.id);
-      });
-      const isCodeAnnotation = (el) => {
-        for (const clz of el.classList) {
-          if (clz.startsWith('code-annotation-')) {                     
-            return true;
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
           }
+          return false;
         }
-        return false;
-      }
-      const clipboard = new window.ClipboardJS('.code-copy-button', {
-        text: function(trigger) {
-          const codeEl = trigger.previousElementSibling.cloneNode(true);
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copied!");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copied!");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
           for (const childEl of codeEl.children) {
             if (isCodeAnnotation(childEl)) {
               childEl.remove();
@@ -1022,118 +784,117 @@ DH_{\theta}
           }
           return codeEl.innerText;
         }
-      });
-      clipboard.on('success', function(e) {
-        // button target
-        const button = e.trigger;
-        // don't keep focus
-        button.blur();
-        // flash "checked"
-        button.classList.add('code-copy-button-checked');
-        var currentTitle = button.getAttribute("title");
-        button.setAttribute("title", "Copied!");
-        let tooltip;
-        if (window.bootstrap) {
-          button.setAttribute("data-bs-toggle", "tooltip");
-          button.setAttribute("data-bs-placement", "left");
-          button.setAttribute("data-bs-title", "Copied!");
-          tooltip = new bootstrap.Tooltip(button, 
-            { trigger: "manual", 
-              customClass: "code-copy-button-tooltip",
-              offset: [0, -8]});
-          tooltip.show();    
-        }
-        setTimeout(function() {
-          if (tooltip) {
-            tooltip.hide();
-            button.removeAttribute("data-bs-title");
-            button.removeAttribute("data-bs-toggle");
-            button.removeAttribute("data-bs-placement");
-          }
-          button.setAttribute("title", currentTitle);
-          button.classList.remove('code-copy-button-checked');
-        }, 1000);
-        // clear code selection
-        e.clearSelection();
-      });
-      function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
-        const config = {
-          allowHTML: true,
-          maxWidth: 500,
-          delay: 100,
-          arrow: false,
-          appendTo: function(el) {
-              return el.closest('section.slide') || el.parentElement;
-          },
-          interactive: true,
-          interactiveBorder: 10,
-          theme: 'light-border',
-          placement: 'bottom-start',
-        };
-        if (contentFn) {
-          config.content = contentFn;
-        }
-        if (onTriggerFn) {
-          config.onTrigger = onTriggerFn;
-        }
-        if (onUntriggerFn) {
-          config.onUntrigger = onUntriggerFn;
-        }
-          config['offset'] = [0,0];
-          config['maxWidth'] = 700;
-        window.tippy(el, config); 
-      }
-      const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
-      for (var i=0; i<noterefs.length; i++) {
-        const ref = noterefs[i];
-        tippyHover(ref, function() {
-          // use id or data attribute instead here
-          let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
-          try { href = new URL(href).hash; } catch {}
-          const id = href.replace(/^#\/?/, "");
-          const note = window.document.getElementById(id);
-          return note.innerHTML;
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
         });
-      }
-      const findCites = (el) => {
-        const parentEl = el.parentElement;
-        if (parentEl) {
-          const cites = parentEl.dataset.cites;
-          if (cites) {
-            return {
-              el,
-              cites: cites.split(' ')
-            };
-          } else {
-            return findCites(el.parentElement)
-          }
-        } else {
-          return undefined;
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
         }
-      };
-      var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
-      for (var i=0; i<bibliorefs.length; i++) {
-        const ref = bibliorefs[i];
-        const citeInfo = findCites(ref);
-        if (citeInfo) {
-          tippyHover(citeInfo.el, function() {
-            var popup = window.document.createElement('div');
-            citeInfo.cites.forEach(function(cite) {
-              var citeDiv = window.document.createElement('div');
-              citeDiv.classList.add('hanging-indent');
-              citeDiv.classList.add('csl-entry');
-              var biblioDiv = window.document.getElementById('ref-' + cite);
-              if (biblioDiv) {
-                citeDiv.innerHTML = biblioDiv.innerHTML;
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
               }
-              popup.appendChild(citeDiv);
-            });
-            return popup.innerHTML;
+            }
+          }
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
           });
         }
-      }
-    });
-    </script>
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
     
 
 </body></html>
