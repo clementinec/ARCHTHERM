@@ -61,6 +61,26 @@ Then guess: how many people would it take to equal the window?
 
 Credit is for trying.
 
+## The Top Floor Lives Under This {.photo background-image="../assets/cases/s07-mei-ho-house-roof.jpg" background-size="cover" background-position="45% center" aria-label="View from a hill down onto two long, bare, flat tiled roofs of a seven-story H-shaped housing block, with taller towers behind"}
+
+::: {.place}
+Mei Ho House, Shek Kip Mei, Hong Kong, 1954
+:::
+
+One of Hong Kong's first public housing blocks. Its wide, flat roofs have no shade at all. The sun heats them all day, and the rooms just below get that heat.
+
+::: {.look}
+What shades these roofs? Which rooms would you not want in July?
+:::
+
+::: {.credit}
+Image: [Wueifodo](https://commons.wikimedia.org/wiki/File:HK_Shek_Kip_Mei_Estate_Mei_Ho_House_Big_H_roof.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Cropped.
+:::
+
+::: {.notes}
+Leave this up while students rank the heat sources. The photo is from 2009, before the block became a youth hostel in 2013.
+:::
+
 ## The Window Wins
 
 | Heat into the room, average July day, 3-4 pm | |
@@ -68,13 +88,46 @@ Credit is for trying.
 | Sun through 5 m² of clear west glass | **about 1,700 W** |
 | Same window with an outside screen | about 190 W |
 | Two people at rest | about 200 W |
+| Lights and devices, in the afternoon | about 40 W |
 
 ::: {.key}
 One unshaded west window heats the room like seventeen people.
 :::
 
 ::: {.caption}
-From the course's Hong Kong room, simulated in EnergyPlus with a 2020s sAMY typical year. The room is used in the next five sessions.
+From the course's Hong Kong room, simulated in EnergyPlus with a 2020s sAMY typical year. In the simulation the people are out until 6 pm; they are shown here for comparison. The roof is not in this list. It comes next. You will use this room until Session 11.
+:::
+
+## Second Look {.activity}
+
+Would you change your ranking? How many people did you say?
+
+Now turn the window to face **north**. The sky alone still puts about 150 W/m² on the glass, and clear glass lets through 0.8 of it.
+
+Does the window still beat two people?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. Yes: 5 × 150 × 0.8 = 600 W, against about 200 W for two people. This is a rough estimate, not from the simulation. It is still about a third of the west window.
+:::
+
+## Windows Turned Away From The Sun {.photo background-image="../assets/cases/s07-murray-building.jpg" background-size="cover" background-position="50% 40%" aria-label="White office tower seen from the street corner, with a grid of deep square openings, their undersides in dark shade and no glass visible"}
+
+::: {.place}
+The Murray Building, Hong Kong, 1969
+:::
+
+The windows sit at an angle, deep inside square frames, so most direct sun misses the glass. Sun that never reaches the glass cannot come through it.
+
+::: {.look}
+Try to find the glass. Why can you hardly see any from this corner?
+:::
+
+::: {.credit}
+Image: [Chong Fat](https://commons.wikimedia.org/wiki/File:HK_MurrayBuilding.jpg), Public domain. Cropped.
+:::
+
+::: {.notes}
+Built as government offices by the Public Works Department, now a hotel. It received a Certificate of Merit in the 1994 Energy Efficient Building Award.
 :::
 
 ## Four Ways In
@@ -88,6 +141,41 @@ From the course's Hong Kong room, simulated in EnergyPlus with a 2020s sAMY typi
 
 ::: {.key}
 Shade on the outside stops heat before it enters. A blind on the inside traps most of it in the room.
+:::
+
+## Same Slats, Wrong Side Of The Glass
+
+::: {.place}
+Rio de Janeiro, 1945, and Durham, North Carolina, 2011
+:::
+
+Both stop the glare. Outside, the slats warm up outdoors and the heat stays there. Inside, the sun is already through the glass, so much of its heat stays in the room.
+
+:::: {.picks .two}
+::: {}
+![](../assets/cases/s07-capanema-brise-soleil.jpg){fig-alt="Looking up at a tall facade made of a white concrete grid filled with rows of blue horizontal sun slats set at different angles" style="object-position: center bottom"}
+
+**Outside** Slats in front of the glass, Rio de Janeiro.
+:::
+
+::: {}
+![](../assets/cases/s07-office-blinds-inside.jpg){fig-alt="Office window in a brick wall with closed horizontal blinds hanging behind the glass" style="object-position: left center"}
+
+**Inside** Blinds behind the glass, Durham.
+:::
+
+::::
+
+::: {.look}
+Which side of the glass are the slats on? Which side is yours at home?
+:::
+
+::: {.credit}
+Images, left to right: [Imagens AMB](https://commons.wikimedia.org/wiki/File:MESP1.JPG), Public domain; [Ildar Sagdejev ( Specious )](https://commons.wikimedia.org/wiki/File:2011-02-10_Office_blinds_at_Nottingham_Hall.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+The left building is the former Ministry of Education and Health, now Gustavo Capanema Palace; this is its north side, which gets the sun in the Southern Hemisphere. Inside blinds still help with glare and privacy.
 :::
 
 ## Try The Numbers: The Roof
@@ -107,6 +195,45 @@ A 30 m² roof in the sun, outside face 20 °C hotter than the room:
 The U-value is how easily heat passes through each square meter. Smaller is better.
 :::
 
+## Cut The Roof Open
+
+:::: {.keyfig}
+![](../assets/cases/s07-hk-roof-section.jpg){fig-alt="Section drawing of a roof: concrete slab, polystyrene insulation, screed, asphalt and tile, with bare and white-painted roof on the left, three planted plots on the right, and yellow dots marking temperature sensors"}
+
+::: {}
+::: {.place}
+Test roof, City University of Hong Kong (Zhao, Fong and Chow, 2026)
+:::
+
+Heat has to cross every layer to reach the room. Polystyrene slows it far more than concrete of the same thickness. Plants and soil add shade on top.
+
+::: {.look}
+Point to the insulation. Now point to the layer that only carries weight.
+:::
+
+::: {.credit}
+Image: [Tengfei Zhao, Kwong Fai Fong and Tin Tai Chow](https://www.mdpi.com/2075-5309/16/2/365), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+The left side is the bare roof and the white-painted "cool" roof; the right side adds soil and three kinds of plants. Yellow dots are temperature sensors, and the lowest row is on the ceiling.
+:::
+
+## Quick Question: Screen Or Roof? {.activity}
+
+You can afford **one** for this room.
+
+- **A.** an outside screen on the west window
+- **B.** insulation and a pale finish on the roof
+
+Which takes away more heat in the afternoon? Which would you notice more at **midnight**?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. By the rough numbers, the screen takes away about 1,500 W and the roof about 2,000 W. At night the roof wins more clearly, because the slab has less heat to give back. In the simulation the roof cuts summer night heat by about 28% and the screen by about 15%. Session 9 shows the chart.
+:::
+
 ## Ventilation Is Not Cooling
 
 Opening a window brings in fresh air.
@@ -120,6 +247,63 @@ In a Hong Kong summer it can also bring in:
 
 ::: {.key}
 Fresh air, moving air and cool air are three different things. Say which one you mean.
+:::
+
+## Same Flat, Very Different Breezes
+
+:::: {.keyfig}
+![](../assets/cases/s07-jakarta-airflow.jpg){fig-alt="Plan of an apartment colored by air speed: green and light blue outside on the left, dark blue in the rooms, with small red arrows showing direction"}
+
+::: {}
+::: {.place}
+Apartment on the 38th floor, Jakarta (Bramiana and others, 2023)
+:::
+
+The wind outside is 2 m/s. In this computer model the bedroom gets 0.40 m/s, but the living room gets only 0.05 m/s. Open windows do not reach everyone.
+
+::: {.look}
+Follow the red arrows in from the left. Where does the air slow down?
+:::
+
+::: {.credit}
+Image: [Bramiana, Aminuddin, Ismail, Widiastuti and Pramesti](https://www.mdpi.com/2075-5309/13/5/1141), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+This is an airflow (CFD) model, a different tool from the hourly simulation in the next slides. An hourly simulation cannot show where the breeze goes.
+:::
+
+## Bring In Air, Keep Out Soot {.photo background-image="../assets/cases/s07-larkin-court.jpg" background-size="cover" background-position="50% 70%" aria-label="Tall brick office court under a glass roof, with galleries on four sides and rows of desks below"}
+
+::: {.place}
+Larkin Building, Buffalo, 1906 (photo 1908)
+:::
+
+Frank Lloyd Wright sealed this office against railway soot. Air came in at the roof, was cleaned in the basement, and moved through ducts inside the brick piers.
+
+::: {.look}
+Find the brick piers. Which ones could be carrying air?
+:::
+
+::: {.credit}
+Image: [The Architectural Record, March 1908, p. 169](https://archive.org/details/architecturalrec1908unse/page/n266), Public domain. Cropped.
+:::
+
+::: {.notes}
+Recommended reading: Banham, The Architecture of the Well-Tempered Environment. He wrote about this building in 1969, and later research, some of it his own, changed the account of how the air moved. Treat it as the design intent. Demolished in 1950.
+:::
+
+## Quick Question: Open The Window? {.activity}
+
+- **2 pm:** 33 °C outside, 29 °C in the room
+- **11 pm:** 28 °C outside, 33 °C in the room
+
+Open or closed, each time? What else would you want to know?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. 2 pm: closed, with a fan, because the outside air would add heat. 11 pm: open, because the outside air is cooler, even if it is humid. Also ask about noise, rain, safety, and who is there to open it.
 :::
 
 ## Moisture Stays Too
@@ -141,6 +325,41 @@ What this means:
 
 ::: {.key}
 On your section, mark where moisture gets in, and how it gets out.
+:::
+
+## Cool Surfaces Make Humid Air Drip
+
+::: {.place}
+Dongguan, China, 2024, and Honolulu, Hawaii, 2015
+:::
+
+Humid air leaves water on any surface that is cool enough. It can be a floor in spring, or the outside of a shop window with AC behind it.
+
+:::: {.picks .two}
+::: {}
+![](../assets/cases/s07-wet-floor-dongguan.jpg){fig-alt="Orange and white checkered floor tiles shining with a thin film of water at night" style="object-position: 60% center"}
+
+**Cool floor** Warm, damp sea air arrives in March.
+:::
+
+::: {}
+![](../assets/cases/s07-fogged-doors-honolulu.jpg){fig-alt="Glass shop doors and windows at night, fogged and streaked with water on the outside, bright lights within" style="object-position: 50% 40%"}
+
+**Cold shop** AC inside, a humid night outside.
+:::
+
+::::
+
+::: {.look}
+On which side of the shop glass is the water? How can you tell?
+:::
+
+::: {.credit}
+Images, left to right: [メイド理世](https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E5%8C%BA%E5%9C%B0%E6%9D%BF%E7%9A%84%E6%B0%B4%EF%BC%8C%E5%9B%9E%E5%8D%97%E5%A4%A9%EF%BC%8C2024%E5%B9%B43%E6%9C%885%E6%97%A5.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); [Daniel Ramirez from Honolulu, USA](https://commons.wikimedia.org/wiki/File:Humid_night_(21373900205).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Cropped.
+:::
+
+::: {.notes}
+People in south China call the spring days 回南天 (huinantian): warm sea air arrives while floors and walls are still cool. The shop is the reverse case, where the AC makes the cold surface.
 :::
 
 ## What A Simulation Gives You
@@ -175,6 +394,32 @@ Before you trust any result, fill in this table.
 You need this table for A3. "Not included" is the row most people forget.
 :::
 
+## Most Of This Tower Is Missing
+
+:::: {.keyfig}
+![](../assets/cases/s07-hk-energyplus-model.jpg){fig-alt="Three-dimensional computer model of a cross-shaped housing tower with only the top, a middle and the ground floor drawn solid; the floors between are see-through"}
+
+::: {}
+::: {.place}
+Model of a public rental block, Hong Kong (Yu and others, 2020)
+:::
+
+This EnergyPlus model studies only three of 40 floors in detail. The floors between are simplified to save computer time. That is fine, if you say so.
+
+::: {.look}
+Which of the three floors is most like your A3 room? What touches its roof, walls and floor?
+:::
+
+::: {.credit}
+Image: [Chuan-Rui Yu, Han-Sen Guo, Qian-Cheng Wang and Rui-Dong Chang](https://www.mdpi.com/2076-3417/10/12/4188), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+The typical floor is counted 36 times to stand for the whole tower. Ask students to be just as open in their boundary table.
+:::
+
 ## What It Cannot Tell You
 
 A simulation cannot show:
@@ -189,6 +434,32 @@ A simulation cannot show:
 
 :::{.key}
 So we use it to compare, and we always say what we assumed.
+:::
+
+## Someone Checked This Model
+
+:::: {.keyfig}
+![](../assets/cases/s07-turpan-measured-simulated.jpg){fig-alt="Two line charts of indoor temperature over four July days, one for a bedroom and one for a living room, with red measured dots close to and mostly below blue simulated dots"}
+
+::: {}
+::: {.place}
+Earth house, Turpan, China (Han and others, 2025)
+:::
+
+Red dots were measured in the house. Blue dots came from EnergyPlus. The model usually runs a little hot, but it rises and falls with the real room.
+
+::: {.look}
+Where is the gap biggest? Read it in degrees.
+:::
+
+::: {.credit}
+Image: [Qingqing Han, Lei Zhang, Wuxing Zheng, Guochen Sang and Yiyun Zhu](https://www.mdpi.com/1996-1073/18/23/6135), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+The paper reports an average gap of about 2 to 3 percent, but degrees are easier to judge than a percentage of a Celsius number. "Measred" is a typing error in the original chart.
 :::
 
 ## Break

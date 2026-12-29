@@ -7,6 +7,35 @@ format:
 
 Semester 2, 2026-27. Twelve two-hour sessions, starting the week of January 25, 2027. Day, time and room to be confirmed.
 
+**Office hours:** the two hours before class, or by appointment. You can book a time within these hours. They are online in the weeks of Sessions 10 to 12.
+
+::: {.block-strip}
+::: {}
+![](assets/cases/p-climate-harbour-sun.jpg){.strip-photo fig-alt="Low sun over a Hong Kong harbor view, with a person sitting in the shadow of a railing" style="object-position: 50% 40%"}
+
+**Climate** Sessions 1-3
+:::
+::: {}
+![](assets/cases/p-body-fan-vest.jpg){.strip-photo fig-alt="Person seen from behind in a vest blown up by a small built-in fan, walking past a red Hong Kong taxi" style="object-position: 35% 50%"}
+
+**Body** Sessions 4-6
+:::
+::: {}
+![](assets/cases/p-building-choi-hung.jpg){.strip-photo fig-alt="Rainbow-colored housing block with hundreds of windows and four palm trees in front" style="object-position: 50% 60%"}
+
+**Building** Sessions 7-9
+:::
+::: {}
+![](assets/cases/p-decision-bench-shade.jpg){.strip-photo fig-alt="Empty bench in the shadow of a tall tiled column on a sunny Hong Kong waterfront" style="object-position: 55% 75%"}
+
+**Decision** Sessions 10-12, online
+:::
+:::
+
+::: {.page-credit}
+Images: Climate: [Hong Kong Free Press](https://commons.wikimedia.org/wiki/File:A_person_sits_by_the_seaside_during_a_heatwave_in_Hong_Kong.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0); Body: [Hong Kong Free Press](https://commons.wikimedia.org/wiki/File:A_built_in_fan_expands_the_vest_a_person_wears_while_walking_across_the_street_during_a_heatwave_in_Hong_Kong.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0); Building: [Adam Morse](https://commons.wikimedia.org/wiki/File:Choi_Hung_building_Adam-morse-79671-unsplash.jpg), [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en); Decision: [Hong Kong Free Press](https://commons.wikimedia.org/wiki/File:An_empty_bench_by_the_seaside_is_cast_in_the_shadows_during_a_sunny_heatwave_in_Hong_Kong.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Cropped.
+:::
+
 | Session | Week of | Question | You work on | Due |
 |---:|---|---|---|---|
 | | | **Climate** | | |
@@ -21,7 +50,7 @@ Semester 2, 2026-27. Twelve two-hour sessions, starting the week of January 25, 
 | [6](weeks/week-06.qmd) | Mar 15 | Can one section show why two seats feel different? | your radiant section | **A2, Mar 19** |
 | | | **Building** | | |
 | [7](weeks/week-07.qmd) | Mar 22 | Where does the heat get in? | the biggest heat path in your room | |
-| [8](weeks/week-08.qmd) | Mar 29 | Why is the room hottest after the sun has gone? | counting hours that are too hot | |
+| [8](weeks/week-08.qmd) | Mar 29 | Why is the room still hot after the sun has gone? | counting hours that are too hot | |
 | [9](weeks/week-09.qmd) | Apr 5 | What fails later that works now? | pin-up, and choosing one design move | **A3, Apr 9** |
 | | | **Decision (live online)** | | |
 | [10](weeks/week-10.qmd) | Apr 12 | Is this the right problem? | group consultation | |
@@ -33,14 +62,15 @@ Semester 2, 2026-27. Twelve two-hour sessions, starting the week of January 25, 
 **Sessions 1 to 9, in person**
 
 - **First guess (5 minutes).** You answer a question on your own drawing before the idea is explained. Credit is for trying. Wrong answers are fine.
-- **The idea (about 50 minutes).** One main idea, with a worked Hong Kong example.
+- **Quick questions.** A few more come up along the way, and one sends you back to your first guess. Wrong answers are fine here too.
+- **The idea (about 45 minutes, then a ten-minute break).** One main idea, with a worked Hong Kong example.
 - **Your project (about 50 minutes).** You apply it to your own drawing, and a classmate asks you the question a jury would ask.
 
-Session 5 is mostly outdoors. If it rains, it swaps with Session 6.
+**The climate walk** is done in groups, in your own time, between Sessions 4 and 5. You visit three spots on one day: at about 3 pm, 6 pm and 9 pm. [Measuring Heat on Site](starter_kits/climate-walk/README.md) explains how. Bring your readings to Session 5.
 
 **Sessions 10 to 12, live online**
 
-These are live online consultations. You'll work in small groups on the thermal question in your thesis, with direct feedback every week. Each group has about 25 minutes with the instructor, and a set task for the rest of the time.
+These are live online consultations. You'll work in small groups on the thermal question in your thesis, with direct feedback every week. Each group has 20 to 25 minutes with the instructor, and a set task for the rest of the time.
 
 ## Check-Ins
 

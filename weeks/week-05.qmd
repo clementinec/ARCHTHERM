@@ -41,22 +41,22 @@ A4 design move
 
 | Time | What we do |
 |---|---|
-| First 35 minutes | Why surfaces matter, and how to measure them |
-| Next 60 minutes | The climate walk, in groups of three or four |
-| Last 20 minutes | What did the thermometer miss? |
+| First 40 minutes | Why surfaces matter |
+| Next 50 minutes | Your own readings: how much heat was your concrete giving off? |
+| Last 10 minutes | From the walk to your section |
 
 ::: {.notes}
-No break today; the walk is the break. If it rains, swap the second half with Session 6 and do the drawing workshop first.
+Take the ten-minute break before the readings. If a group has no readings, it shares another group's and says so in A2. Keep one set of your own readings as a backup.
 :::
 
 ## First Guess {.activity}
 
-We will stop at a sunny paved spot and a shaded spot a few steps away.
+Keep your readings closed for now. Think of your sunny concrete at **9 pm**.
 
-- How different will the **air** temperature be?
-- How different will the **ground** temperature be?
+- How much **warmer than the air** was it?
+- How many **people** would give off as much heat as ten square meters of it?
 
-Write two numbers and keep the paper. You will check them outside.
+Write two numbers and keep the paper. You will check them in the second half.
 
 Credit is for trying.
 
@@ -82,6 +82,37 @@ In still air, use $w = 0.5$: a simple average.
 :::
 :::
 
+## Warm Air, Cold Walls, No Air Conditioning
+
+The Cold Tube, an outdoor pavilion in Singapore, leaves the humid air alone and chills the panels around you. Your body loses heat to the panels.
+
+:::: {.picks .two}
+::: {}
+![](../assets/cases/s05-cold-tube.jpg){fig-alt="Inside a small outdoor pavilion with blue cooling panels on the walls and overhead behind clear film" style="object-position: 60% 50%"}
+
+**The Panels** Chilled pipes behind a clear film.
+:::
+
+::: {}
+![](../assets/cases/s05-cold-globe.jpg){fig-alt="Close view of a black ball sensor with a small wiped patch marked by an oval" style="object-position: 50% 20%"}
+
+**The Black Ball** It lost so much heat that dew formed.
+:::
+
+::::
+
+::: {.look}
+The clear film stays dry. Why does that matter in humid air?
+:::
+
+::: {.credit}
+Images, left to right: [Teitelbaum, Chen, Meggers, Guo, Houchois, Pantelic and Rysanek](https://doi.org/10.1038/s41598-020-59441-1), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); [Teitelbaum, Chen, Meggers, Guo, Houchois, Pantelic and Rysanek](https://doi.org/10.1038/s41598-020-59441-1), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped.
+:::
+
+::: {.notes}
+The oval marks where dew was wiped off the ball; it formed only when ice water ran through the panels. The film lets radiant heat through but keeps damp air off the cold pipes. A chiller still makes the cold water, so this is not free cooling.
+:::
+
 ## Try The Numbers
 
 A desk beside sunlit glass. Air at 26 °C, surroundings averaging 36 °C:
@@ -96,6 +127,39 @@ To bring it back to 26 °C with air alone, the air would have to be **16 °C**.
 You cannot sensibly air-condition your way out of a radiant problem. You can shade it.
 :::
 
+## This Chair Sits In The Sun {.photo background-image="../assets/cases/s05-farnsworth-sun.jpg" background-size="cover" background-position="42% 50%" aria-label="A leather chair in a bright patch of sun beside a full-height glass wall"}
+
+::: {.place}
+Farnsworth House, Mies van der Rohe, Illinois, 1951
+:::
+
+Single glass lets the sun through to the floor, the chair and you. The air a few steps away can be fine while this seat is too warm.
+
+::: {.look}
+Where would you move the chair, and at what hour?
+:::
+
+::: {.credit}
+Image: [Lessismore2020](https://commons.wikimedia.org/wiki/File:Farnsworth_House_Interior.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+A maple outside used to shade the south glass in summer; it was removed in 2013. Owners disagreed about how hot the house was, so keep the claim to this one seat.
+:::
+
+## Quick Question: Cooler Air Or Shade? {.activity}
+
+Same desk: air at 26 °C, surroundings at 36 °C. You can do **one** thing.
+
+- **A.** Cool the air by 3 °C.
+- **B.** Shade the glass, so the surroundings drop to 29 °C.
+
+Work out both. Which one helps more?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. A: (23 + 36) ÷ 2 = 29.5 °C. B: (26 + 29) ÷ 2 = 27.5 °C. Starting from 31 °C, shade helps by 3.5 °C and cooler air by 1.5 °C.
+:::
+
 ## The Sun Is A Heater
 
 | What the body receives | Roughly | What controls it |
@@ -108,6 +172,46 @@ You cannot sensibly air-condition your way out of a radiant problem. You can sha
 
 ::: {.key}
 Outdoors in the sun, mean radiant temperature is often 20 °C or more above air temperature.
+:::
+
+## The Same Sun, Gathered By Mirrors {.photo background-image="../assets/cases/s05-odeillo.jpg" background-size="cover" background-position="45% 50%" aria-label="A tall curved wall of mirrors reflecting the hillside, with a small tower standing in front of it"}
+
+::: {.place}
+Solar furnace, Odeillo, France, 1969
+:::
+
+Mirrors on the hill send sunlight to this curved wall. The curve focuses it on one spot in the small tower, which can reach 3,500 °C. No fuel is burned.
+
+::: {.look}
+Find the tower. Why must it stand in front of the curve?
+:::
+
+::: {.credit}
+Image: [H. Zell](https://commons.wikimedia.org/wiki/File:Four_solaire_005.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Cropped.
+:::
+
+::: {.notes}
+Keep this picture in mind for Session 6: two famous facades did the same thing to a street by accident.
+:::
+
+## A City Can Hang Up Shade {.photo background-image="../assets/cases/s05-sevilla-toldos.jpg" background-size="cover" background-position="50% 50%" aria-label="Strips of pale cloth hung across a street in Seville. Sun comes through the gaps and makes bright stripes on a yellow building"}
+
+::: {.place}
+Street awnings, Seville, 2012
+:::
+
+The cloth stops the sun before it reaches the paving and the people. At bus stops in Phoenix, shade cut the felt temperature (PET) by about 19 °C.
+
+::: {.look}
+Find the bright stripes on the yellow wall. Where does the sun still get in?
+:::
+
+::: {.credit}
+Image: [Walter Schärer](https://commons.wikimedia.org/wiki/File:Calle_con_toldos.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Cropped.
+:::
+
+::: {.notes}
+Recommended reading: Sam Bloch, "Shade" (Places, 2019): shade is a civic resource, and it is not shared out equally. In 2026 Seville asked the public about new rules that would allow awnings on more streets, faster. Ask who has to stand where the shade ends.
 :::
 
 ## Why Some Surfaces Get Hotter
@@ -125,7 +229,44 @@ The same sun does not heat every material the same way.
 
 
 ::: {.warning}
-Color is a clue, not the whole answer. On the walk, touch it, then measure it.
+Color is a clue, not the whole answer. Compare it with what you measured.
+:::
+
+## Same Sun, Thirty Degrees Apart
+
+:::: {.keyfig}
+![](../assets/cases/s05-roof-temperatures.png){fig-alt="Line chart of three days: the black roof peaks above 70 degrees each afternoon, far above the white roof, green roof and air"}
+
+::: {}
+::: {.place}
+Black, white and green roofs, New York, August 2010 (NASA)
+:::
+
+In the same afternoon sun the black roof reached 70 °C or more. The white roof stayed below 50 °C, and the planted roof near 40 °C.
+
+::: {.look}
+Now look at midnight. Which roof is the coldest?
+:::
+
+::: {.credit}
+Image: [Robert Simmon, NASA Earth Observatory; data from Columbia University](https://science.nasa.gov/earth/earth-observatory/in-the-city-bright-is-the-new-black-77717/), [Public domain (NASA)](https://creativecommons.org/publicdomain/mark/1.0/).
+:::
+:::
+::::
+
+::: {.notes}
+Reflectivity explains the days. Plants and wet soil explain the green line. The nights come back in Session 6. The chart is cropped from five days to three.
+:::
+
+## Quick Question: Two Benches {.activity}
+
+A dark timber bench and a pale concrete bench stand side by side in the sun all day.
+
+- Which surface is hotter at **2 pm**?
+- Which one is still warm at **8 pm**?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. At 2 pm, most likely the timber: it is dark, so it takes in more sun, and it holds little heat, so it warms fast. At 8 pm, the concrete, because it stored more. Link this to their own readings after the break.
 :::
 
 ## Your Infrared Thermometer Can Lie
@@ -133,62 +274,159 @@ Color is a clue, not the whole answer. On the walk, touch it, then measure it.
 ![](../assets/figures/leslies-cube-emissivity.png){.img-frame}
 
 ::: {.caption}
-One cube at one temperature, with different finishes. Shiny metal and glass reflect their surroundings, so the reading is wrong. Measure matte surfaces, or stick on a piece of matte tape first. Image: Wikimedia Commons.
+One cube at one temperature, with different finishes. Shiny metal and glass reflect their surroundings, so the reading is wrong. That is why you scanned bare concrete, and taped anything shiny. Image: Wikimedia Commons.
 :::
 
-## The Climate Walk {.activity}
+## The Floor Is Not That Warm
 
-In each group: one reads, one records, one draws, one watches people.
+:::: {.keyfig}
+![](../assets/cases/s05-eurostar-floor.jpg){fig-alt="Thermal image of a station hall: warm people and screens in red, and their blurred reflections on a blue floor"}
 
-**Five stops:**
+::: {}
+::: {.place}
+Eurostar terminal, St Pancras, London, 2015
+:::
 
-1. paving in full sun
-2. the same paving in shade
-3. under a tree or planted edge
-4. beside a glass or metal facade
-5. a covered route or doorway to an air-conditioned space
+The bright patches on the floor are not warm spots. The floor is polished, so the camera sees reflections of warm people and lit screens.
 
-At each stop, stand still for **two minutes** before you read anything.
+::: {.look}
+Match each patch on the floor to the thing above it.
+:::
 
-## What To Record
+::: {.credit}
+Image: [David Skinner](https://commons.wikimedia.org/wiki/File:Eurostar_Terminal_St._Pancras_(23783503322).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).
+:::
+:::
+::::
 
-| At each stop | How |
-|---|---|
-| time, and sun or shade | on the sheet |
-| air temperature and humidity | sensor at chest height, **shaded from the sun** |
-| ground, wall and overhead surface temperatures | infrared thermometer, matte surfaces only |
-| air movement | none, light, or strong |
-| what people are doing | count and note; **no faces, no names** |
-| how it feels | your own word, before you look at the numbers |
+::: {.notes}
+Polished stone reflects little when you look straight at it, but much more at a low angle like this. So hold your thermometer straight at the surface. It gives only one number, so you would never notice the mistake.
+:::
 
-::: {.caption}
-If a globe thermometer or air speed meter is available, use it at stops 1 and 2 first.
+## Break
+
+Ten minutes. Sit with your climate walk group, and open your readings.
+
+## Put Your Readings Together {.activity}
+
+1. Fill in the shared sheet: three spots, three visits, surface and air.
+2. For each one, work out **surface minus air**.
+3. Mark the visit when the concrete was warmest, and the visit when the *gap* was biggest.
+
+Were they the same visit?
+
+::: {.notes}
+10 min. Expect cloudy-day groups to have small gaps. That is a finding, so ask what the sky was doing.
+:::
+
+## What Is Your Concrete Giving Off? {.activity}
+
+$$
+q \approx 10 \times (T_{surface} - T_{air})
+$$
+
+The answer is in watts for each square meter. The 10 is a rough number for calm, sheltered air.
+
+::: {.example}
+At 9 pm the concrete is 23.5 °C and the air is 18.5 °C. That is 10 × 5 = **50 W/m²**. Ten square meters gives off 500 W, like five people sitting beside you.
+:::
+
+Now do it for your three spots at 9 pm. Check it against your first guess.
+
+::: {.notes}
+15 min. The example numbers are made up. A negative answer means the surface is taking heat in. The 10 combines heat lost to the air and heat radiated away; wind makes it larger.
+:::
+
+## Concrete Stays Warmer Than The Trees
+
+:::: {.keyfig}
+![](../assets/cases/s05-concrete-trees.png){fig-alt="Line chart over 24 hours: four solid lines for a concrete building stay above a dashed line for trees all day and night, peaking near 35 degrees at 4 pm"}
+
+::: {}
+::: {.place}
+University campus, Singapore, 2021-22 (Martin, Ramani and Miller)
+:::
+
+Solid lines: four parts of one concrete building. Dashed line: the trees beside it. At 9 pm the concrete is still about 3 to 4 °C warmer.
+
+::: {.look}
+How much does the concrete cool from 3 pm to 9 pm? And yours?
+:::
+
+::: {.credit}
+Image: [Martin, Ramani and Miller](https://arxiv.org/abs/2210.11663), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+About 6 °C here, averaged by hour from November to March. The chart compares two surfaces, not surface and air, so do not put its gap into the formula. "Position II" is just the name of the camera view.
 :::
 
 ## What This Walk Can And Cannot Show
 
-**It can show** how much sun, shade and surfaces differ within a few steps.
+**It can show** how surfaces a few steps apart differ, and how long concrete stays warm after sunset.
 
 **It cannot show** what August feels like. It is early March. Your weather files from A1 cover that.
 
 ::: {.key}
-Take the *difference* between two stops back to your project, not the temperature itself.
+Take the *difference* between two spots back to your project, not the temperature itself.
 :::
 
-## Back Inside: What Did You Miss? {.activity}
+## A Weather Station On Wheels {.photo background-image="../assets/cases/s05-marty-cart.jpg" background-size="cover" background-position="50% 62%" aria-label="A person seen from behind pulling a cart with a mast of sensors down a sunny street"}
 
-1. Compare your first guess with what you measured.
-2. Find the two stops where **air** was most alike and **surfaces** were most different.
-3. Which one would you rather stand in at 3 pm in July? Why?
+::: {.place}
+MaRTy cart, Sun Valley, Los Angeles, July 2019
+:::
+
+This cart measures radiation arriving from six directions: above, below and four sides. A thermometer reads only the air. A globe is the simple version.
+
+::: {.look}
+What is warming this person besides the air?
+:::
+
+::: {.credit}
+Image: [Middel, Turner, Schneider, Zhang and Stiller](https://doi.org/10.1088/1748-9326/ab87d4), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped.
+:::
 
 ::: {.notes}
-20 min. Put each group's pair on the board. These pairs are the backbone of A2.
+MaRTy is used by Ariane Middel and colleagues to map what people really receive on a street. Your walk measured the surfaces and the air. The cart adds the sun and the sky.
+:::
+
+## What Did The Air Temperature Miss? {.activity}
+
+1. Find the two spots where the **air** was most alike and the **surfaces** were most different.
+2. Estimate the operative temperature for a person at each: average the air and what they see.
+3. Which one would you rather sleep beside in July? Why?
+
+::: {.notes}
+20 min. In direct sun this estimate is too low, so use the shaded spot or the evening visits. Put each group's pair on the board. These pairs are the backbone of A2.
+:::
+
+## The Shadow Keeps The Frost {.photo background-image="../assets/cases/s05-frost-hammer.jpg" background-size="cover" background-position="75% 50%" aria-label="A hillside split by a sharp shadow line: golden and clear above, dark and white with frost below"}
+
+::: {.place}
+Hammer Head, Scottish Borders, November 2013
+:::
+
+The sun has cleared the frost from the upper slope. Below the shadow line it stays. A few steps apart, the air is almost the same and the ground is not.
+
+::: {.look}
+Find the line. What made it?
+:::
+
+::: {.credit}
+Image: [Jim Barton](https://commons.wikimedia.org/wiki/File:Frost_shadow_on_Hammer_Head_-_geograph.org.uk_-_3737630.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0). Cropped.
+:::
+
+::: {.notes}
+This is your pair of spots, drawn by the weather. Cold here, hot in Hong Kong, but the rule is the same: the sun reaches one surface and misses the other.
 :::
 
 ## From Walk To Section
 
 ::: {.example}
-"Stops 1 and 2 were 0.8 °C apart in air temperature. The ground was 14 °C apart. My project has the same situation at the entrance steps, so I will compare the top step in sun with the landing in shade."
+"At 3 pm, spots 1 and 2 were 0.8 °C apart in air temperature. The concrete was 12 °C apart. My project has the same situation at the entrance steps, so I will compare the top step in sun with the landing in shade."
 :::
 
 A2 needs this sentence, with your numbers and your project.
@@ -199,8 +437,7 @@ Example numbers, for format only.
 
 ## Before Session 6 {.checklist}
 
-- Put your group's readings in the shared sheet.
-- Plot them on a plan or section. Keep the measured points visible.
+- Plot your group's readings on a plan or section. Keep the measured points visible.
 - Choose **two positions in your own project** with similar air but different surroundings.
 - Try them in the [Radiant Box Tool](../tools/radiant-box/index.html).
 

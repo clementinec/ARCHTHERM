@@ -10,6 +10,9 @@ project:
     - schedule.qmd
     - assignments.qmd
     - resources.qmd
+    - portable-physics.md
+    - assets/cases/sources.md
+    - starter_kits/climate-walk/README.md
     - starter_kits/hong-kong-climate/README.md
     - starter_kits/same-room-two-climates/README.md
     - starter_kits/energyplus-exposure-state/README.md
@@ -42,10 +45,6 @@ website:
         text: Assignments
       - href: resources.qmd
         text: Resources
-    right:
-      - icon: github
-        href: https://github.com/
-        aria-label: GitHub
   sidebar:
     style: docked
     search: true

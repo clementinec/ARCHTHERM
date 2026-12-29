@@ -41,9 +41,9 @@ A4 design move
 
 | Time | What happens |
 |---|---|
-| First 10 minutes | Everyone together: how it runs |
+| First 5 minutes | Everyone together: how it runs |
 | Next 100 minutes | Defenses in your groups. I join each group for about 25 minutes. |
-| Last 10 minutes | Everyone together: what changed |
+| Last 5 minutes | Everyone together: what changed |
 
 ::: {.key}
 Three minutes to present. Three minutes of questions. One section on screen.
@@ -61,6 +61,32 @@ Groups defend in turn while the instructor is present: six minutes per student, 
 4. **What it achieves, and what it does not** (40 seconds)
 5. **What you would ask or test next** (20 seconds)
 
+## Let The Drawing Do The Talking
+
+:::: {.keyfig}
+![](../assets/cases/s12-qanat-section.png){fig-alt="Section of a house with a basement and a wind tower. Arrows show hot air entering a shaft, turning from red to blue along an underground water channel, rising through the basement and leaving at the top of the tower"}
+
+::: {}
+::: {.place}
+How a wind tower and qanat cool a house (Samuel Bailey, 2009)
+:::
+
+Wind pulls air out of the tower. Hot air is drawn down a shaft, over underground water, and into the room. Six labels, no paragraph, and you can follow it.
+
+::: {.look}
+Follow the arrows with a finger. Could a stranger do that on your section?
+:::
+
+::: {.credit}
+Image: [Samuel Bailey](https://commons.wikimedia.org/wiki/File:Qanat_wind_tower.svg), [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+:::
+:::
+::::
+
+::: {.notes}
+A qanat is an underground water channel. The arrow turns from red to blue where the air cools, so the color does the explaining. This works in hot, dry places such as central Iran. In a humid Hong Kong summer the water would cool the air far less.
+:::
+
 ## Questions You Should Expect
 
 - Which heat does this act on?
@@ -72,6 +98,26 @@ Groups defend in turn while the instructor is present: six minutes per student, 
 
 ::: {.key}
 "I don't know, but here is how I would find out" is a strong answer.
+:::
+
+## Who Is Still Too Hot? {.photo background-image="../assets/cases/s12-site-worker.jpg" background-size="cover" background-position="30% 40%" aria-label="Worker in a helmet with a wide sun visor on a Hong Kong building site, with large yellow fans above and a water bottle in front"}
+
+::: {.place}
+Construction site, Hong Kong, June 2025
+:::
+
+A cooler room does nothing for the people who build it, or who deliver to its door. Say who your move leaves out.
+
+::: {.look}
+Find three things in this picture that help against the heat.
+:::
+
+::: {.credit}
+Image: [Hong Kong Free Press](https://commons.wikimedia.org/wiki/File:A_worker_wears_a_helmet_and_visor_at_a_Hong_Kong_construction_site_during_a_heatwave.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Cropped.
+:::
+
+::: {.notes}
+Answers: the wide helmet visor with its neck cover, the big yellow fans, and the water bottle. All three protect a person, not a building.
 :::
 
 ## While Other Groups Defend {.activity}
@@ -91,6 +137,41 @@ Finish the memo with a partner.
 | Is the evidence honest? (25%) | the same line and hours before and after, a hotter test, a real limit |
 | Does it matter for the design? (30%) | the section changed, or you show why it should not |
 | Does the drawing explain it? (15%) | the before and after are clear without the memo |
+
+## Lift The Flap, See The Move
+
+::: {.place}
+Humphry Repton, Water at Wentworth, Yorkshire
+:::
+
+Repton showed clients their land today, then lifted a paper flap to show the change. The view stays the same, so you see only the move.
+
+:::: {.picks .two}
+::: {}
+![](../assets/cases/s12-repton-before.jpg){fig-alt="Colored print of a park with trees, a dry field and cows" style="object-position: 50% 60%"}
+
+**Before** The field as it was.
+:::
+
+::: {}
+![](../assets/cases/s12-repton-after.jpg){fig-alt="The same view with a lake, a bridge and boats; the lifted paper flap shows at the right edge" style="object-position: 50% 60%"}
+
+**After** The same view, with water.
+:::
+
+::::
+
+::: {.look}
+Name the move in five seconds. Could a stranger do that with yours?
+:::
+
+::: {.credit}
+Images, left to right: [Humphry Repton](https://commons.wikimedia.org/wiki/File:Humphry_Repton00.jpg), Public domain; [Humphry Repton](https://commons.wikimedia.org/wiki/File:Humphry_Repton01.jpg), Public domain. Cropped.
+:::
+
+::: {.notes}
+This is the 15% question: does the drawing explain it? Same view, same scale, one change. Repton was selling, though: his flap has no test and no limit, and A4 needs both.
+:::
 
 ## Final Package {.checklist}
 

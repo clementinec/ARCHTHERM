@@ -28,7 +28,11 @@ A1 to A4 use the same four questions.
 
 Software skill earns nothing by itself. A simple method that is right and clearly explained can get the highest grade.
 
-**First guesses** are pass/fail for trying. Seven attempts out of nine earns the full 5%. Wrong answers cost nothing.
+**First guesses** work like a participation score. Short questions are asked in every one of Sessions 1-9. You answer on your own drawing and get credit for trying, right or wrong. Answering once earns the full 5%.
+
+**Individual work** is 95% of your grade. Only the shared reading in A1 (5%) is marked in pairs.
+
+**A-range grades** (A+, A and A-) are capped at 30% of the class, as the program requires. Work is first marked against the four questions above. Final grades are then moderated by overall mark so that the cap is met.
 
 ## Using Your Thesis Or Studio Project
 
@@ -44,6 +48,14 @@ With your permission, selected A1 and A4 pages go into a shared class booklet on
 **20%. Due Friday, February 19. Part in pairs, part on your own.**
 
 *What does Hong Kong's climate offer your building, and what does it threaten, now and later?*
+
+::: {.page-figure}
+![](assets/cases/p-a1-humboldt.jpg){.page-photo fig-alt="Cross-section of a mountain with plant names written inside it and columns of measurements on both sides" style="object-position: center"}
+
+**Humboldt and Bonpland, 1807.** One mountain in section, with columns for air temperature, humidity and more at the same heights. Your site spread does this for a building.
+
+[Image: [Alexander von Humboldt and Aimé Bonpland; Zentralbibliothek Zürich](https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Z%C3%BCrich_-_Ideen_zu_einer_Geographie_der_Pflanzen_nebst_einem_Naturgem%C3%A4lde_der_Tropenl%C3%A4nder_-_000012142.jpg), Public domain.]{.page-credit}
+:::
 
 **In pairs: the shared reading.** Five small panels, each with one chart or sketch and one sentence that tells a designer what to do.
 
@@ -66,16 +78,24 @@ Include the present and the 2080s. Give a range, not one number.
 **Start from** the [Hong Kong Climate Summary](starter_kits/hong-kong-climate/README.md).
 
 ::: {.callout-simple}
-**A good claim has a number with its range, a place on the drawing, a person, and a reason.** "By the 2080s, hot nights rise from 35 to between 53 and 153 a year. The top-floor dormitory has one window and a concrete roof, so it cannot cool before people sleep."
+**A good claim has a number with its range, a place on the drawing, a person, and a reason.** "By the 2080s, hot nights in our weather files rise from 35 to between 53 and 153 a year. The top-floor dormitory has one window and a concrete roof, so it cannot cool before people sleep."
 :::
 
-**Marks:** the shared reading and your own spread are marked together. Partners get the same mark for the shared panels.
+**Marks:** the shared reading counts for 5% of the course, and partners get the same mark for it. Your own spread counts for 15%.
 
 ## A2 Radiant Section
 
 **20%. Due Friday, March 19. On your own, using your group's measurements.**
 
 *Why do two places with the same air temperature feel different?*
+
+::: {.page-figure}
+![](assets/cases/s01-spinlab-seats.jpg){.page-photo fig-alt="Two black test figures at desks on either side of a test office with a wide window" style="object-position: center"}
+
+**SPINLab test room, Tainan, Taiwan, 2024.** Two figures, one room. One sits by the glass and one sits further in. Your section explains why they would feel different.
+
+[Image: [Hsing-Yun Huang et al., Energies 17(6), 1388](https://www.mdpi.com/1996-1073/17/6/1388), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).]{.page-credit}
+:::
 
 One section of your project with two people in it.
 
@@ -95,6 +115,14 @@ One section of your project with two people in it.
 
 *What fails later that works now?*
 
+::: {.page-figure}
+![](assets/cases/p-a3-thermograph.jpg){.page-photo fig-alt="Old recording thermometer with a pen arm resting on a paper drum marked in hours and degrees" style="object-position: 40% 40%"}
+
+**Thermograph, Kolkata, 2012.** A pen writes the temperature on a turning drum, hour after hour. A3 asks for that record twice: today and in the 2080s.
+
+[Image: [Biswarup Ganguly](https://commons.wikimedia.org/wiki/File:Thermograph_-_Kolkata_2012-01-23_8703.JPG), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0).]{.page-credit}
+:::
+
 One page. Same room, same person, same hours, same line. Only the weather changes.
 
 - a plot of operative temperature today and in the 2080s
@@ -110,6 +138,14 @@ One page. Same room, same person, same hours, same line. Only the weather change
 **35%. Defended in Session 12, online. Files due Friday, April 30. On your own.**
 
 *What should the design change, and does it still work in a hotter future?*
+
+::: {.page-figure}
+![](assets/cases/p-a4-repton-before-after.jpg){.page-photo fig-alt="Two states of one print, one above the other: people behind a tall fence, then the same trees with open land and cattle" style="object-position: center"}
+
+**Humphry Repton, 1795.** Flap down: a fence. Flap up: the open view. Draw your before and after this plainly.
+
+[Image: [Humphry Repton; The Metropolitan Museum of Art](https://commons.wikimedia.org/wiki/File:Sketches_and_Hints_on_Landscape_Gardening_MET_DP105013.jpg), [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).]{.page-credit}
+:::
 
 1. **Before and after section.** One move, drawn.
 2. **One-page memo**, written as a brief to an environmental consultant: the situation, what fails, the move, what it achieves, and what you need from them.

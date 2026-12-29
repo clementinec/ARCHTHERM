@@ -74,6 +74,26 @@ Each row includes:
 It describes an open weather station, not your street or your courtyard.
 :::
 
+## A Weather Station Measures Shaded Air {.photo background-image="../assets/cases/s02-hko-thermometer-shed.jpg" background-size="cover" background-position="85% 50%" aria-label="Low thatched shed on short white posts on a lawn, with a modern weather instrument on a tripod beside it."}
+
+::: {.place}
+Thermometer shed, Hong Kong Observatory, photo 2007
+:::
+
+The thatched roof keeps sun and rain off the thermometers while air moves through. So the file gives the temperature of shaded air, not what a person in the sun feels.
+
+::: {.look}
+What is holding the heat off the thermometers here?
+:::
+
+::: {.credit}
+Image: [Stewart ~ 惡龍](https://commons.wikimedia.org/wiki/File:Meteorological_Instruments_-_TST_Observatory,_HK_-_2007-03-25_09h47m_DSC07454.JPG), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5). Cropped.
+:::
+
+::: {.notes}
+The shed has a double palm-leaf roof with an air gap, and the bulbs sit about 1.25 m above the ground. It is also a good small building: shade, a ventilated cavity and open sides.
+:::
+
 ## Hong Kong Through The Year
 
 ![](../assets/figures/hk-monthly-climate.svg){.img-frame fig-alt="Monthly average daily low to high temperature and dew point for Hong Kong in the 2020s"}
@@ -96,6 +116,32 @@ From May to October, only about one night-time hour in five is below 26 °C.
 Night-time here means 10 pm to 7 am. 344 of 1,656 hours, same files.
 :::
 
+## Olgyay Turned Climate Into Moves
+
+:::: {.keyfig}
+![](../assets/cases/s02-olgyay-jakarta.jpg){fig-alt="Chart of air temperature against relative humidity with a gray comfort zone, lines for air movement above it, lines for radiation below it, and twelve sloping black lines for the months."}
+
+::: {}
+::: {.place}
+Olgyay bioclimatic chart for Jakarta (Santy et al., 2017)
+:::
+
+Each black line is one month in Jakarta. The gray area is comfortable. Above it, the chart asks for moving air. Below it, the chart asks for sun.
+
+::: {.look}
+Does any month stay inside the gray zone all day?
+:::
+
+::: {.credit}
+Image: [Santy et al., Buildings 7(1), 24](https://www.mdpi.com/2075-5309/7/1/24), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+This is the idea in the Olgyay reading: plot the climate first, then choose the design move. The study concludes that shade is needed in every month in Jakarta. Ask where a Hong Kong January would sit.
+:::
+
 ## Resource Or Threat?
 
 | | A resource when... | A threat when... | What you draw |
@@ -105,6 +151,91 @@ Night-time here means 10 pm to 7 am. 344 of 1,656 hours, same files.
 | **Night air** | it cools the structure, late autumn to spring | it is too warm to help, June to September | a path for air past exposed mass |
 | **Dry air** | it dries the building, November to February | rarely, here | ventilated cavities and storage |
 | **Sky** | roofs and courts lose heat to a clear night sky | cloud and humidity block it | sky view from surfaces that need to cool |
+
+## Sun: Stop It Outside {.photo background-image="../assets/cases/s02-tower-of-shadows.jpg" background-size="cover" background-position="70% 50%" aria-label="Empty concrete frame with deep vertical and horizontal fins on several levels, standing in dry grass."}
+
+::: {.place}
+Tower of Shadows, Le Corbusier, Chandigarh, India
+:::
+
+Le Corbusier built this open concrete frame to show how to control the sun. Three sides have fins. The north side does not. The fins stop sun before it reaches a room.
+
+::: {.look}
+Where does the sun still get in?
+:::
+
+::: {.credit}
+Image: [Nicholas.iyadurai](https://commons.wikimedia.org/wiki/File:Chandigarh_Capitol_Complex_-_Le_Corbusier_-_Hall_of_Shadows.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+It is a demonstration of shade, not a working building. Ask which side students would leave open in Hong Kong, and when the west side fails.
+:::
+
+## Wind: The Verandah That Got Glazed
+
+::: {.place}
+Lui Seng Chun, W. H. Bourne, Mong Kok, Hong Kong, 1931
+:::
+
+The deep verandahs gave these rooms shade and wind. A 2011-12 conversion to a Chinese medicine center closed them with glass and added air conditioning.
+
+:::: {.picks .two}
+::: {}
+![](../assets/cases/s02-lui-seng-chun-2007.jpg){fig-alt="Four-story corner shophouse with open, deep verandahs on every floor." style="object-position: center"}
+
+**2007: open** Shaded edge. Air moves through.
+:::
+
+::: {}
+![](../assets/cases/s02-lui-seng-chun-2018.jpg){fig-alt="The same corner building with curved glass filling the verandahs, on a busy street." style="object-position: center"}
+
+**2018: glazed** Still shaded. Now a machine cools the air.
+:::
+
+::::
+
+::: {.look}
+Which of the two still uses the climate?
+:::
+
+::: {.credit}
+Images, left to right: [OLAMB](https://commons.wikimedia.org/wiki/File:HK_LSC_Lui_Seng_Chun_1.JPG), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5); [N509FZ](https://commons.wikimedia.org/wiki/File:Lui_Seng_Chun_(20181126120037).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+Not a story about good and bad: a clinic on a noisy, busy corner has real reasons to close the edge. Ask what was gained, what was lost, and whether both could be kept.
+:::
+
+## Dry Air Can Do Work {.photo background-image="../assets/cases/s02-drying-house-crop.jpg" background-size="cover" background-position="center" aria-label="Mud-brick building with walls full of regular holes, on dry open ground under a blue sky."}
+
+::: {.place}
+Grape-drying houses (chunche), Turpan, Xinjiang, China
+:::
+
+Holes in these walls let dry wind through to hanging grapes. The air carries the water away, and in about 40 days the grapes are raisins.
+
+::: {.look}
+How much of the wall is brick, and how much is hole?
+:::
+
+::: {.credit}
+Image: [Sadiq Setiniyaz](https://commons.wikimedia.org/wiki/File:Chunche.jpg), [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/). Cropped.
+:::
+
+::: {.notes}
+Hong Kong air is never this dry. November to February comes closest, and the same idea sits behind ventilated cavities and dry storage.
+:::
+
+## Second Look {.activity}
+
+Go back to the free thing you named, and its months. Would you change either one?
+
+In which month does the same thing start to work **against** you?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. Night air helps from late autumn to spring, not from June to September. Wind still helps a person in summer, but brings in humid air. Winter sun becomes a summer problem on west glass.
+:::
 
 ## Humidity Changes What Heat Means
 
@@ -124,6 +255,32 @@ $$
 
 `p_v` is water vapor pressure. `p_sat(T_a)` is saturation vapor pressure at the same air temperature.
 :::
+:::
+
+## A Wet Sleeve Reads The Air
+
+:::: {.keyfig}
+![](../assets/cases/s02-sling-psychrometer-crop.jpg){fig-alt="Two glass thermometers side by side in a dark frame with a wooden handle. One bulb is covered by a white fabric sleeve."}
+
+::: {}
+::: {.place}
+Sling psychrometer
+:::
+
+Swing it by the handle. Water leaving the white sleeve cools that thermometer, as sweat cools skin. The drier the air, the bigger the gap between the two readings.
+
+::: {.look}
+Which thermometer reads lower? What if the air is already full of water?
+:::
+
+::: {.credit}
+Image: [CambridgeBayWeather](https://commons.wikimedia.org/wiki/File:Sling_psychrometer.JPG), Public domain.
+:::
+:::
+::::
+
+::: {.notes}
+In very humid air the two readings almost meet, and sweat stops working for the same reason. This is the wet-bulb line on the next chart, held in one hand.
 :::
 
 ## The Psychrometric Chart
@@ -151,6 +308,43 @@ You do not need to memorize this. Remember that warm air at 80% humidity and war
 :::
 :::
 
+## Givoni Put Buildings On The Chart
+
+:::: {.keyfig}
+![](../assets/cases/s02-givoni-jakarta.jpg){fig-alt="Psychrometric chart with twelve blue monthly lines for Jakarta and colored outlines for comfort, ventilation, thermal mass and evaporative cooling"}
+
+::: {}
+::: {.place}
+Jakarta on a Givoni chart (Santy et al., 2017)
+:::
+
+Each blue line is one month in Jakarta. Each colored outline is a strategy. Natural ventilation helps in every month. High thermal mass (HT) is suggested only for September and October.
+
+::: {.look}
+Find lines 9 and 10. How are those months different from the rest?
+:::
+
+::: {.credit}
+Image: [Santy, Matsumoto, Tsuzuki and Susanti, Buildings 7(1), 24](https://www.mdpi.com/2075-5309/7/1/24), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+Answer: they are the driest months, with the hottest afternoons, so their lines run past the ventilation outline. Recommended reading: Givoni, Man, Climate and Architecture. Jakarta is hot and humid all year, so it is closer to a Hong Kong summer than most textbook examples. The Olgyay chart earlier uses the same city and the same paper.
+:::
+
+## Quick Question: Two Rooms At 30 °C {.activity}
+
+Room A is at **50%** humidity. Room B is at **80%**.
+
+1. In which room does sweat dry faster?
+2. Each room has a patch of wall at 22 °C. Which wall gets wet?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. Sweat dries faster in A. The wall in B gets wet: moisture condenses on anything below about 26 °C in Room B, but only below about 18 °C in Room A. Read both off the chart.
+:::
+
 ## A Typical Year Leaves Things Out
 
 Most weather files describe a typical year. That is useful for comparing designs, but the worst heatwaves are missing by definition.
@@ -161,6 +355,45 @@ Before you use one, ask:
 - Does it include the hot nights before the hot day?
 - Am I using sun, humidity and wind, or only temperature?
 - Which years was it made from?
+
+## Summer 2003 Was Not Typical
+
+:::: {.keyfig}
+![](../assets/cases/s02-europe-2003-heat.jpg){fig-alt="Map of western Europe colored from blue to red. Most of France is red, with the darkest red in the south and center."}
+
+::: {}
+::: {.place}
+Land surface temperature, July 2003 compared with July 2001 (NASA)
+:::
+
+Deep red means the ground was 10 °C hotter than in the same month two years before. A typical-year file would leave this summer out.
+
+::: {.look}
+Where is the deepest red? Where was it cooler instead?
+:::
+
+::: {.credit}
+Image: [Reto Stöckli and Robert Simmon, NASA Earth Observatory](https://commons.wikimedia.org/wiki/File:Canicule_Europe_2003.jpg), Public domain.
+:::
+:::
+::::
+
+::: {.notes}
+One study counts more than 70,000 additional deaths in Europe that summer. In Paris, many victims were older women living alone on the top floors of poorly ventilated walk-ups, so this is also a question about buildings.
+:::
+
+## Quick Question: Is This File Enough? {.activity}
+
+You have one typical-year weather file.
+
+- **A.** Which of two window sizes is better in an ordinary summer?
+- **B.** Is an 80-year-old safe here in a heatwave?
+
+Which one can the file answer? What would you need for the other?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. A, yes: it compares two designs in the same ordinary weather. B, no: the worst heatwaves are left out. You would need a real hot spell from station records, and something about the person.
+:::
 
 ## Worked Example: A West-Facing Studio
 
@@ -175,6 +408,26 @@ Before you use one, ask:
 One resource, one threat, one design move. That is all a climate reading has to deliver.
 :::
 
+## Towers In A Row Block Wind {.photo background-image="../assets/cases/s02-city-garden-wall.jpg" background-size="cover" background-position="60% 100%" aria-label="A row of tall white housing towers standing close together along the harbor."}
+
+::: {.place}
+City Garden, North Point, Hong Kong (photo 2008)
+:::
+
+These waterfront towers stand side by side. Behind similar rows on the Kowloon coast, researchers measured wind about four times slower than in front.
+
+::: {.look}
+Where could the sea wind get through?
+:::
+
+::: {.credit}
+Image: [Baycrest](https://commons.wikimedia.org/wiki/File:City_Garden.jpg), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5). Cropped.
+:::
+
+::: {.notes}
+The averages were 10.5 m/s in front of the towers and about 2.5 m/s behind them. The photo is North Point, but the measurements are from Kowloon.
+:::
+
 ## Tools You Can Use
 
 | Route | Good for | Status |
@@ -182,10 +435,36 @@ One resource, one threat, one design move. That is all a climate reading has to 
 | [Hong Kong climate summary](../starter_kits/hong-kong-climate/README.md) | the numbers and charts in these slides | ready |
 | [CBE Clima Tool](https://clima.cbe.berkeley.edu/) | reading any weather file in a browser | public |
 | Ladybug for Grasshopper | sun and wind on your own model | optional |
-| sAMY Grasshopper component | present and future Hong Kong files inside Rhino | **link update pending** |
+| sAMY Grasshopper plug-in | present and future Hong Kong files inside Rhino | **tentative (TBU)** |
 
 ::: {.caption}
 Any route is fine, including a spreadsheet. The marks are for the reading, not the tool.
+:::
+
+## West Sun Comes With Hot Air
+
+:::: {.keyfig}
+![](../assets/cases/s02-clima-sun-path-crop.png){fig-alt="Sun path chart with solar direction across the bottom and solar height up the side. Dots are dark blue in winter and orange to yellow in summer afternoons."}
+
+::: {}
+::: {.place}
+CBE Clima Tool, sun path chart (Betti et al., 2022)
+:::
+
+Each dot is one hour, placed where the sun is and colored by air temperature. The afternoon side is hotter, so west glass gets strong sun and hot air together.
+
+::: {.look}
+Compare the left half, morning, with the right half, afternoon.
+:::
+
+::: {.credit}
+Image: [Betti, Tartarini, Nguyen and Schiavon, CBE Clima Tool](https://arxiv.org/abs/2212.04609), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+Clima draws this for any weather file in a browser. The example is a place with cold winters and hot summers, not Hong Kong, so ask students to load the Hong Kong file and describe what changes.
 :::
 
 ## Break
@@ -214,7 +493,7 @@ Draft five small panels. One chart or sketch and one sentence each.
 |---|---|
 | "July is hot and humid." | "In July, opening the window at night will not cool this building." |
 | "Wind is mostly from the east." | "Open the east side, and check whether the tower next door blocks it." |
-| "Winter is mild." | "For four or five months this building should need no cooling at all." |
+| "Winter is mild." | "From November to April this building should need no cooling at all." |
 
 ::: {.key}
 Every panel needs the right-hand kind of sentence.

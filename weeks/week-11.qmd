@@ -42,7 +42,7 @@ A4 design move
 | Time | What happens |
 |---|---|
 | First 10 minutes | One worked example |
-| Next 100 minutes | I join each group for about 25 minutes. The others work on the breakout task. |
+| Next 90 minutes | I join each group for about 22 minutes. The others work on the breakout task, and can browse the pictures in this deck. |
 | Last 10 minutes | Each group reports one result |
 
 ::: {.key}
@@ -60,6 +60,41 @@ You leave with **a revised section** and a clear answer: enough, not enough, or 
 
 ::: {.key}
 If you change two things at once, you will not know which one mattered.
+:::
+
+## Same Plane, Different Weather
+
+::: {.place}
+McKinley Climatic Laboratory, Florida, 2025
+:::
+
+This indoor lab froze one plane, then heated it, from about -26 to 38 °C. The plane stays the same. Only the weather changes. Your test works the same way.
+
+:::: {.picks .two}
+::: {}
+![](../assets/cases/s11-lab-ice.jpg){fig-alt="Gray training jet inside a large metal-walled test hall, its clear canopy covered with ice" style="object-position: 50% 50%"}
+
+**Cold** An icing test. The canopy frosts over.
+:::
+
+::: {}
+![](../assets/cases/s11-lab-heat.jpg){fig-alt="The same type of jet, seen from the same side, under a wide rack of bright lamps" style="object-position: 40% 50%"}
+
+**Hot** Rows of lamps heat it from above.
+:::
+
+::::
+
+::: {.look}
+What stayed exactly the same in both? Write that list for your room.
+:::
+
+::: {.credit}
+Images, left to right: [Samuel King Jr](https://commons.wikimedia.org/wiki/File:The_T-7A_Red_Hawk_endures_a_cockpit_icing_test_in_the_McKinley_Climatic_Lab_at_Eglin_Air_Force_Base,_Florida._May_30,_2025.jpg), Public domain; [Matt Veasley](https://commons.wikimedia.org/wiki/File:A_T-7A_Red_Hawk_sits_under_bright_lights_used_to_create_heat_in_the_McKinley_Climatic_Lab_at_Eglin_Air_Force_Base,_Florida_June_16th.jpg), Public domain. Cropped.
+:::
+
+::: {.notes}
+Building labs do this too: Energy House 2.0 in Salford, England, puts full-size houses in a chamber that makes sun, wind, rain and snow.
 :::
 
 ## Worked Example: Shade And Roof
@@ -83,6 +118,41 @@ Degree-hours above 28 °C while sleeping, May to October. Medians of five climat
 The first two are worth building. The third tells you what else the design needs.
 :::
 
+## Then Someone Measured It
+
+::: {.place}
+Edith Green-Wendell Wyatt Building, Portland, Oregon
+:::
+
+By 2013 this tower had outside shade, a new skin and new cooling. Its measured energy use is about 60% below typical US offices. How much came from the shade?
+
+:::: {.picks .two}
+::: {}
+![](../assets/cases/s11-egww-before.jpg){fig-alt="Concrete office facade in 2008 with rows of dark windows and no outside shade" style="object-position: 50% 50%"}
+
+**Before, 2008** Windows open to the sun.
+:::
+
+::: {}
+![](../assets/cases/s11-egww-after.jpg){fig-alt="The same building in 2021, its glass covered by a screen of thin vertical tubes" style="object-position: 50% 50%"}
+
+**After, 2021** A screen shades the west side.
+:::
+
+::::
+
+::: {.look}
+Find the glass in both pictures. Where does the sun stop now?
+:::
+
+::: {.credit}
+Images, left to right: [M.O. Stevens](https://commons.wikimedia.org/wiki/File:Green_Wyatt_Federal_Building_vertical_-_Portland,_Oregon.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); [Steve Morgan](https://commons.wikimedia.org/wiki/File:Edith_Green_-_Wendell_Wyatt_Bldg_in_Portland_after_2009-2013_renovation_-_from_west,_2021.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+Nobody can say from these numbers, because many things changed at once. That is why A4 changes one. The Berkeley study did no comfort survey; the owner reports that 75% of occupants are satisfied.
+:::
+
 ## Breakout Task 1: Try To Break It {.activity}
 
 One project at a time, ten minutes each. The group picks the hardest fair test:
@@ -94,6 +164,61 @@ One project at a time, ten minutes each. The group picks the hardest fair test:
 - a power cut on the third hot day
 
 Does the move still help? What fails first?
+
+## What If The Power Goes Out?
+
+::: {.place}
+Northeast blackout, August 2003 (NOAA satellite)
+:::
+
+About 55 million people lost power on a day when New York reached 33 °C. The city had about 90 more deaths than expected.
+
+:::: {.picks .two}
+::: {}
+![](../assets/cases/s11-blackout-before.jpg){fig-alt="Satellite night view of the northeast United States with very bright city lights around New York" style="object-position: 50% 50%"}
+
+**The Night Before** August 13, 9:21 pm
+:::
+
+::: {}
+![](../assets/cases/s11-blackout-after.jpg){fig-alt="The same satellite view one night later. Long Island and much of New York State are dark and the New York City glow is far smaller" style="object-position: 50% 50%"}
+
+**The Blackout** August 14, 9:03 pm
+:::
+
+::::
+
+::: {.look}
+Find New York and Long Island in both. On your third hot day, what still works?
+:::
+
+::: {.credit}
+Images, left to right: [NOAA / Defense Meteorological Satellite Program](https://commons.wikimedia.org/wiki/File:2003_North_American_Blackout_Before.jpg), Public domain; [NOAA / Defense Meteorological Satellite Program](https://commons.wikimedia.org/wiki/File:2003_North_American_Blackout_After.jpg), Public domain. Cropped.
+:::
+
+::: {.notes}
+This is the "power cut on the third hot day" test. Not all 90 deaths were from heat: accidents and other illness are in the count. The gray haze on the right of both images looks like sensor noise, not city light, and the lights sit slightly off the map outlines.
+:::
+
+## Same Setting, Different Heat {.photo background-image="../assets/cases/s11-hk-ac-wall.jpg" background-size="cover" background-position="25% 50%" aria-label="Old Hong Kong wall with four sets of windows and many different air conditioners"}
+
+::: {.place}
+Wan Chai, Hong Kong, 2016
+:::
+
+Two flats can set the AC to the same number and still get different heat. Sun, old walls and the person inside are not on the remote.
+
+::: {.look}
+Pick two windows. What could make one room hotter at the same setting?
+:::
+
+::: {.credit}
+Image: [Dan Riñon](https://commons.wikimedia.org/wiki/File:Hong_Kong_(Unsplash_IOE3kREzq08).jpg), [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en). Cropped.
+:::
+
+::: {.notes}
+Recommended reading: Guo (2026), "Equal Cooling Setpoints, Unequal Thermal Outcomes" (Energy, 142403).
+:::
 
 ## Breakout Task 2: Write The Memo's First Line {.activity}
 
@@ -113,6 +238,26 @@ Read it to the group. Can they repeat it back?
 
 ::: {.key}
 Part 5 is the most useful skill here. In practice, you will write that list for the rest of your career.
+:::
+
+## The Consultant Asked For A Tower {.photo background-image="../assets/cases/s11-central-tower-skyline.jpg" background-size="cover" background-position="50% 50%" aria-label="Tall open stone spire on the roof of the Palace of Westminster, with a dark metal turret on its left and a stubby stone shaft on its right"}
+
+::: {.place}
+Central Tower, Palace of Westminster, London (photo from Victoria Tower Gardens)
+:::
+
+Dr. Reid wanted one great chimney for stale air and the smoke of about 400 fires. The plan was dropped in 1846. A shorter tower was built anyway.
+
+::: {.look}
+Count the smaller turrets and shafts beside the spire. Which could be carrying air?
+:::
+
+::: {.credit}
+Image: [Elliott Brown](https://commons.wikimedia.org/wiki/File:Central_Tower_from_the_Victoria_Tower_Gardens.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Cropped.
+:::
+
+::: {.notes}
+Many smaller local shafts did the job instead, and the tower only served the lobby below it. Reid and the architect, Charles Barry, quarreled for years, and Reid was dismissed in 1852. Part 5 of the memo, "What I need from you," is the cheap way to avoid this.
 :::
 
 ## Limits Worth Stating

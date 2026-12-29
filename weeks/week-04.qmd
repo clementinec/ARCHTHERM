@@ -45,6 +45,10 @@ A1 was about the climate outside. From today the question is what reaches a pers
 A room is not hot by itself. It is hot for someone, doing something, for some length of time.
 :::
 
+::: {.notes}
+The fullest deck of the semester. If time runs short, skip "Open Windows Move The Comfort Line" first, then "Your Breath Shows Your Heat" and "Neutral Is Not The Only Goal".
+:::
+
 ## First Guess {.activity}
 
 Two people sit in the same room at 29 °C.
@@ -68,6 +72,32 @@ Three minutes, on paper. Credit is for trying.
 Original course diagram. Air, surfaces, sweat and contact. In a hot room, some of these run backwards and add heat.
 :::
 
+## Your Hand Leaves Heat Behind
+
+:::: {.keyfig}
+![](../assets/cases/s04-hand-heat.jpg){fig-alt="The same hand three times: normal photo, thermal image glowing yellow, and the warm handprint left on the surface after the hand was removed"}
+
+::: {}
+::: {.place}
+One hand, three pictures, Mérida, Spain, 2019
+:::
+
+Middle: warm skin glows in infrared, sending heat to cooler things around it. Right: the hand is gone, but the surface is still warm. That heat left by contact.
+
+::: {.look}
+Which parts of the hand really touched the surface?
+:::
+
+::: {.credit}
+Image: [Amfeli](https://commons.wikimedia.org/wiki/File:Mano_en_el_espectro_visible_y_en_el_infrarrojo_t%C3%A9rmico.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+:::
+:::
+::::
+
+::: {.notes}
+Two of the four arrows in one picture: radiation in the middle, contact on the right. Air and sweat are also at work, but this camera does not show them.
+:::
+
 ## The One Equation For Today
 
 ::: {.equation-card}
@@ -83,6 +113,32 @@ $$
 Every design move in this course changes one of these terms. Always say which one.
 :::
 
+## When Heat Cannot Leave, It Stays
+
+:::: {.keyfig}
+![](../assets/cases/s04-core-temperature.png){fig-alt="Line chart of core temperature over eight hours at 22, 26, 31 and 36 degrees Celsius; the two hotter lines climb and then level off"}
+
+::: {}
+::: {.place}
+Core temperature of older adults (Meade et al., 2024)
+:::
+
+Sixteen people aged 66 to 78 spent eight hours in a test room. At 26 °C their core temperature rose very little. At 31 °C it climbed for about five hours.
+
+::: {.look}
+Follow the 31 °C line. In which hour does it stop climbing?
+:::
+
+::: {.credit}
+Image: [Meade, Akerman, Notley, Kirby, Sigal and Kenny](https://doi.org/10.1289/EHP13159), [Public domain (Environmental Health Perspectives, U.S. NIEHS)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10852046/).
+:::
+:::
+::::
+
+::: {.notes}
+This is the "heat stored" term, measured at 45% humidity with people from Ottawa, a cooler climate, so do not copy the 26 °C limit straight to Hong Kong. Ignore the shaded bands and the letter B; they belong to other tests in the paper.
+:::
+
 ## What Architects Control
 
 | How heat moves | What you can draw |
@@ -95,6 +151,49 @@ Every design move in this course changes one of these terms. Always say which on
 
 ::: {.key}
 Point to one row that your project already uses, and one it ignores.
+:::
+
+## Four Ways People Really Cool Down
+
+Each picture works on a different row of the table: moving air, sun, evaporation, contact.
+
+:::: {.picks .four}
+::: {}
+![](../assets/cases/s04-star-ferry-fan.jpg){fig-alt="Old round wall fan with two dark blades in a wire cage at the Star Ferry pier" style="object-position: 70% 50%"}
+
+**Move The Air** Wall fan, Tsim Sha Tsui Star Ferry pier.
+:::
+
+::: {}
+![](../assets/cases/s04-kom-u-stall.jpg){fig-alt="Large striped parasol shading boxes of fruit on a sunny Hong Kong street" style="object-position: 10% 50%"}
+
+**Block The Sun** Parasol, fruit stall, Sheung Wan.
+:::
+
+::: {}
+![](../assets/cases/s04-mist-shade.jpg){fig-alt="Large yellow fans blowing mist over people waiting under green shade sails" style="object-position: 8% 50%"}
+
+**Evaporate Water** Mist fans, studio queue, Los Angeles.
+:::
+
+::: {}
+![](../assets/cases/s04-hk-pool.jpg){fig-alt="Two swimmers in a pale blue public pool in Hong Kong" style="object-position: 72% 50%"}
+
+**Touch Something Cool** Public pool, Hong Kong.
+:::
+
+::::
+
+::: {.look}
+Which of these still helps when the air is hot and damp?
+:::
+
+::: {.credit}
+Images, left to right: [Sarah Joy](https://commons.wikimedia.org/wiki/File:Fan_at_the_Tsim_Sha_Tsui_Star_Ferry_Pier.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0); [Romtaurtvarys](https://commons.wikimedia.org/wiki/File:HK_Sheung_Wan_Kom_U_Street_stall_visitors_sun_beach_umbrella_Queen%27s_Road_West_Sept-2012.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); [rds323](https://commons.wikimedia.org/wiki/File:The_Tonight_Show_with_Conan_O%27Brien_17_072209.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0); [Hong Kong Free Press](https://commons.wikimedia.org/wiki/File:Two_men_swim_in_a_swimming_pool_during_a_heatwave_in_Hong_Kong.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Cropped.
+:::
+
+::: {.notes}
+Shade, moving air and cool water still help. Mist works best in dry air: in a humid Hong Kong August the drops dry slowly and people just get wet.
 :::
 
 ## The Standard Person
@@ -115,15 +214,99 @@ The "standard" person is one body, doing one thing. Yours may not be.
 Simple arithmetic with common textbook activity values. For what this does to building models, see Guo, Sun and Xu (2025), "Correcting the 120-Watt Assumption."
 :::
 
+## Your Breath Shows Your Heat
+
+:::: {.keyfig}
+![](../assets/cases/s04-calorimetry-mask.jpg){fig-alt="A seated person wearing a breathing mask joined by a tube to a small machine whose screen reads 1747"}
+
+::: {}
+::: {.place}
+Indirect calorimeter, 2007
+:::
+
+This device reads the oxygen in your breath to work out your heat. The screen says 1,747 kcal a day at rest. That is about 85 W, not 120.
+
+::: {.look}
+Find 1747 on the screen. Are you making more or less than that right now?
+:::
+
+::: {.credit}
+Image: [Cosmed](https://commons.wikimedia.org/wiki/File:Indirect_calorimetry_with_face_mask.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+:::
+:::
+::::
+
+::: {.notes}
+1,747 kcal a day x 4,184 J, divided by 86,400 seconds, is 85 W. The 120 beside it on the screen is a percentage of the expected value, not watts, so point that out. Sitting in class takes a little more than full rest. Read with Guo, Sun and Xu (2025), "Correcting the 120-Watt Assumption."
+:::
+
+## Quick Question: Ten People In A Lounge {.activity}
+
+Ten older adults sit still in a care-home lounge. The building model assumes ten **standard** people.
+
+1. How many watts too many does it assume?
+2. Does that make the residents safer in the heat?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. 10 × 126 = 1,260 W against 10 × 87 = 870 W, so about 390 W too many. The people heat the room less than the model says, but that does not make them safer: they also sweat less and may not notice the heat.
+:::
+
 ## Who Gets Left Out
 
 | Person | What is different | What it means for a room |
 |---|---|---|
 | older adults | sweat less, may not notice the heat | cannot rely on them to act in time |
 | young children | heat up faster, depend on others | someone else controls the window |
-| people working | make two or three times more heat | a "comfortable" kitchen is too hot |
+| people working | make about one and a half to two times as much heat | a "comfortable" kitchen is too hot |
 | people who are ill or on some medicines | cooling system is weaker | need somewhere reliably cool |
 | people saving on bills | the AC stays off | the design has to work without it |
+
+## Four People Who Are Not Average
+
+::: {.place}
+Hong Kong and Singapore
+:::
+
+The room or street is the same for everyone. The heat each person makes, and the chance to get away from it, is not.
+
+:::: {.picks .four}
+::: {}
+![](../assets/cases/s04-kowloon-park-chess.jpg){fig-alt="Two men playing chess at a stone table in the shade of trees, one seen from behind" style="object-position: 58% 50%"}
+
+**Older Adults** May not notice the heat in time.
+:::
+
+::: {}
+![](../assets/cases/s04-child-slide.jpg){fig-alt="A child seen from behind climbing a red slide in strong sun" style="object-position: 25% 50%"}
+
+**Young Children** Someone else decides when to stop.
+:::
+
+::: {}
+![](../assets/cases/s04-wok-cook.jpg){fig-alt="A cook leaning over a wok in a small kitchen" style="object-position: 8% 50%"}
+
+**Kitchen Workers** Hard work beside a hot stove.
+:::
+
+::: {}
+![](../assets/cases/s04-hk-workers-rest.jpg){fig-alt="Workers in bright safety vests, seen from behind, resting in tree shade on a railing by the harbor" style="object-position: 100% 50%"}
+
+**Outdoor Workers** Hard work makes heat. Shade lets it go.
+:::
+
+::::
+
+::: {.look}
+For each person: what nearby adds heat, and what takes it away?
+:::
+
+::: {.credit}
+Images, left to right: [Peachyeung316](https://commons.wikimedia.org/wiki/File:A_Two_old_men_playing_Chinese_Chess_in_the_Kowloon_Park.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); [Hong Kong Free Press](https://commons.wikimedia.org/wiki/File:A_child_climbs_up_a_slide_during_a_sunny_heatwave_in_Hong_Kong.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0); [Jorge Cortell](https://commons.wikimedia.org/wiki/File:Lau_Pa_Sat_-_Seng_Kee_Local_Delights_20170306.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0); [Hong Kong Free Press](https://commons.wikimedia.org/wiki/File:Workers_sit_by_the_seaside_during_a_heatwave_in_Hong_Kong.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Cropped.
+:::
+
+::: {.notes}
+Match each picture to a row of the table. The cook works in Lau Pa Sat, the hall shown on the fan slide coming up. A site worker comes back in Session 12.
+:::
 
 ## Air Movement Is Cheap Cooling
 
@@ -135,19 +318,75 @@ Simple arithmetic with common textbook activity values. For what this does to bu
 It fades as the air gets hotter. Above about 35 °C a fan starts blowing heat onto you, and it only helps while you can still sweat.
 :::
 
+## This Fan Cools People, Not Air {.photo background-image="../assets/cases/s04-lau-pa-sat-fan.jpg" background-size="cover" background-position="center" aria-label="A very large ceiling fan under a green cast-iron roof, with diners at food stalls below"}
+
+::: {.place}
+Lau Pa Sat, Singapore, 1894 (photo 2026)
+:::
+
+Eight big, slow ceiling fans were added to this cast-iron market hall in its 2013-14 renovation. They push air over the diners, so heat and sweat leave faster.
+
+::: {.look}
+Who in this picture gets the least moving air?
+:::
+
+::: {.credit}
+Image: [kallerna](https://commons.wikimedia.org/wiki/File:Lau_Pa_Sat_interior_Singapore.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+Ask what this fan does for the cook at the wok, who works in the same hall. Upper limits vary: the deck says about 35 °C, WHO says not above 40 °C; humidity, age and sweating move the line.
+:::
+
+## Second Look {.activity}
+
+Go back to your two reasons. Would you change either one? Is each about air, surfaces, sweat or the person?
+
+Now the room reaches **36 °C**. Is the fan still helping A? Would it help B?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. At 36 °C the moving air adds heat, so the fan helps only by drying sweat. A can still sweat well, so it may help. B sweats less, so a fan alone is not enough. B needs somewhere cooler.
+:::
+
 ## Breeze, Draft, And Local Discomfort
 
 What matters is where the air lands on the body.
 
 | Condition | Likely reading | Architectural lever |
 |---|---|---|
-| warm humid room + gentle fan | increased convective and evaporative relief | fan placement, air path, body position |
+| warm humid room + gentle fan | moving air carries heat away and dries sweat faster | fan placement, air path, body position |
 | cool room + diffuser aimed at neck/ankles | draft discomfort | diffuser direction, velocity, mixing, seating layout |
 | open threshold + gusts | intermittent relief or irritation | screen, vestibule, canopy, operable control |
 | stagnant corner | weak heat and odor removal | cross-flow path, fan assist, program relocation |
 
 ::: {.warning}
 On your section, draw where the air reaches a person, not only where it enters the room.
+:::
+
+## Cold Air Slides Along The Ceiling
+
+:::: {.keyfig}
+![](../assets/cases/s04-cold-register.jpg){fig-alt="Thermal image of an office ceiling: a dark square diffuser with dark cold streaks spreading out in several directions"}
+
+::: {}
+::: {.place}
+Ceiling air diffuser, thermal image, 2014
+:::
+
+Dark means cold. The air leaves the diffuser sideways, clings to the ceiling and drops farther out. Whoever sits where it drops feels the draft.
+
+::: {.look}
+Which directions does the cold spread in? Which does it miss?
+:::
+
+::: {.credit}
+Image: [Daniel Ramirez](https://commons.wikimedia.org/wiki/File:Cold_Register_(17799367025).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).
+:::
+:::
+::::
+
+::: {.notes}
+It spreads left, right and away from the wall. The camera sees the ceiling the air has cooled, not the air itself. Ask what a beam across the ceiling would do.
 :::
 
 ## Pick A Yardstick
@@ -164,12 +403,125 @@ On your section, draw where the air reaches a person, not only where it enters t
 For most of you a stated temperature line is enough. Say why you chose it.
 :::
 
-## Same Air, Different Vote
+## One Meter, Three Thermometers {.photo background-image="../assets/cases/s04-wbgt-kandahar.jpg" background-size="cover" background-position="50% 0%" aria-label="A hand holding a grey meter with a black ball, a small wet wick and a white slatted shield on top"}
+
+::: {.place}
+WBGT meter, Kandahar Airfield, 2011
+:::
+
+Black ball: sun and hot surfaces. Wet wick: how well sweat can dry. White shield: plain air. Outdoors the wet wick counts most, 70% of the result.
+
+::: {.look}
+Which of the three would change most in the shade?
+:::
+
+::: {.credit}
+Image: [Senior Airman Corey Hook](https://commons.wikimedia.org/wiki/File:Bio-environmental_prepares_for_summer_110411-F-BQ904-001.jpg), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). Cropped.
+:::
+
+::: {.notes}
+Mostly the black ball; the wet wick drops a little too. Outdoor WBGT = 0.7 wet bulb + 0.2 globe + 0.1 air. It was made in the 1950s to protect soldiers in training, so it suits work and sport, not homes.
+:::
+
+## Open Windows Move The Comfort Line
+
+:::: {.keyfig}
+![](../assets/cases/s04-adaptive-chart.png){fig-alt="Chart with a rising blue band: acceptable indoor temperature goes up as the average outdoor temperature goes up"}
+
+::: {}
+::: {.place}
+Adaptive comfort chart, CBE, UC Berkeley, 2013
+:::
+
+In rooms cooled by opening windows, people accept warmer air when the weather has been warm. With 28 °C outdoors, the pale band ends near 30 °C indoors.
+
+::: {.look}
+The red dot is a sample room at 25 °C. How much warmer could it get?
+:::
+
+::: {.credit}
+Image: [Center for the Built Environment, University of California Berkeley](https://commons.wikimedia.org/wiki/File:Adaptive_chart_-_adaptive_method.png), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+:::
+:::
+::::
+
+::: {.notes}
+About 4 °C: with 26 °C outdoors, the pale band ends just above 29 °C. Dark band: 90% of people accept it; pale band: 80%. The upright axis averages air and surfaces (Session 5), and the chart says nothing about heatwaves, age or illness.
+:::
+
+## Small Changes, Different Vote
 
 ![](../assets/figures/pmv-ppd-worked-cases.svg){.img-frame}
 
 ::: {.caption}
-Worked examples. Change the clothing, air speed or surfaces, and the predicted share of unhappy people changes with them.
+Worked examples. A and B have the same air temperature; C is 3 °C cooler. Change the clothing, air speed or surfaces, and the predicted share of unhappy people changes with them.
+:::
+
+## Right One Time In Three
+
+:::: {.keyfig}
+![](../assets/cases/s04-pmv-accuracy.png){fig-alt="Seven stacked color bars comparing predicted thermal sensation with real votes, headed overall prediction accuracy 34 percent"}
+
+::: {}
+::: {.place}
+Cheung et al., Building and Environment, 2019
+:::
+
+Each bar is what the PMV model predicted. The colors are what people really said. Across 56,771 votes, the model matched the person 34% of the time.
+
+::: {.look}
+Look at the "Cold" bar. What did the largest group there really say?
+:::
+
+::: {.credit}
+Image: [Cheung, Schiavon, Parkinson, Li and Brager](https://escholarship.org/uc/item/2kd0135t), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+Answer: neutral, close to half of them. OTS on the chart means the vote people gave. PMV is the method in ASHRAE Standard 55. It was made for the average of a group; this paper tested that too and still found a gap.
+:::
+
+## Neutral Is Not The Only Goal
+
+::: {.place}
+After Lisa Heschong, Thermal Delight in Architecture, 1979
+:::
+
+Comfort asks for no complaints. Some places are loved because they are hot or cool, not neutral.
+
+:::: {.picks .three}
+::: {}
+![](../assets/cases/s04-ingle-nook.jpg){fig-alt="Log fire in a stone fireplace with a seat built into the wall beside it" style="object-position: 35% 80%"}
+
+**Hearth** One hot side, one cold side.
+:::
+
+::: {}
+![](../assets/cases/s04-aalto-smoke-sauna.jpg){fig-alt="Small log sauna by Alvar Aalto in a birch forest, with its door open" style="object-position: 60% 60%"}
+
+**Sauna** Great heat, by choice.
+:::
+
+::: {}
+![](../assets/cases/s04-generalife-water.jpg){fig-alt="Long water channel with small jets between hedges in the Generalife garden, Granada" style="object-position: 50% 60%"}
+
+**Garden** Shade, water and moving air.
+:::
+
+::::
+
+::: {.look}
+Where do you go because of how the air or the sun feels?
+:::
+
+::: {.credit}
+Images, left to right: [Jongleur100](https://commons.wikimedia.org/wiki/File:Ingle_nook.jpg), Public domain; [Antti Leppänen](https://commons.wikimedia.org/wiki/File:Smoke_sauna_Muuratsalo_Experimental_House.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0); [Kolforn](https://commons.wikimedia.org/wiki/File:2016-07-19_Patio_de_la_Acequia,_The_Generalife,_Alhambra_(2).JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+From the reading: Heschong writes about the hearth, the sauna, the Islamic garden, and Roman and Japanese baths. Ask for one Hong Kong place to add as a fourth.
 :::
 
 ## Comfort Is Not Safety
@@ -181,6 +533,44 @@ A room can fail the first and pass the second. In a heatwave, a room that averag
 
 ::: {.key}
 State which one you are designing for. They lead to different drawings.
+:::
+
+## Quick Question: Comfort Or Safety? {.activity}
+
+Is each one a **comfort** problem, a **safety** problem, or both?
+
+- a library at 27 °C on a weekday afternoon
+- a top-floor bedroom at 33 °C at 3 am
+- a restaurant kitchen at 34 °C during dinner
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. Library: comfort. Bedroom: safety, because night is when the person should recover, above all an older adult. Kitchen: both, because the cooks make about one and a half to two times as much heat as someone sitting. Ask what else they want to know: who, how long, how humid.
+:::
+
+## The Deaths Came Two Days Later
+
+:::: {.keyfig}
+![](../assets/cases/s04-chicago-1995.png){fig-alt="Bar and line chart: the heat index peaks on July 13 and daily heat deaths peak at 162 on July 15, 1995"}
+
+::: {}
+::: {.place}
+Chicago heat wave, July 1995 (NOAA)
+:::
+
+The solid line is how hot it felt. The bars are heat deaths. The line peaked on July 13, the bars on July 15. Most who died were over 64.
+
+::: {.look}
+Which day was hottest? Which day was deadliest?
+:::
+
+::: {.credit}
+Image: [NOAA National Weather Service; data from the Cook County Medical Examiner](https://www.weather.gov/media/publications/assessments/heat95.pdf), [Public domain (U.S. government work)](https://creativecommons.org/publicdomain/mark/1.0/).
+:::
+:::
+::::
+
+::: {.notes}
+HI is the heat index: 119 °F is 48 °C. There were 465 recorded heat deaths, most often older people living alone. Give this slide a quiet moment before the break.
 :::
 
 ## Break
@@ -223,9 +613,84 @@ Pick someone from the "left out" table. Write the question on the drawing.
 10-15 min.
 :::
 
+## The Climate Walk: Your Turn {.activity}
+
+In groups of three or four, **before Session 5**. One day, the same three spots, three visits.
+
+| Visit | About | Why |
+|---|---|---|
+| 1 | 3 pm | the sun has been heating the concrete |
+| 2 | 6 pm | the sun is about to set |
+| 3 | 9 pm | the only heat left is what was stored |
+
+**Spots:** concrete in the afternoon sun, the same concrete in shade, and one surface of your choice.
+
+::: {.caption}
+Full instructions and a reading sheet: [Measuring Heat on Site](../starter_kits/climate-walk/README.md).
+:::
+
+::: {.notes}
+Hand out the thermometers now and form the groups. Ask each group to name its day and its concrete before they leave.
+:::
+
+## One Walkway, Three Spots To Measure {.photo background-image="../assets/cases/s05-yee-ming-walkway.jpg" background-size="cover" background-position="70% 50%" aria-label="A covered walkway in a housing estate with a sharp line between sunlit and shaded paving, and a planted bed on the right"}
+
+::: {.place}
+Yee Ming Estate, Tseung Kwan O, Hong Kong, 2018
+:::
+
+Paving in full sun. The same paving in shade, one step away. A planted bed as the surface of your choice. The air is nearly the same at all three.
+
+::: {.look}
+Point to the three spots. Which will still be warm at 9 pm?
+:::
+
+::: {.credit}
+Image: [Prosperity Horizons](https://commons.wikimedia.org/wiki/File:Yee_Ming_Estate_Bicycle_Parking_Area_and_Covered_Walkway.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+The ground here is block paving; your first two spots should be bare concrete. Ask why the sunny and shaded spots should be so close together.
+:::
+
+## How To Measure Concrete
+
+1. **Check** the infrared thermometer against the air one, using a piece of matte card.
+2. **Hold** it straight at the concrete, 10 to 20 cm away.
+3. **Take** three readings and write down the middle one.
+4. **Tape** anything shiny first, and scan the tape.
+5. **Measure** the air separately, in shade, away from the wall.
+
+::: {.key}
+An infrared thermometer reads surfaces. It cannot measure the air.
+:::
+
+::: {.notes}
+Demonstrate on a wall or column in the room, then on a window with and without tape. Check that nobody has brought a forehead thermometer: those are made for skin.
+:::
+
+## This Tool Reads Surfaces, Not Air {.photo background-image="../assets/cases/s04-ir-surface.jpg" background-size="cover" background-position="50% 0%" aria-label="A hand holds an infrared thermometer reading 28.5 degrees Celsius, aimed at a matte tan surface where a small red dot is circled"}
+
+::: {.place}
+Infrared thermometer, 2007
+:::
+
+It reads the infrared glow of whatever it points at. The red dot only helps you aim. A forehead thermometer looks similar, but it is made for skin.
+
+::: {.look}
+The screen says 28.5 °C. Is that the surface, the air or the hand?
+:::
+
+::: {.credit}
+Image: [Cjp24](https://commons.wikimedia.org/wiki/File:Infrared_thermometer.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Cropped.
+:::
+
+::: {.notes}
+The surface around the red dot. This one assumes an emissivity of 0.95, which suits bare concrete and matte card but not shiny metal. Pass a real one around if you have it.
+:::
+
 ## Before Session 5 {.checklist}
 
 - Redraw your person cleanly. This figure goes into your A2 section.
 - Write one sentence: "The heat that matters most to them is `_____`, because `_____`."
-- Wear shoes and clothes for walking outside. **We measure outdoors next week.**
-- Read the handout *Measuring Heat on Site*.
+- **Do the climate walk with your group,** and bring your readings.

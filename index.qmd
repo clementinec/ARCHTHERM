@@ -7,6 +7,12 @@ format:
     code-tools: false
 ---
 
+::: {.page-hero}
+![](assets/cases/p-index-kowloon-july-2022.jpg){.hero-photo fig-alt="Wide view over the towers of Kowloon to the harbor on a bright summer day" style="object-position: 50% 60%"}
+
+**Kowloon, July 16, 2022.** That month averaged 30.3 °C, the hottest month Hong Kong had recorded up to then. [Image: [建園春秋](https://commons.wikimedia.org/wiki/File:2022%E5%B9%B47%E6%9C%88-%E4%B9%9D%E9%BE%8D%E5%85%A8%E8%B2%8C.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.]{.page-credit}
+:::
+
 ::: {.course-thesis}
 The buildings you design now will spend most of their lives in a hotter climate. This course is about what that heat does to a building and the people in it, and what you can change on the drawing.
 :::
@@ -38,25 +44,37 @@ Weather summaries, a ready-made room, and tools.
 
 ::: {.grid-4}
 ::: {.tile}
+![](assets/cases/p-climate-harbour-sun.jpg){.tile-photo fig-alt="Low sun over a Hong Kong harbor view, with a person sitting in the shadow of a railing" style="object-position: 50% 40%"}
+
 <span class="pill climate">Sessions 1-3</span>
 <h3 class="question-title">Climate</h3>
 What Hong Kong offers and threatens, now and in the 2080s.
 :::
 ::: {.tile}
+![](assets/cases/p-body-fan-vest.jpg){.tile-photo fig-alt="Person seen from behind in a vest blown up by a small built-in fan, walking past a red Hong Kong taxi" style="object-position: 35% 50%"}
+
 <span class="pill radiant">Sessions 4-6</span>
 <h3 class="question-title">Body</h3>
 How heat reaches a person, and who the "standard" person leaves out.
 :::
 ::: {.tile}
+![](assets/cases/p-building-choi-hung.jpg){.tile-photo fig-alt="Rainbow-colored housing block with hundreds of windows and four palm trees in front" style="object-position: 50% 60%"}
+
 <span class="pill time">Sessions 7-9</span>
 <h3 class="question-title">Building</h3>
 What the envelope lets in, what stays, and when a room fails.
 :::
 ::: {.tile}
+![](assets/cases/p-decision-bench-shade.jpg){.tile-photo fig-alt="Empty bench in the shadow of a tall tiled column on a sunny Hong Kong waterfront" style="object-position: 55% 75%"}
+
 <span class="pill action">Sessions 10-12</span>
 <h3 class="question-title">Decision</h3>
 One design move, tested in a hotter year and defended. Live online.
 :::
+:::
+
+::: {.page-credit}
+Images: Climate: [Hong Kong Free Press](https://commons.wikimedia.org/wiki/File:A_person_sits_by_the_seaside_during_a_heatwave_in_Hong_Kong.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0); Body: [Hong Kong Free Press](https://commons.wikimedia.org/wiki/File:A_built_in_fan_expands_the_vest_a_person_wears_while_walking_across_the_street_during_a_heatwave_in_Hong_Kong.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0); Building: [Adam Morse](https://commons.wikimedia.org/wiki/File:Choi_Hung_building_Adam-morse-79671-unsplash.jpg), [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en); Decision: [Hong Kong Free Press](https://commons.wikimedia.org/wiki/File:An_empty_bench_by_the_seaside_is_cast_in_the_shadows_during_a_sunny_heatwave_in_Hong_Kong.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Cropped.
 :::
 
 ## What You Make
@@ -72,14 +90,17 @@ One design move, tested in a hotter year and defended. Live online.
 
 ![](assets/figures/hk-hot-nights.svg){fig-alt="Hot nights per year in Hong Kong by decade, for two emission scenarios and five climate models"}
 
-Hong Kong now has about 35 hot nights in a typical year. By the 2080s the middle estimate is 85 to 115, depending on emissions. What does that do to a top-floor bedroom, and what would you draw differently?
+In our weather files, a typical 2020s year in Hong Kong has about 35 hot nights. By the 2080s the middle estimate is 85 to 115, depending on emissions. The files run low: the Hong Kong Observatory has already counted 50 to 61 every year since 2020. What does that do to a top-floor bedroom, and what would you draw differently?
 
-## Eight Ideas, Used On Drawings
+## Nine Ideas, Used On Drawings
+
+Each one is explained with a worked example in the [Portable Physics](portable-physics.md) handout.
 
 | Idea | In symbols | What it changes on a drawing |
 |---|---|---|
 | Rooms are uneven | $\Delta T = T_B - T_A$ | where people sit |
 | What a person feels | $T_{op} \approx (T_{air} + T_{surroundings})/2$ | which surfaces they face |
+| A warm surface gives off heat | $q \approx 10 \times (T_{surface} - T_{air})$ | which walls are still warm at night |
 | Sun is a heater | area × sun × share let through | shade, glass, orientation |
 | Heat through a surface | $Q = U A \Delta T$ | insulation, exposed area |
 | Heat that is stored | $Q = m c \Delta T$ | what is heavy, and where |

@@ -44,15 +44,46 @@ Last session you read Hong Kong as it is now. Today you add two things a normal 
 - **later this century**
 - **the city around your site**
 
+::: {.notes}
+Full session. If time runs short, skip "Even A City Model Misses Towers" and "Your Weather File, Step By Step". Students can look at them later.
+:::
+
+## One City, One Stripe Per Year
+
+:::: {.keyfig}
+![](../assets/cases/s03-hk-stripes.png){fig-alt="Vertical stripes, mostly blue on the left and red on the right, with a gray band in the 1940s."}
+
+::: {}
+::: {.place}
+Hong Kong Observatory, 1885 to 2025 (Ed Hawkins, ShowYourStripes)
+:::
+
+Each stripe is one year. Blue is cooler than the 1961-2010 average and red is hotter. The dark red end is the climate you are designing in now.
+
+::: {.look}
+Find the darkest stripes. How recent are they?
+:::
+
+::: {.credit}
+Image: [Ed Hawkins, University of Reading (ShowYourStripes.info)](https://showyourstripes.info/l/asia/china/hongkong), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+Counting back from 2025 at the right edge, the darkest are 2024, 2023, 2021 and 2019, and 2024 is the warmest year on record. The gray band is missing data from the Second World War.
+:::
+
 ## First Guess {.activity}
 
-Hong Kong now has about 35 hot nights in a typical year.
+Our weather files give Hong Kong about **35** hot nights in a typical 2020s year. (The Observatory has counted 50 to 61 every year since 2020, so the files run low.)
 
-For the 2080s, write three numbers:
+Session 1 gave the middle results for the 2080s: **85** and **115**. But the files come from **five climate models**, and they do not agree.
 
-- the **lowest** you would believe
-- the **most likely**
-- the **highest** you would believe
+Write two numbers for the 2080s:
+
+- What does the **lowest** model say?
+- What does the **highest** model say?
 
 Three minutes. Credit is for trying.
 
@@ -75,11 +106,23 @@ Let them look first. Then point at the 2030s, where the high scenario sits below
 ## What The Range Tells You
 
 - **2030s:** the two scenarios overlap. Which model you pick matters more than which scenario.
-- **2080s:** they separate. Even the lowest result, 53 nights, is well above today.
+- **2080s:** they separate. Even the lowest result, 53 nights, is well above the files' 35 for the 2020s.
 - **No single line is the answer.** A design that only works at the bottom of the range is a bet.
 
 ::: {.key}
 Ask of any design move: does it still help at 53 hot nights, and at 153?
+:::
+
+## Second Look {.activity}
+
+Put your two numbers beside the chart. For the 2080s, the results run from **53** to **153** hot nights.
+
+Was your range too narrow, too low, or about right? Would you change it?
+
+What made you so sure?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. Ask the widest and the narrowest guessers to explain. The aim is to get used to giving a range.
 :::
 
 ## From Emissions To Your Room
@@ -95,6 +138,32 @@ Ask of any design move: does it still help at 53 hot nights, and at 153?
 Uncertainty is added at every step. Say which step your claim depends on.
 :::
 
+## Our Files Follow Two Lines
+
+:::: {.keyfig}
+![](../assets/cases/s03-ssp-co2-emissions.png){fig-alt="Line chart of yearly CO2 emissions from 1960 to 2100. Colored lines fan out after 2020, from rising steeply to falling below zero."}
+
+::: {}
+::: {.place}
+CO2 emission scenarios (O'Neill et al., 2016)
+:::
+
+The course files use SSP2-4.5 (blue, medium) and SSP5-8.5 (top purple line, high). They start almost together. By 2082 they are far apart.
+
+::: {.look}
+Put a finger on 2082. How far apart are the two lines?
+:::
+
+::: {.credit}
+Image: [O'Neill et al., Geoscientific Model Development 9, 3461-3482](https://gmd.copernicus.org/articles/9/3461/2016/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+:::
+:::
+::::
+
+::: {.notes}
+These are what-if stories about how much we burn, not forecasts, and nobody can give their odds. That is why A1 asks for a range.
+:::
+
 ## How The Hong Kong Files Are Made
 
 The sAMY files used in this course:
@@ -105,11 +174,37 @@ The sAMY files used in this course:
 4. pick the most typical one for each decade.
 
 ::: {.warning}
-Know the limits. These are typical years, not the worst ones. In testing they gave Hong Kong only about three-quarters of the station's hottest hours, and the nearest climate-model cells are partly over sea. Use them to compare, and assume real extremes are hotter.
+Know the limits. These are typical years, not the worst ones. They run low: about 35 hot nights for the 2020s, when the Observatory counts 50 to 61, and only about three-quarters of the station's hottest hours. Also, the nearest climate-model cells are partly over sea. Use them to compare, and assume real extremes are hotter.
 :::
 
 ::: {.caption}
-Method: Guo and He (2026), *Energy and Buildings* 364, 117508. Updated files and Grasshopper component: link update pending.
+Method: Guo and He (2026), *Energy and Buildings* 364, 117508. Updated files: link update pending. Grasshopper plug-in: tentative (TBU).
+:::
+
+## Your Weather File, Step By Step
+
+:::: {.keyfig}
+![](../assets/cases/s03-samy-method-rows.png){fig-alt="Flow diagram. Boxes for station observations, solar data and climate forcing lead through two processing steps to a combined equation and then to the sAMY weather file."}
+
+::: {}
+::: {.place}
+How sAMY files are made (Guo and He, 2026)
+:::
+
+Read the top row, then the bottom. Station records teach the method how local weather behaves. A climate model adds the size of the warming. Out comes a file you can simulate.
+
+::: {.look}
+Which box changes if we burn more?
+:::
+
+::: {.credit}
+Image: [Hongshan Guo and Kanxuan He, Energy and Buildings 364, 117508](https://doi.org/10.1016/j.enbuild.2026.117508), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+Do not explain the equation; point at its three colored labels, which are the usual climate, the day-to-day variation and the warming. The answer to the question is Climate Forcing, the purple box on the left.
 :::
 
 ## What Stops Working?
@@ -130,6 +225,26 @@ A design that relies on cool summer nights loses more than half of them by the 2
 Medians of five climate models. Night-time is 10 pm to 7 am.
 :::
 
+## This Building Needs Cool Nights {.photo background-image="../assets/cases/s03-eastgate.jpg" background-size="cover" background-position="center" aria-label="Long mid-rise building in central Harare with a row of round chimneys along the roof, seen across a railway yard."}
+
+::: {.place}
+Eastgate Centre, Mick Pearce, Harare, Zimbabwe, 1996 (photo 2008)
+:::
+
+Eastgate takes in cool night air, stores that coolness in its heavy structure and uses it during the day. If the nights stay warm, there is nothing to store.
+
+::: {.look}
+Find the row of chimneys. What do they do for the building?
+:::
+
+::: {.credit}
+Image: [David Brazier](https://commons.wikimedia.org/wiki/File:Eastgate_Centre,_Harare,_Zimbabwe.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Cropped.
+:::
+
+::: {.notes}
+The system relies on these chimneys. Do not quote energy savings, because published figures disagree. Connect it to the table: Hong Kong loses more than half of its cool summer night hours by the 2080s.
+:::
+
 ## Strategies Age Differently
 
 | Strategy | As the climate warms |
@@ -143,6 +258,26 @@ Medians of five climate models. Night-time is 10 pm to 7 am.
 
 ::: {.activity}
 Which row does your project depend on?
+:::
+
+## A Cool Room People Can Reach {.photo background-image="../assets/cases/s03-heat-shelter.jpg" background-size="cover" background-position="90% 50%" aria-label="Cream and pink community center at a street corner in Yau Ma Tei, with a windowless end wall and deep concrete window frames."}
+
+::: {.place}
+Henry G. Leong Yaumatei Community Centre, Hong Kong
+:::
+
+When the Very Hot Weather Warning is in force, this center opens as a public heat shelter. From 10:30 pm to 8 am it also offers bedding.
+
+::: {.look}
+Could you tell from the street that this is a refuge?
+:::
+
+::: {.credit}
+Image: [Exploringlife](https://commons.wikimedia.org/wiki/File:Henry_G._Leong_Yau_Ma_Tei_Community_Centre.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+It was one of 19 temporary heat shelters opened on September 19, 2026. Ask how far a resident of each student's site would have to walk to reach one.
 :::
 
 ## A Climate Model Cannot See Your Courtyard
@@ -161,12 +296,117 @@ Each kind of evidence works at one scale.
 To get from the weather file to your site, you have to say what your site changes. The next slides are about that.
 :::
 
+## Even A City Model Misses Towers
+
+:::: {.keyfig}
+![](../assets/cases/s03-hk-model-buildings.png){fig-alt="Two maps of Hong Kong and Shenzhen. On the left all built-up cells are the same dark blue. On the right they range from blue to red, with the tallest along the harbor and in southern Shenzhen."}
+
+::: {}
+::: {.place}
+Building height in a Hong Kong-Shenzhen climate model (Li et al., 2020)
+:::
+
+Each square is one model cell. In the default map, left, every built-up cell looks equally low. With local data, right, the towers appear. Your courtyard still does not.
+
+::: {.look}
+Find the harbor, near 22.3 and 114.2, on both maps. What changed around it?
+:::
+
+::: {.credit}
+Image: [Zhiqiang Li et al., Geoscientific Model Development 13, 6349-6360](https://gmd.copernicus.org/articles/13/6349/2020/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+The authors found only a small gain in modeled air temperature from the better map. More detail going in does not guarantee a better answer coming out.
+:::
+
+## Quick Question: What Would Convince You? {.activity}
+
+Someone in a crit says:
+
+> "This courtyard is 3 °C cooler than the street."
+
+Which could support that: a climate model, a weather file, or your own measurements?
+
+What would it still not show?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. Only measurements, taken in both places at the same time. They would still not show other days, other seasons or the future.
+:::
+
 ## The City Holds Its Heat At Night
 
 ![](../assets/figures/urban-heat-island-profile.svg){.img-frame}
 
 ::: {.caption}
 Urban heat island profile, Wikimedia Commons. The gap is usually largest at night: the city stores heat, sees less sky, gets less wind, and adds waste heat of its own.
+:::
+
+## Near Midnight, Cities Still Glow
+
+:::: {.keyfig}
+![](../assets/cases/s03-delhi-midnight.jpg){fig-alt="Satellite heat map of the region around Delhi. Cities and towns are red spots on blue and yellow farmland."}
+
+::: {}
+::: {.place}
+Delhi region, India, May 5, 2022, 11:46 pm (NASA ECOSTRESS)
+:::
+
+Red patches are towns and cities, still hot near midnight. They peaked at 39 °C, while nearby fields had cooled to about 15 °C. Buildings and paving store the day's heat.
+
+::: {.look}
+Find the smallest red dot with a name. How big is it?
+:::
+
+::: {.credit}
+Image: [NASA/JPL-Caltech](https://www.jpl.nasa.gov/images/pia24987-ecostress-detects-heat-islands-in-indian-heat-wave), [Public domain](https://www.jpl.nasa.gov/jpl-image-use-policy).
+:::
+:::
+::::
+
+::: {.notes}
+The satellite sees the surface, not the air, so do not read these as air temperatures. Even small towns show up.
+:::
+
+## Quick Question: Night And Noon {.activity}
+
+Your site is a narrow street between tall towers. The weather station stands in the open.
+
+Is your street warmer or cooler than the station:
+
+- at **10 pm**?
+- at **2 pm**?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. At 10 pm, usually warmer: walls and ground give back heat, and they see little sky. At 2 pm it is less clear. Shade can make the street feel cooler, while weak wind and waste heat push the other way. 'It depends on the shade' is a good answer.
+:::
+
+## The Street Is Not The Station
+
+:::: {.keyfig}
+![](../assets/cases/s03-kowloon-street-air.jpg){fig-alt="Three line charts of hourly air temperature. The street line is usually highest, the Observatory and King's Park lines are slightly lower, and the rural line drops far below at night."}
+
+::: {}
+::: {.place}
+Kowloon streets, August-September 2012 (Wang et al., 2018)
+:::
+
+Black is air measured in Kowloon streets. Red is the Observatory. The street was often 1 to 3 °C warmer. At night the countryside, blue, cooled far more.
+
+::: {.look}
+Pick 6 am on any day. How far apart are the lines?
+:::
+
+::: {.credit}
+Image: [Xiaoxue Wang et al., Atmosphere 9(10), 402](https://www.mdpi.com/2073-4433/9/10/402), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+The street data came from an instrumented vehicle. The gap to the countryside is widest at night and small in the afternoon. Compare it with what the class just guessed for 10 pm and 2 pm.
 :::
 
 ## Read The Ground Around Your Site
@@ -176,13 +416,39 @@ Local Climate Zones describe a neighborhood by its form and surfaces.
 | Look for | Because it changes |
 |---|---|
 | compact or open? | sky view, wind access, heat release |
-| high-rise or low-rise? | canyon geometry, shading, longwave trapping |
+| high-rise or low-rise? | shade, wind, and how much sky the street can see |
 | paved or vegetated? | surface temperature, evaporation, heat storage |
-| heavy or lightweight surface stock? | thermal capacity and night-time release |
-| anthropogenic heat present? | waste heat, traffic, equipment, dense occupancy |
+| heavy or light materials? | how much heat is stored, then given back at night |
+| heat from people and machines? | AC units, traffic, equipment, crowds |
 
 :::{.key}
 This is the middle scale, between the weather file and your facade.
+:::
+
+## Look Up: How Much Sky?
+
+:::: {.keyfig}
+![](../assets/cases/s03-mong-kok-sky-view.jpg){fig-alt="Two round fisheye photos taken straight up from streets in Mong Kok. Only a narrow bright strip of sky shows between dark buildings."}
+
+::: {}
+::: {.place}
+Two streets in Mong Kok, Hong Kong (Zhu et al., 2022)
+:::
+
+These photos look straight up from the street. At night, surfaces lose heat to the sky. The less sky they can see, the slower they cool.
+
+::: {.look}
+Which street sees more sky? What is blocking the rest?
+:::
+
+::: {.credit}
+Image: [Shanshan Zhu et al., Buildings 12(11), 1836](https://www.mdpi.com/2075-5309/12/11/1836), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+In this study the buildings were on average about twice as tall as the street is wide. Students can try it on site: lay a phone flat on the ground and use its widest lens.
 :::
 
 ## Which Zone Is Your Site In?
@@ -191,6 +457,49 @@ This is the middle scale, between the weather file and your facade.
 
 ::: {.caption}
 Local Climate Zone classes, from WUDAPT / Demuzere et al. Pick the closest one, and note what is different about your site.
+:::
+
+## Four Hong Kong Sites, Four Zones
+
+Same city, same weather file. Height, spacing and paving change how each place heats up and cools down.
+
+:::: {.picks .four}
+::: {}
+![](../assets/cases/s03-lcz-mong-kok.jpg){fig-alt="Aerial view of tightly packed towers in Mong Kok." style="object-position: 55% 50%"}
+
+**Compact high-rise** Mong Kok. Little sky, little wind. Looks like LCZ 1.
+:::
+
+::: {}
+![](../assets/cases/s03-lcz-new-town.jpg){fig-alt="Aerial view of tower clusters beside green hills and the sea at Tseung Kwan O." style="object-position: 35% 50%"}
+
+**Open high-rise** Tseung Kwan O. Tall, with gaps between. Looks like LCZ 4.
+:::
+
+::: {}
+![](../assets/cases/s03-lcz-cheung-chau.jpg){fig-alt="Low houses packed tightly together between a beach and a harbor on Cheung Chau." style="object-position: 60% 50%"}
+
+**Compact low-rise** Cheung Chau. Low houses packed close. Looks like LCZ 3.
+:::
+
+::: {}
+![](../assets/cases/s03-lcz-port.jpg){fig-alt="Aerial view of a container port with cranes and paved yards around blue water." style="object-position: center"}
+
+**Paved ground** Kwai Tsing port. Open sky, hard surface. LCZ E.
+:::
+
+::::
+
+::: {.look}
+Which photo is closest to your site?
+:::
+
+::: {.credit}
+Images, left to right: [CX257](https://commons.wikimedia.org/wiki/File:IMG_8849_Mongkok.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); [Wing1990hk](https://commons.wikimedia.org/wiki/File:Tseung_Kwan_O_Overview_201406.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0); [Peachyeung316](https://commons.wikimedia.org/wiki/File:A_View_of_Cheung_Chau_Town_Centre.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); [Blowing Puffer Fish](https://commons.wikimedia.org/wiki/File:Kwai_Tsing_Container_Terminals_aerial_view_2017.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Cropped.
+:::
+
+::: {.notes}
+The zone numbers for the first three are our reading of the photos, so have students check them on the map. A Hong Kong mapping study found open high-rise to be the most common built zone, and mapped container terminals as paved ground.
 :::
 
 ## Break
@@ -216,7 +525,7 @@ Draw each claim on your plan or section. Put the number beside it.
 ## A Claim, Drawn
 
 ::: {.example}
-**Threat:** "By the 2080s, hot nights rise from 35 to between 53 and 153 a year. The top-floor dormitory has one window and a concrete roof, so it cannot cool before people sleep."
+**Threat:** "By the 2080s, hot nights in our weather files rise from 35 to between 53 and 153 a year. The top-floor dormitory has one window and a concrete roof, so it cannot cool before people sleep."
 :::
 
 It works because it has:
@@ -264,5 +573,5 @@ Ask one question:
 - Read the introduction to "Correcting the 120-Watt Assumption."
 
 ::: {.caption}
-A2 is issued today. It uses measurements from the climate walk in Session 5, so bring shoes you can walk in that week.
+A2 is issued today. It uses measurements from the climate walk, which your group does in its own time between Sessions 4 and 5.
 :::

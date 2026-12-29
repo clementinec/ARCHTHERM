@@ -12,10 +12,34 @@ Everything here is optional except the files your assignment names.
 | Kit | Use it for | What you get |
 |---|---|---|
 | [Hong Kong Climate Summary](starter_kits/hong-kong-climate/README.md) | Sessions 1-3, A1 | hot nights, very hot days and monthly climate, now to the 2080s |
+| [Measuring Heat on Site](starter_kits/climate-walk/README.md) | the climate walk, between Sessions 4 and 5 | how to measure surfaces and air, a reading sheet, and three short calculations |
 | [Radiant Box Tool](tools/radiant-box/index.html) | Sessions 5-6, A2 | two positions compared in the browser, with a heatmap and CSV |
 | [Same Room, Two Climates](starter_kits/same-room-two-climates/README.md) | Sessions 7-11, A3 and A4 | one Hong Kong room, hour by hour, today and in the 2080s |
 | [Degree-Hours Kit](starter_kits/temporal-degree-hours/README.md) | Sessions 8-9, A3 | hours and degree-hours above your line, from any hourly file |
 | [Checking Template](starter_kits/reproducibility-capsule/README.md) | Session 12, A4 | one page that lets someone else check your evidence |
+
+## Handouts
+
+| Handout | Use it for |
+|---|---|
+| [Portable Physics](portable-physics.md) | nine small ideas, each with a worked example. Keep it open all semester |
+| [Measuring Heat on Site](starter_kits/climate-walk/README.md) | the climate walk, between Sessions 4 and 5 |
+
+## Readings
+
+| Reading | For |
+|---|---|
+| Olgyay, [*Design with Climate*](https://press.princeton.edu/books/paperback/9780691169736/design-with-climate) (excerpt) | before Session 2 |
+| Guo and He (2026), "Scenario-Conditioned Actual Meteorological Years (sAMY)," *Energy and Buildings* 364, 117508 (introduction) | Session 3 |
+| Guo, Sun and Xu (2025), ["Correcting the 120-Watt Assumption"](https://doi.org/10.1016/j.enbuild.2025.116525) (introduction) | before Session 4 |
+| Heschong, [*Thermal Delight in Architecture*](https://mitpress.mit.edu/9780262580397/thermal-delight-in-architecture/) (excerpt) | Session 4 |
+
+**Recommended, if a topic interests you**
+
+- **Climate and buildings:** Givoni, *Man, Climate and Architecture*; DeKay and Brown, *Sun, Wind, and Light*; Geiger, *The Climate Near the Ground*
+- **History:** Barber, [*Modern Architecture and Climate*](https://press.princeton.edu/books/hardcover/9780691170039/modern-architecture-and-climate) and "After Comfort" (*Log* 47, 2019); Banham, *The Architecture of the Well-Tempered Environment*
+- **Shade and surfaces:** Bloch, ["Shade"](https://placesjournal.org/article/shade-an-urban-design-mandate/) (*Places Journal*, 2019); Moe, *Thermally Active Surfaces in Architecture*
+- **Walls and comfort:** Lstiburek, "Building Sciences: Understanding Walls" (*ASHRAE Journal*, 2020); ASHRAE Standard 55; Guo (2026), ["Equal Cooling Setpoints, Unequal Thermal Outcomes"](https://doi.org/10.1016/j.energy.2026.142403)
 
 ## If You Want To Go Further
 
@@ -26,7 +50,7 @@ Everything here is optional except the files your assignment names.
 
 ## Weather Files
 
-**Hong Kong sAMY weather files and the Grasshopper component: link update pending.** Until then, use the climate summary above.
+**Hong Kong sAMY weather files:** link update pending. **sAMY Grasshopper plug-in:** tentative, to be updated (TBU). Until then, use the climate summary above. No assignment needs either one.
 
 The method is described in Guo and He (2026), "Scenario-Conditioned Actual Meteorological Years (sAMY)," *Energy and Buildings* 364, 117508.
 
@@ -48,6 +72,10 @@ To read any other weather file in a browser, use the [CBE Clima Tool](https://cl
 | `assets/figures/emissivity-cosine-model.png` | Optional, Session 5 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emissivity_cosine_model.png) |
 | `assets/figures/lcz-classification-chart.png` | Session 3, reading your site | [Demuzere et al. / Scientific Data](https://www.nature.com/articles/s41597-020-00605-z) |
 | `assets/figures/urban-heat-island-profile.svg` | Session 3, the city at night | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Urban_heat_island.svg) |
+
+## Pictures In The Slides
+
+Every picture in the slides is openly licensed, and each slide credits its source. The full list, with links and licences, is in [Picture Sources](assets/cases/sources.md).
 
 ## Original Course Diagrams
 

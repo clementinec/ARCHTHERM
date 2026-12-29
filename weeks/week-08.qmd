@@ -18,7 +18,7 @@ format:
 
 Heat that stays
 
-**Why is the room hottest after the sun has gone?**
+**Why is the room still hot after the sun has gone?**
 
 <span class="tag time">Building</span> <span class="tag action">A3 in progress</span>
 
@@ -43,6 +43,10 @@ Last week: how heat gets in. This week: how long it stays, and how to count it.
 
 ::: {.key}
 Most heat problems in Hong Kong housing are night problems. They start in the afternoon.
+:::
+
+::: {.notes}
+Full session: about 45 minutes before the break. If time runs short, skip "This Office Empties Its Heat Nightly", "A Fan Can Move Your Line" and "Open The Windows After Dark".
 :::
 
 ## First Guess {.activity}
@@ -72,6 +76,42 @@ The course's Hong Kong room, no AC. One climate model, middle emissions. A delib
 Open windows are not enough here. The concrete heats the room faster than the night air can cool it.
 :::
 
+## Second Look {.activity}
+
+Go back to your hour and your number. Would you change either one?
+
+Now insulate the roof and give it a pale finish. What happens to the peak? What happens at midnight?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. Both should drop, because less heat is stored. In the simulation, the hottest hour of the year falls from about 44 °C to about 38 °C.
+:::
+
+## This Ceiling Peaks Near Midnight
+
+:::: {.keyfig}
+![](../assets/cases/s08-hk-roof-lag.jpg){fig-alt="Chart of one sunny day: the bare roof top climbs to 55 degrees in mid-afternoon while the dashed ceiling line stays between about 30 and 31 degrees and is highest near midnight"}
+
+::: {}
+::: {.place}
+Test roof, City University of Hong Kong, June 2015 (Zhao, Fong and Chow, 2026)
+:::
+
+The top of the bare roof is hottest between 2 and 3:30 pm, at about 55 °C. The ceiling below is hottest at 11:45 pm. Heat takes hours to cross.
+
+::: {.look}
+Follow the solid blue line, then the dashed blue line. When does each one peak?
+:::
+
+::: {.credit}
+Image: [Tengfei Zhao, Kwong Fai Fong and Tin Tai Chow](https://www.mdpi.com/2075-5309/16/2/365), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+These are measurements, not a simulation. The roof is insulated and the space below was empty with no AC, so the ceiling moves by only one or two degrees; the timing is the point.
+:::
+
 ## Heavy Things Hold Heat
 
 ::: {.split}
@@ -92,6 +132,41 @@ Mass × how much heat each kilogram holds × how much it warms.
 :::
 :::
 
+## Fill By Day, Empty By Night
+
+::: {.place}
+How a Trombe wall works (drawings by Ece Alan, 2019)
+:::
+
+A Trombe wall is a slow heater, made for cold nights. A sunlit concrete slab in Hong Kong does the same job in summer, when nobody wants it.
+
+:::: {.picks .two}
+::: {}
+![](../assets/cases/s08-trombe-day.jpg){fig-alt="Section drawing by day: sunlight passes through glass and is absorbed by a thick wall beside a room" style="object-position: left center"}
+
+**Day** Sun heats a thick wall behind glass.
+:::
+
+::: {}
+![](../assets/cases/s08-trombe-night.jpg){fig-alt="Section drawing by night: the same wall sends heat into the room as arrows" style="object-position: left center"}
+
+**Night** The wall warms the room for hours.
+:::
+
+::::
+
+::: {.look}
+What would you change so the wall gives its heat to the outside instead?
+:::
+
+::: {.credit}
+Images, left to right: [Ece Alan](https://commons.wikimedia.org/wiki/File:Day_time.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); [Ece Alan](https://commons.wikimedia.org/wiki/File:Trombe_Wall-Night_time.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+Same physics, opposite result: mass is not good or bad by itself. Timing and place decide.
+:::
+
 ## Try The Numbers: The Slab
 
 A 30 m² concrete slab, 150 mm thick, weighs about 10,800 kg. Warming it by 5 °C stores:
@@ -101,6 +176,48 @@ Q = 10{,}800 \times 0.84 \times 5 \approx 45{,}000\ \text{kJ} \approx 12.6\ \tex
 $$
 
 That is like running a **1,500 W heater for more than eight hours**. If the slab warms in the afternoon, it runs through the night.
+
+## These Ledges Stay Warm After Dark
+
+:::: {.keyfig}
+![](../assets/cases/s08-facade-two-times.jpg){fig-alt="The same apartment facade at 4:30 pm and 10:15 pm, each as a photo above an infrared picture; at night the ledges and roof edge still glow orange and yellow against a purple wall"}
+
+::: {}
+::: {.place}
+Apartment block, Zaragoza, Spain, summer 2015 (Barbero-Barrera and others, 2024)
+:::
+
+The same facade in the afternoon and at night. At 10:15 pm the ledges are still up to 5 °C warmer than the wall around them.
+
+::: {.look}
+Find the bright lines in the night picture. Which parts of the building are they?
+:::
+
+::: {.credit}
+Image: [Barbero-Barrera, Tendero-Caballero and García de Viedma-Santoro](https://www.mdpi.com/2673-8945/4/2/14), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+The authors point to warm air trapped under the aluminum louvers, and to a ledge where heat leaks past the insulation. Each infrared picture has its own color scale, so compare shapes, not colors.
+:::
+
+## Your Own Concrete {.activity}
+
+Take out your climate walk readings for the sunny spot.
+
+1. How many degrees did the surface **cool** between 3 pm and 9 pm?
+2. The outer 5 cm of concrete holds about **0.03 kWh for each square meter and each degree**. Multiply.
+3. Where did that heat go, and who was there?
+
+::: {.caption}
+0.05 m × 2,400 kg/m³ × 0.84 kJ/kg °C ≈ 100 kJ ≈ 0.03 kWh. This assumes the outer 5 cm changes with the surface, so treat it as a rough size.
+:::
+
+::: {.notes}
+10 min. A 6 °C drop is about 0.17 kWh per square meter. This is the same calculation as the slab, with their own number.
+:::
 
 ## When Is Mass Your Friend?
 
@@ -112,7 +229,85 @@ That is like running a **1,500 W heater for more than eight hours**. If the slab
 | sunlit and bare | **no** | it is a slow radiator |
 
 ::: {.key}
-From Session 3: summer nights below 26 °C fall by more than half by the 2080s. Mass that relies on them works less each decade.
+From Session 3: summer night hours below 26 °C fall by more than half by the 2080s. Mass that relies on them works less each decade.
+:::
+
+## Thick Mud Brick Needs Cool Nights {.photo background-image="../assets/cases/s08-new-gourna-mosque.jpg" background-size="cover" background-position="35% center" aria-label="Roof of an earth-colored mosque with one large dome and rows of low domes; worn plaster shows the bricks underneath"}
+
+::: {.place}
+Mosque at New Gourna, Luxor, Egypt, Hassan Fathy, late 1940s
+:::
+
+Thick earth fills with heat by day and empties at night. July nights in Luxor are about 16 °C cooler than days. In Hong Kong, only about 5 °C.
+
+::: {.look}
+Find the bricks in the nearest dome. Would this roof work on your site?
+:::
+
+::: {.credit}
+Image: [Marc Ryckaert](https://commons.wikimedia.org/wiki/File:Gurna_Mosque_R02.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0). Cropped.
+:::
+
+::: {.notes}
+Luxor averages 41.4 °C by day and 25.7 °C at night in July; Hong Kong averages 31.6 and 26.9 °C. Sources give slightly different building years for the village, from 1945 to 1952.
+:::
+
+## Open The Windows After Dark
+
+:::: {.keyfig}
+![](../assets/cases/s08-turpan-night-windows.jpg){fig-alt="Line chart of ten July days: with windows closed the indoor lines stay flat and hot; with windows open at night they dip every night"}
+
+::: {}
+::: {.place}
+Earth house, Turpan, China, July 2022 (Han and others, 2025)
+:::
+
+Left: windows stay shut, and Bedroom 1 averages 37 °C. Right: windows open at night, and it drops almost 4 °C by the next morning.
+
+::: {.look}
+Follow the blue line across the break. What changes after July 7?
+:::
+
+::: {.credit}
+Image: [Qingqing Han, Lei Zhang, Wuxing Zheng, Guochen Sang and Yiyun Zhu](https://www.mdpi.com/1996-1073/18/23/6135), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+The weather also changed between the two halves, so this is not a perfect test. Bedroom 3 is half underground, and nobody was living in the house.
+:::
+
+## Quick Question: Office Or Bedroom? {.activity}
+
+A heavy concrete room with a bare, sunlit roof.
+
+Would you use it as an **office** or a **bedroom**?
+
+What would you change to make the other one work?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. The office fits better, because people leave around the time the room is hottest. For a bedroom: shade and insulate the outside so the concrete never fills up with sun, then cool it at night in the months when nights are cool enough.
+:::
+
+## This Office Empties Its Heat Nightly {.photo background-image="../assets/cases/s08-ch2-turbines.jpg" background-size="cover" background-position="50% 30%" aria-label="Row of bright yellow wind turbines on top of dark air shafts stepping up the side of an office building with a timber screen"}
+
+::: {.place}
+Council House 2, Melbourne, 2006
+:::
+
+Windows open by themselves at night. Cool air washes over the concrete ceilings, so they start the day ready to soak up heat. The yellow turbines help pull air out.
+
+::: {.look}
+Follow the dark shafts below the turbines. Where does the air come from?
+:::
+
+::: {.credit}
+Image: [Nick carson at English Wikipedia](https://commons.wikimedia.org/wiki/File:Council_House_2_Melbourne_east_and_turbine_detail.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Cropped.
+:::
+
+::: {.notes}
+An office is empty at night, so this is the first row of the table; ask what breaks if it becomes housing in Hong Kong. The architect, Mick Pearce, also designed Eastgate in Session 3.
 :::
 
 ## Peak Is Not The Whole Story
@@ -123,6 +318,18 @@ Two rooms both reach 33 °C.
 - **Room B** is above 28 °C from noon until 4 am.
 
 Same peak. Very different night. We need to count **how long** and **how far**.
+
+## Quick Question: Which Room Do You Fix? {.activity}
+
+Room A is too hot for **two hours**. Room B is too hot for **sixteen**.
+
+You can afford to fix one. Which?
+
+What would make you change your mind?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. Most people will say B. That should change if someone in A cannot leave during those two hours, or if B is empty all night. This leads into counting only the hours when someone is there.
+:::
 
 ## Count It: Degree-Hours
 
@@ -173,20 +380,73 @@ Report both. Hours say how long. Degree-hours say how bad.
 The line is a design decision, not a fact. Say why you chose it, and check whether a nearby line changes your answer.
 :::
 
+## A Fan Can Move Your Line {.photo background-image="../assets/cases/s08-wah-fu-ceiling-fans.jpg" background-size="cover" background-position="center" aria-label="Old cafe interior seen from below: two spinning ceiling fans under a stained, painted concrete ceiling, long tube lights, yellow walls and two wall air conditioners"}
+
+::: {.place}
+Silver Cafe, Wah Fu Estate, Hong Kong, 2021
+:::
+
+A fan does not cool the room. Moving air helps sweat dry, so people can accept a warmer room. One room can have two lines: fan off and fan on.
+
+::: {.look}
+Count the fans and the air conditioners. Which would you turn on first, and when?
+:::
+
+::: {.credit}
+Image: [LN9267](https://commons.wikimedia.org/wiki/File:Wah_Fu_Estate_Silver_Cafe_ceiling_fans_13-08-2021.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+Wah Fu is public housing built from 1967 to 1978. Fans help less as the air gets close to skin temperature, which is the last line in the table.
+:::
+
 ## Damp Lasts Longer Than Heat
 
 Storage works for moisture as well. In Hong Kong it often shows up as mold.
 
-| Risk pattern | Architectural reading | Possible treatment family |
+| Where | What happens | What you can draw |
 |---|---|---|
-| cold bridge + humid air | local surface reaches dew point | insulation continuity, surface warming, vapor control |
-| shaded porous finish | slow drying and biological growth risk | material choice, drainage, ventilation gap, access for cleaning |
-| storage / closet pocket | low air exchange and persistent RH | louver, fan assist, spacing, avoid sealed damp cavities |
-| bathroom / kitchen source | moisture pulse overwhelms drying | exhaust path, door strategy, finishes, purge duration |
-| planted / green threshold | beneficial cooling but higher local moisture | separate wet/dry zones, airflow path, maintenance plan |
+| a cold edge or corner | water collects where the surface is coolest | insulation with no gaps |
+| a wardrobe on an outside wall | no air moves, so it never dries | a gap behind it, vents, a different wall |
+| a bathroom or kitchen | steam arrives faster than it can leave | an exhaust path to outside, a door that closes |
 
 ::: {.warning}
 If your A3 is about damp, count hours above 80% humidity at the surface, the same way you count hours above a temperature.
+:::
+
+## Mold Finds The Coldest Edge
+
+::: {.place}
+A cold slab edge, and a window frame after winter, 2018
+:::
+
+The slab skips the insulation, so its edge is only 10 °C in a 20 °C room. Air right next to it gets very humid. Mold starts there first.
+
+:::: {.picks .two}
+::: {}
+![](../assets/cases/s08-cold-bridge-slab.png){fig-alt="Colored section drawing of a wall and floor slab: minus 4 degrees outside, 20 degrees inside, and 10 degrees on the slab surface where it passes through the insulation" style="object-position: center top"}
+
+**The cause** A slab edge with no insulation.
+:::
+
+::: {}
+![](../assets/cases/s08-mold-window-edge.jpg){fig-alt="Black mold growing in a line along the top edge of a white window frame, thickest in the corner" style="object-position: right center"}
+
+**The result** Mold along the top of a window.
+:::
+
+::::
+
+::: {.look}
+Follow the slab toward the outside wall. Where on your section does insulation stop?
+:::
+
+::: {.credit}
+Images, left to right: [AmisDeLaThermique](https://commons.wikimedia.org/wiki/File:1.5-_diff%C3%A9rence_de_temperature_sans_rupteur.png), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); [Alexander Davronov](https://commons.wikimedia.org/wiki/File:Indoor_Mold.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+These are two different buildings, both winter cases; in Hong Kong the cold surface is often made by AC. In houses measured in Poland, corners only 1 °C colder than the wall had humidity up to 80% nearby.
 :::
 
 ## Break

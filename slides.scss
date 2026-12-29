@@ -361,3 +361,112 @@ $presentation-line-height: 1.35 !default;
     grid-template-columns: 1fr;
   }
 }
+
+
+/* ---- Image slides: a photo or key figure carries the idea, the text says what to look for ---- */
+.reveal .slides section.photo,
+.reveal .slides section.photo-full {
+  width: 38%;
+}
+
+.reveal .backgrounds .slide-background.photo .slide-background-content {
+  left: 43%;
+  width: 57%;
+}
+
+.reveal .slides section.photo-full {
+  background: rgba(251, 250, 247, 0.95);
+  border-left: 6px solid var(--radiant);
+  padding: 0.7em 0.8em;
+}
+
+.reveal .slides section.photo h2,
+.reveal .slides section.photo-full h2 {
+  font-size: 1.24em;
+}
+
+.reveal .place {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.56em;
+  line-height: 1.35;
+  color: var(--radiant);
+  margin-bottom: 0.7em;
+}
+
+.reveal .place p,
+.reveal .credit p,
+.reveal .look p {
+  font-size: 1em;
+  margin: 0;
+}
+
+.reveal .look {
+  font-size: 0.82em;
+  line-height: 1.32;
+  border-left: 5px solid var(--radiant);
+  padding: 0.1em 0 0.1em 0.6em;
+  margin-top: 0.7em;
+  font-weight: 600;
+}
+
+.reveal .credit {
+  font-size: 0.4em;
+  line-height: 1.35;
+  color: var(--muted);
+  margin-top: 1.4em;
+}
+
+.reveal .credit a {
+  color: var(--muted);
+  text-decoration: underline;
+}
+
+/* Key figure shown whole, never cropped */
+.reveal .keyfig {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
+  gap: 1.5em;
+  align-items: center;
+}
+
+.reveal .keyfig img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 500px;
+  margin: 0;
+  background: #fff;
+}
+
+/* Two to four pictures side by side, each with its own line */
+.reveal .picks {
+  display: grid;
+  gap: 0.5em;
+  align-items: start;
+}
+
+.reveal .picks.two { grid-template-columns: repeat(2, 1fr); }
+.reveal .picks.three { grid-template-columns: repeat(3, 1fr); }
+.reveal .picks.four { grid-template-columns: repeat(4, 1fr); }
+
+.reveal .picks img {
+  width: 100%;
+  height: 330px;
+  max-height: none;
+  object-fit: cover;
+  margin: 0 0 0.3em;
+}
+
+.reveal .picks.two img { height: 380px; }
+
+.reveal .picks p {
+  font-size: 0.7em;
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* Keep the slide number readable on top of a photo */
+.reveal .slide-number {
+  background: rgba(251, 250, 247, 0.85) !important;
+  padding: 2px 6px;
+}

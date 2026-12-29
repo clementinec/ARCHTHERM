@@ -16,7 +16,7 @@
     </style>
   </defs>
   <rect class="bg" width="1200" height="650"/>
-  <text class="title" x="62" y="62">PMV/PPD: Same Air Temperature, Different Model Output</text>
+  <text class="title" x="62" y="62">PMV/PPD: Small Changes, Different Model Output</text>
   <text class="small" x="62" y="98">Illustrative examples computed with PMV/PPD inputs. Values show why the input assumptions matter.</text>
 
   <rect class="neutral" x="70" y="135" width="320" height="230"/>

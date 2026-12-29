@@ -42,7 +42,7 @@ A4 design move
 | Time | What happens |
 |---|---|
 | First 10 minutes | Everyone together |
-| Next 100 minutes | I join each group for about 25 minutes. The others work on the breakout task. |
+| Next 90 minutes | I join each group for about 22 minutes. The others work on the breakout task, and can browse the pictures in this deck. |
 | Last 10 minutes | Each group reports one change |
 
 ::: {.key}
@@ -50,12 +50,12 @@ You leave with **one design change to test** before next week.
 :::
 
 ::: {.notes}
-Post the group order and times in the chat now. Four groups, 25 minutes each. Keep a visible timer.
+Post the group order and times in the chat now. Four groups, 22 minutes each. Keep a visible timer.
 :::
 
 ## When I Am In Your Room
 
-About six minutes per person. Share **one section**, not a slide deck.
+About five minutes per person. Share **one section**, not a slide deck.
 
 1. "The person is `_____`, and the problem is `_____`." (30 seconds)
 2. "The evidence is `_____`." (30 seconds)
@@ -88,6 +88,26 @@ For each project, fill in one row for each of three possible moves.
 
 Then choose one. Say why you rejected the other two.
 
+## No Equipment, Only Buckets {.photo background-image="../assets/cases/s10-uchimizu-ginza.jpg" background-size="cover" background-position="62% 50%" aria-label="A long row of people in summer kimono throwing water from wooden buckets onto a street in Tokyo"}
+
+::: {.place}
+Uchimizu, Ginza, Tokyo, 2010
+:::
+
+People throw water on a hot street. In one Tokyo test the road cooled from about 50 to 40 °C, but the air by only 0.5 °C, and for about an hour.
+
+::: {.look}
+Which heat does this change most: the air, or the surface near your legs?
+:::
+
+::: {.credit}
+Image: [ひでわく (PHOTOZOU)](https://commons.wikimedia.org/wiki/File:Uchimizu_ceremony_Ginza_001.jpg), [CC BY 2.1 jp](https://creativecommons.org/licenses/by/2.1/jp/deed.en). Cropped.
+:::
+
+::: {.notes}
+A good example of an honest result: it works, on one kind of heat, for about an hour. Ask groups to describe their own "no equipment" row the same way.
+:::
+
 ## If You Are Stuck
 
 | If the problem is | Try first |
@@ -99,6 +119,93 @@ Then choose one. Say why you rejected the other two.
 | damp | drying path, dehumidifying, material |
 | one bad spot | move the person, local shade, local control |
 | AC hiding the problem | test the room with the AC off |
+
+## Four Rows, Four Real Moves
+
+::: {.place}
+Maputo, Bermuda, Louisiana, Hong Kong
+:::
+
+Each picture answers one row of the table. Each works on a different heat path, and none starts with a bigger machine.
+
+:::: {.picks .four}
+::: {}
+![](../assets/cases/s10-maputo-brise-soleil.jpg){fig-alt="Close view of concrete fins and shelves standing in front of the windows of a building in Maputo" style="object-position: 50% 60%"}
+
+**Sun Getting In** Fins stop the sun before it reaches the glass.
+:::
+
+::: {}
+![](../assets/cases/s10-bermuda-roof.jpg){fig-alt="White stepped stone roofs of green houses in Bermuda with the sea behind" style="object-position: 35% 60%"}
+
+**Heat That Stays** White stone sends sun back, so less heat is stored.
+:::
+
+::: {}
+![](../assets/cases/s10-dogtrot-dubach.jpg){fig-alt="Wooden house in Louisiana with an open passage through the middle; daylight shows on the far side" style="object-position: 49% 60%"}
+
+**Air That Does Not Move** An open passage runs right through the house.
+:::
+
+::: {}
+![](../assets/cases/s10-hk-laundry.jpg){fig-alt="Clothes drying on poles outside the windows of an old Hong Kong building, beside window air conditioners" style="object-position: 35% 45%"}
+
+**Damp** Clothes dry outside, so the water stays out of the room.
+:::
+
+::::
+
+::: {.look}
+Name the heat, or the water, that each one deals with. Which row is your project in?
+:::
+
+::: {.credit}
+Images, left to right: [Jcornelius](https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_Octavio_Lobo_brise-soleils.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); [Acroterion](https://commons.wikimedia.org/wiki/File:Bermuda_roof.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); [Billy Hathorn](https://commons.wikimedia.org/wiki/File:Dogtrot_house,_Dubach,_LA_IMG_2552.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); [Wilfredo Rodríguez (Wilfredor)](https://commons.wikimedia.org/wiki/File:Building_Facade_in_Hong_Kong.jpg), [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en). Cropped.
+:::
+
+::: {.notes}
+Give each group ten seconds to name its row. The Hong Kong picture also shows window AC units, so ask what the machines are doing about the damp. Outdoor drying is slow when the air is already humid.
+:::
+
+## Move The Person {.photo background-image="../assets/cases/s10-kamogawa-platforms.jpg" background-size="cover" background-position="30% 60%" aria-label="Wooden dining platforms on tall posts along the back of old restaurants beside the Kamo River in Kyoto"}
+
+::: {.place}
+Kamogawa summer platforms, Kyoto, 2025
+:::
+
+From May to October, Kyoto restaurants build open platforms beside the river. The dining room does not get cooler. The diners move to where the breeze is.
+
+::: {.look}
+Find the platforms. What do they get that the rooms behind them do not?
+:::
+
+::: {.credit}
+Image: [MaedaAkihiko](https://commons.wikimedia.org/wiki/File:Kyoto_Kamogawa_Noryo-Yuka.jpg), [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en). Cropped.
+:::
+
+::: {.notes}
+This is the "one bad spot" row. Then ask where in their own project someone could go for the two worst hours. Moving a person is a real design move: it needs a place, a route and a reason to go there.
+:::
+
+## This Building Cannot Open A Window {.photo background-image="../assets/cases/s10-lever-house.jpg" background-size="cover" background-position="65% 40%" aria-label="Green glass office tower seen from below against a blue sky, with no open windows"}
+
+::: {.place}
+Lever House, New York, 1952
+:::
+
+The glass is fixed, so the offices were built to need air conditioning. Switch it off and the sun still comes in. The machine was hiding the problem.
+
+::: {.look}
+If the power stopped at noon, which side would you leave first?
+:::
+
+::: {.credit}
+Image: [Seth Tisue](https://commons.wikimedia.org/wiki/File:Lever_House_Curtain_wall.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0). Cropped.
+:::
+
+::: {.notes}
+Use it for the last row, "test the room with the AC off". Daniel Barber's "After Comfort" (Log 47, 2019) asks what comes after this kind of comfort.
+:::
 
 ## Your Consultation Log {.checklist}
 

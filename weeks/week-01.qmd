@@ -79,6 +79,42 @@ Same thermostat reading, about 5 °C apart at the body. That is before counting 
 Illustrative numbers. In still air, the body responds to roughly the average of air and surrounding surface temperature. Session 5 explains why.
 :::
 
+## Two Seats, One Thermostat
+
+:::: {.keyfig}
+![](../assets/cases/s01-spinlab-seats.jpg){fig-alt="Test room with a wide window. One black mannequin sits next to the glass and another sits further into the room, with sensors hanging around them."}
+
+::: {}
+::: {.place}
+SPINLab test room, Tainan, Taiwan (Huang et al., 2024)
+:::
+
+The thermostat holds 26 °C, but its sensor is at the back. On a west-facing summer afternoon, air near the window passed 28 °C, and the glass was hotter still.
+
+::: {.look}
+Which mannequin is closer to Seat A? What hot surface is beside it?
+:::
+
+::: {.credit}
+Image: [Hsing-Yun Huang et al., Energies 17(6), 1388](https://www.mdpi.com/1996-1073/17/6/1388), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+::: {.notes}
+This test room is close to our First Guess room, but not the same one: here the air also differs between the two seats. In our reading of the paper's Figure 5, the clear glass peaked near 47 °C on July 19, 2022.
+:::
+
+## Second Look {.activity}
+
+Go back to your first guess. Would you change the **seat**, the **number** or the **reason**?
+
+Now someone pulls down a blind **inside** the window. Do the two seats feel the same?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. No. The blind stops the sun landing on the person, but it warms up itself, so Seat A still faces a warm surface. Shade outside the glass works better. Session 7 puts numbers on it.
+:::
+
 ## One Number Is Not A Condition
 
 **What does it mean to say a space is hot, cold, comfortable, stuffy, drafty, or risky?**
@@ -101,9 +137,35 @@ Turning a claim like this into something you can draw, check and defend.
 :::
 :::
 
+## One House, Many Temperatures
+
+:::: {.keyfig}
+![](../assets/cases/s01-khmer-house-thermal.jpg){fig-alt="Timber house with a thatched lower roof, next to a thermal image of the same wall. The roof is white and red, the wall is yellow and green, and the window openings are blue."}
+
+::: {}
+::: {.place}
+Timber house, Cambodia, 2006
+:::
+
+The camera's single reading is 40 °C. The roof is close to 50 °C, and the window openings are far cooler. No single number describes this house.
+
+::: {.look}
+Find the 40.0 label. What does it leave out?
+:::
+
+::: {.credit}
+Image: [Cam42](https://commons.wikimedia.org/wiki/File:Cambo_626.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+:::
+:::
+::::
+
+::: {.notes}
+A thermal camera reads surfaces, not air. Use the color bar on the right, which runs from 31 to about 50 °C.
+:::
+
 ## Hong Kong, Now And Later
 
-| Hot nights in a typical year | |
+| Hot nights a year, in our weather files | |
 |---|---:|
 | 2020s | **35** |
 | 2080s, middle emissions | **85** |
@@ -112,11 +174,31 @@ Turning a claim like this into something you can draw, check and defend.
 A **hot night** is one when the temperature never falls below 28 °C.
 
 ::: {.caption}
-Median of five climate models, from Hong Kong sAMY typical-year weather files (Guo and He, 2026). Use the change between decades. These are not forecasts for a particular year.
+Median of five climate models, from Hong Kong sAMY typical-year weather files (Guo and He, 2026). The files run low: the Observatory has counted 50 to 61 every year since 2020. Use the change between decades, not the totals.
 :::
 
 ::: {.notes}
 The 2020s value is 35 for the middle scenario and 38 for the high one. Ask what a night like this does to a flat without air conditioning before moving on.
+:::
+
+## Fifty-Four Hot Nights In 2025 {.photo background-image="../assets/cases/s01-monster-building-ac.jpg" background-size="cover" background-position="center" aria-label="Black-and-white view of a long housing facade with an air conditioner under almost every window."}
+
+::: {.place}
+Housing block near Quarry Bay, Hong Kong, photo 2018
+:::
+
+The Observatory counted 54 in 2025, and at least 50 every year since 2020. Our files say 35, so they run low. Each unit here cools one room by heating the street.
+
+::: {.look}
+Pick one window. Where does its heat go?
+:::
+
+::: {.credit}
+Image: [Romain Pontida](https://commons.wikimedia.org/wiki/File:Dense_city_living,_Hong_Kong_(48429963527).jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0). Cropped.
+:::
+
+::: {.notes}
+Observatory counts for 2020 to 2025: 50, 61, 52, 56, 50 and 54. A hot night has a daily minimum of 28 °C or above. The weather files are useful for comparing decades and designs, not for quoting totals.
 :::
 
 ## Why Nights Matter
@@ -145,6 +227,40 @@ Opening the windows at night only works if the night is cool.
 The longest run of hot nights grows from about 7 in the 2020s to about 10 in the 2080s with middle emissions, and about 27 with high emissions.
 :::
 
+## Too Hot To Sleep Inside {.photo background-image="../assets/cases/s01-paris-roof-sleepers.jpg" background-size="cover" background-position="20% 50%" aria-label="Black-and-white photo of people lying under blankets on a sloping Paris roof among chimneys."}
+
+::: {.place}
+Paris rooftops, July 1912
+:::
+
+In the July 1912 heat, these Parisians slept on the roof. Outside there is moving air and open sky. Indoors, warm walls keep giving off heat.
+
+::: {.look}
+What did they carry up, and what did they leave behind?
+:::
+
+::: {.credit}
+Image: [Agence Rol; Bibliothèque nationale de France](https://commons.wikimedia.org/wiki/File:La_chaleur_%C3%A0_Paris_(hommes_dormant_sur_les_toits)_-_btv1b6920610v.jpg), Public domain. Cropped.
+:::
+
+::: {.notes}
+Sleeping outside only works if the night is cooler than the room. Ask what happens when it is not. A warm masonry room stays warm for hours after sunset.
+:::
+
+## Quick Question: What Helps At 2 am? {.activity}
+
+A hot night, and a top-floor flat with no air conditioning. You can have **one**:
+
+- an open window
+- a fan
+- a roof that did not heat up in the afternoon
+
+Which one, and why?
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. No single right answer. The window helps if it is cooler outside than in, which is often true under a hot roof. A fan cools the person, not the room. The roof removes a cause. We come back to these in Sessions 4, 7 and 8.
+:::
+
 ## Your Building Will Be There
 
 A building that opens in 2032 turns 50 in 2082.
@@ -155,6 +271,26 @@ You are designing for the climate at the end of its life as well as the one at t
 
 ::: {.activity}
 Write down the year your thesis project would turn 50.
+:::
+
+## Fifty Years Later, Still Home {.photo background-image="../assets/cases/s01-lai-tak-tsuen.jpg" background-size="cover" background-position="50% 10%" aria-label="Three round pink housing towers rising above a curved concrete base in Hong Kong."}
+
+::: {.place}
+Lai Tak Tsuen, Tai Hang, Hong Kong, 1975-76 (photo 2021)
+:::
+
+These public housing towers were finished in 1975-76. They are about 50 years old and people still live in them, in a hotter city than the one they were designed for.
+
+::: {.look}
+Some balconies are open and some are closed with glass. Which flat gets more air?
+:::
+
+::: {.credit}
+Image: [CHi PSLAI aomma](https://commons.wikimedia.org/wiki/File:HK_Tai_Hang_Lai_Tak_Tsuen_Road_Bus_Terminus_view_January_2021_SSG.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+Same arithmetic as the slide before: 1976 plus 50 is about now, and 2032 plus 50 is 2082. The Observatory averaged 0.6 hot nights a year in 1884-1913 and 30.1 in 1996-2025.
 :::
 
 ## Three Things You Cannot Be Sure Of
@@ -180,6 +316,16 @@ Sessions 10-12 are your decision. You do not need certainty to make a good one. 
 | one air speed | stagnant pockets, drafts, bypass flow | ventilation path matters |
 | one weather file | extreme years, future years | the climate you choose matters |
 
+## Quick Question: Which Default Is Yours? {.activity}
+
+Look at your own project. Which of these defaults is it using right now?
+
+Point to the place on your drawing where that would go wrong first.
+
+::: {.notes}
+2 min. Ungraded, and any answer counts for the 5%. Take two answers. If nobody offers one, ask who has drawn their building at night.
+:::
+
 ## The Semester
 
 | Sessions | Dates | Block | You make |
@@ -197,14 +343,14 @@ No class during Lunar New Year (Feb 6-12) or Reading Week (Mar 8-13). Sessions 1
 
 | Task | Weight | The marker asks | Weight |
 |---|---:|---|---:|
-| First guesses (try 7 of 9) | 5% | Is the mechanism right? | 30% |
+| First guesses (credit for trying) | 5% | Is the mechanism right? | 30% |
 | A1 Climate brief | 20% | Is the evidence honest? | 25% |
 | A2 Radiant section | 20% | Does it matter for the design? | 30% |
 | A3 Same room, two climates | 20% | Does the drawing explain it? | 15% |
 | A4 One design move | 35% | | |
 
 ::: {.key}
-The same four questions apply to A1, A2, A3 and A4. Software skill earns nothing by itself.
+The same four questions apply to A1, A2, A3 and A4. Software skill earns nothing by itself. A-range grades are capped at 30% of the class.
 :::
 
 ## Using Your Thesis Project
@@ -246,6 +392,67 @@ Circle any place where red and orange overlap and there is no blue nearby.
 | a paved plaza | what does the ground feel like at 6 pm? |
 | a cool lobby | could it be a refuge on a hot day? |
 
+## Three Hot Spots Hiding In Plans
+
+::: {.place}
+Sham Shui Po, Ping Shek Estate and Statue Square, Hong Kong
+:::
+
+Each place looks ordinary on a plan. Each one gets its heat in a different way.
+
+:::: {.picks .three}
+::: {}
+![](../assets/cases/s01-top-floor-roofs.jpg){fig-alt="Rooftops of old walk-up buildings in Sham Shui Po seen from above, some with metal sheds." style="object-position: center"}
+
+**Top floor** The roof takes sun all day. The flat below gets that heat later.
+:::
+
+::: {}
+![](../assets/cases/s01-covered-walkway.jpg){fig-alt="A man walks away under a curved covered walkway beside a housing block." style="object-position: center"}
+
+**Covered route** Shade overhead, but low sun can still come in from the side.
+:::
+
+::: {}
+![](../assets/cases/s01-statue-square-paving.jpg){fig-alt="Wide striped stone paving in Statue Square, with trees and buildings around the edge." style="object-position: 100% 50%"}
+
+**Paved plaza** Wide paving stores sun and gives it back into the evening.
+:::
+
+::::
+
+::: {.look}
+Which of these three is in your own project?
+:::
+
+::: {.credit}
+Images, left to right: [J. Carmichael](https://commons.wikimedia.org/wiki/File:Sham_Shui_Po_rooftops.JPG), Public domain; [Exploringlife](https://commons.wikimedia.org/wiki/File:Ping_Shek_Estate_Covered_Walkway.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); [Another Believer](https://commons.wikimedia.org/wiki/File:Hong_Kong_(2017)_-_009.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+Link each picture to its row in the table. Ask for the hour when each place is at its worst.
+:::
+
+## A Bank That Gives Away Shade {.photo background-image="../assets/cases/s01-hsbc-plaza.jpg" background-size="cover" background-position="60% 50%" aria-label="Open ground floor beneath the HSBC building, with a glass ceiling, two long escalators and people crossing the plaza."}
+
+::: {.place}
+HSBC Main Building, Foster, Hong Kong, 1986
+:::
+
+The base of the bank is lifted, so the ground below is an open public plaza. The building itself is the shade, and air can move through from the street.
+
+::: {.look}
+Who could use this space on a hot day without buying anything?
+:::
+
+::: {.credit}
+Image: [Wpcpey](https://commons.wikimedia.org/wiki/File:HSBC_Main_Building_GF_Plaza_2017.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+Use it for the last row of the table: a refuge does not have to be an air-conditioned lobby. Ask what the ground floor of each project gives to the street.
+:::
+
 ## Jury Question {.activity}
 
 Swap drawings with a neighbor. You are the critic.
@@ -286,3 +493,4 @@ Full brief on the [Assignments](../assignments.qmd) page. We build the shared pa
 - Bring your thermal question, typed, in one sentence.
 - Find a partner for the shared part of A1.
 - Read the Olgyay excerpt.
+- Questions? Office hours are the two hours before class, or by appointment.
