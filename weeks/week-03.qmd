@@ -1,6 +1,6 @@
 ---
-title: "Week 3 - Sensing Thermal Fields"
-subtitle: "Environmental sensing, sampling bias, and spatial difference"
+title: "Session 3 - Future Climate And The City"
+subtitle: "Scenarios, ranges, and the heat your site adds"
 format:
   revealjs:
     theme: [default, ../slides.scss]
@@ -14,364 +14,255 @@ format:
     code-tools: false
 ---
 
-# Week 3
+# Session 3
 
-Environmental sensing and uncertainty
+Future climate and the city
 
-**A measurement is a design decision**
+**How do you design for a climate you cannot be sure of?**
 
-<span class="tag">A1 due</span> <span class="tag action">field protocol</span>
+<span class="tag">Climate</span> <span class="tag action">A1 due February 19</span>
 
-## This Week's Job
+## Today
 
 ::: {.progress-row}
 ::: {.active}
-A1 spatial air field
+A1 climate brief
 :::
 ::: {}
-A2 radiant exchange
+A2 radiant section
 :::
 ::: {}
-A3 temporal build-up
+A3 two climates
 :::
 ::: {}
-A4 design action
+A4 design move
 :::
 :::
 
-::: {.key}
-The sensor does not simply reveal the thermal field. Its location, height, interval, shielding, calibration, and missing variables shape the field we think we saw.
+Last session you read Hong Kong as it is now. Today you add two things a normal weather file leaves out:
+
+- **later this century**
+- **the city around your site**
+
+## First Guess {.activity}
+
+Hong Kong now has about 35 hot nights in a typical year.
+
+For the 2080s, write three numbers:
+
+- the **lowest** you would believe
+- the **most likely**
+- the **highest** you would believe
+
+Three minutes. Credit is for trying.
+
+::: {.notes}
+5 min. Plot a few ranges on the board. Most will be too narrow, which is the point of the next chart.
 :::
 
-## The Sensing Claim
+## Five Models, One City
 
-::: {.split}
-::: {}
-Weak claim:
-
-> "I measured the room and it was 27 C."
-
-Architecturally useful claim:
-
-> "At seated height, the facade-side desk was 1.8 C warmer and 6% RH higher than the interior desk between 14:00 and 15:00; I did not measure MRT or air speed."
-:::
-
-::: {.equation-card}
-Spatial differential:
-
-$$
-\Delta T_a = T_{a,\text{facade}} - T_{a,\text{interior}}
-$$
-
-Humidity differential:
-
-$$
-\Delta RH = RH_{\text{facade}} - RH_{\text{interior}}
-$$
-:::
-:::
-
-## Sampling Bias Is Architectural
-
-| Sampling choice | Bias introduced | Better question |
-|---|---|---|
-| one point | hides gradients | where is the body? |
-| one hour | hides sequence | when is the claim true? |
-| one height | hides stratification | breathing zone, ankle, head? |
-| no surface reading | hides radiant difference | what is the body facing? |
-| no air speed | hides convection | is there a path or stagnant pocket? |
-| no occupant note | hides activity and expectation | who is the thermal subject? |
-
-## Capturing RH Effectively And Ineffectively
-
-Humidity evidence can look simple and still mislead.
-
-| Practice | What it captures | What it may miss |
-|---|---|---|
-| one room RH reading | general air moisture at the sensor | facade/corner gradients, surface condensation, closets |
-| Ta/RH pair at occupied height | local air state for a body | air speed, MRT, material moisture, sensor lag |
-| dew-point check near cold surface | condensation plausibility | whether wetting persists long enough for damage |
-| repeated transect | spatial pattern and repeatability | hidden cavities, maintenance behavior, episodic moisture |
-| data logger over days | temporal build-up and drying | exact source of moisture or airflow path |
-
-::: {.key}
-For A1, RH is useful because it sits beside `Ta` and air movement. It is not a complete mold, material, or health diagnosis by itself.
-:::
-
-## From Samples To Contours
-
-![](../assets/figures/thermal-field-contour-map.svg){.img-frame}
+![](../assets/figures/hk-hot-nights.svg){.img-frame fig-alt="Hot nights per year in Hong Kong by decade, for two emission scenarios and five climate models"}
 
 ::: {.caption}
-The contour map makes spatial relevance legible. It also makes uncertainty easier to hide if the sampled points disappear.
+Hong Kong sAMY typical-year files. Large dots are medians. Lines run from the lowest to the highest model.
 :::
 
-## Interpolation Is A Claim
-
-::: {.equation-card}
-A field value between sensors is estimated:
-
-<div class="big-equation">T<sub>a</sub>(x,y) &asymp; f(T<sub>a,1</sub>, T<sub>a,2</sub>, ..., T<sub>a,n</sub>, x, y)</div>
+::: {.notes}
+Let them look first. Then point at the 2030s, where the high scenario sits below the middle one: this early, differences between models are larger than differences between scenarios.
 :::
 
-Common routes:
+## What The Range Tells You
 
-- nearest sampled point;
-- inverse-distance weighting;
-- smoothed contour / heat map;
-- manual diagram from a measured gradient.
-
-::: {.warning}
-Do not present a smooth contour as measured fact. Say how it was made and where the samples are sparse.
-:::
-
-## A1 Field Map Standard
-
-::: {.checklist}
-Minimum: measured or curated points on plan/section.
-
-Stronger: contour or heat map with points still visible.
-
-Best: contour plus architectural overlay: body position, program, facade, opening, diffuser, shade, or material.
-:::
-
-:::{.artifact}
-Class starter route: [A1 Ta/RH Spatial Field Kit](../starter_kits/ta-rh-spatial-field/README.md). Use the point template and IDW notebook when you need a transparent first field map.
-:::
-
-## Measuring Air Movement Is Harder Than Naming It
-
-Air speed near a body can change quickly by position, height, posture, opening state, fan setting, and diffuser direction.
-
-For A1-level evidence, acceptable descriptions include:
-
-- measured air speed, if an anemometer is available;
-- visible airflow cue, such as fan, diffuser, open window, door gap, curtain motion, smoke/string test if safe;
-- qualitative label: stagnant, weak, noticeable, intermittent, draft-prone;
-- position note: head, torso, ankle, seated height, standing height.
-
-::: {.warning}
-Do not average away airflow. A draft at ankle height and still air at face height are different occupied conditions.
-:::
-
-## Ventilation Rate Is Not Local Exposure
-
-::: {.equation-card}
-A useful ventilation intuition:
-
-$$
-\text{well ventilated room}
-\not\Rightarrow
-\text{well served occupied position}
-$$
-
-Air can short-circuit, bypass the body, stagnate in corners, or create a local draft.
-:::
+- **2030s:** the two scenarios overlap. Which model you pick matters more than which scenario.
+- **2080s:** they separate. Even the lowest result, 53 nights, is well above today.
+- **No single line is the answer.** A design that only works at the bottom of the range is a bet.
 
 ::: {.key}
-This is why sensing locations are architectural choices. The question is not only "how much air enters?" but "where does it go, what does it carry, and who receives it?"
+Ask of any design move: does it still help at 53 hot nights, and at 153?
 :::
 
-## Perceived Air Quality And Thermal Comfort Can Split
+## From Emissions To Your Room
 
-Increasing outdoor air can make a space feel fresher by diluting odors and pollutants.
-
-But the same move can:
-
-- increase humidity load in Hong Kong;
-- increase cooling energy demand;
-- create local draft discomfort;
-- move pollutants or heat toward another occupied position;
-- improve perceived air quality while worsening thermal stress.
-
-::: {.activity}
-For your case, separate the claim into two lines: one about thermal condition and one about perceived air quality.
-:::
-
-## CO2 As A Competing Air Claim
-
-CO2 is useful as an occupied-space ventilation proxy, but it is not a thermal comfort variable by itself.
-
-::: {.equation-card}
-A simple room concentration intuition:
-
-$$
-\frac{dC}{dt}
-\approx
-\frac{G}{V}
--
-\lambda(C-C_{out})
-$$
-
-`G` is occupant generation, `V` is room volume, and `\lambda` is effective air exchange or removal.
-:::
-
-| Claim | What it says | What it does not prove |
+| Step | What it adds | What it cannot tell you |
 |---|---|---|
-| lower CO2 | more dilution or fewer occupants | good thermal comfort |
-| higher air speed | stronger local convection / evaporation | enough fresh air |
-| higher outdoor air | more ventilation potential | lower humidity load in Hong Kong |
-| acceptable `Ta/RH` | air-state comfort may be plausible | good IAQ or low exposure |
+| Emission scenario | how much we burn | which future we will choose |
+| Global climate model | how the climate responds | what happens on your street |
+| Local weather file | hour-by-hour weather for one station | the exact weather of any real year |
+| Your model or drawing | what reaches the person | who that person is |
 
 ::: {.key}
-A1 can mention CO2 or IAQ if it matters to the case, but the assessed claim remains thermal: air, moisture, movement, body position, and evidence limits.
+Uncertainty is added at every step. Say which step your claim depends on.
 :::
 
-## SMART-Style Radiant Sensing
+## How The Hong Kong Files Are Made
 
-::: {.split}
-::: {}
-The course can incorporate a SMART-style radiant sensing module when hardware is available.
+The sAMY files used in this course:
 
-The key architectural payoff is not the device itself. It is the ability to compare:
-
-- air temperature;
-- surface temperature;
-- directional radiant signal;
-- globe or MRT proxy;
-- occupied position.
-:::
+1. learn how Hong Kong weather varies from hour to hour and day to day, from station records;
+2. take the size of the warming from a climate model;
+3. generate many possible years;
+4. pick the most typical one for each decade.
 
 ::: {.warning}
-Sensor sophistication does not remove uncertainty. Better sensors make uncertainty more visible and more specific.
-:::
-:::
-
-## Indoor And Outdoor Are Linked
-
-::: {.cards-3}
-::: {.example}
-**Indoor**
-
-Facade-adjacent seat, studio corner, roof-exposed room, atrium edge.
+Know the limits. These are typical years, not the worst ones. In testing they gave Hong Kong only about three-quarters of the station's hottest hours, and the nearest climate-model cells are partly over sea. Use them to compare, and assume real extremes are hotter.
 :::
 
-::: {.example}
-**Threshold**
-
-Corridor-door condition, lobby edge, shaded arcade, balcony.
+::: {.caption}
+Method: Guo and He (2026), *Energy and Buildings* 364, 117508. Updated files and Grasshopper component: link update pending.
 :::
 
-::: {.example}
-**Outdoor**
+## What Stops Working?
 
-Courtyard, walkway, bus stop, roof terrace, playground edge.
-:::
-:::
+Night hours below 26 °C, May to October, out of 1,656:
+
+| | Middle emissions | High emissions |
+|---|---:|---:|
+| 2020s | 344 | 391 |
+| 2050s | 268 | 180 |
+| 2080s | **162** | **102** |
 
 ::: {.key}
-Thermal fields cross architectural boundaries. A shaded threshold, ventilated lobby, or hot pavement can change the meaning of the adjacent room.
+A design that relies on cool summer nights loses more than half of them by the 2080s, in either scenario.
 :::
 
-## Ventilation Analogy
-
-::: {.split}
-::: {}
-COVID-era ventilation debates made one thing obvious:
-
-> one average room condition can hide local exposure.
-
-Thermal sensing has the same warning. A well-mixed assumption may be useful, but it should be questioned near facades, atria, courtyards, doors, fans, and heat sources.
+::: {.caption}
+Medians of five climate models. Night-time is 10 pm to 7 am.
 :::
 
-::: {.equation-card}
-Simple air-change intuition:
+## Strategies Age Differently
 
-$$
-\text{exposure} \neq \text{room average}
-$$
-
-The person occupies a position, not an abstract zone.
-:::
-:::
-
-## A1 Submission Checklist
-
-::: {.checklist}
-Your A1 must include:
-
-1. a plan or section with 3-5 sampling points;
-2. `Ta` and RH values or a clearly labeled curated sample data set;
-3. time stamp and sensor height;
-4. air-movement observation or measurement note;
-5. one point map, gradient map, marked differential, or clearly labeled contour/heat map;
-6. field notes;
-7. one defensible claim;
-8. one claim you cannot defend yet.
-:::
-
-## Worked Example: Claim Limit
-
-::: {.split}
-::: {}
-Defensible:
-
-> The facade-side desk was warmer and more humid than the interior desk during this measured hour.
-
-Not yet defensible:
-
-> The facade design makes the studio thermally uncomfortable all semester.
-:::
-
-::: {.artifact}
-The second statement may become defensible later, but only after radiant evidence, temporal evidence, and stress-window evidence are added.
-:::
-:::
-
-## Session 2: Diagnostic Round
-
-::: {.round-steps}
-::: {.round-step}
-**10 min - case scan.** Choose a design where sensing could become part of the design logic, not just a temporary survey.
-:::
-::: {.round-step}
-**5 min - Slack post.** Post the image and state the use condition. Do not reveal where you would place sensors.
-:::
-::: {.round-step}
-**20-25 min - round-table guesses.** Classmates guess where sensors should go, what they would miss, and what discipline would resist the sensor placement.
-:::
-::: {.round-step}
-**10-15 min - host reveal.** The host explains the sensing protocol, what the design can accommodate, and what evidence would remain invisible.
-:::
-:::
-
-## Week 3 Hint Level
-
-::: {.hint-card}
-Generous, but now tied to evidence quality.
-
-Guess through these tensions:
-
-- representative point versus occupied point;
-- visible sensor versus integrated sensor;
-- calibration and maintenance;
-- privacy and trust;
-- architectural finish, cost, and operations.
-:::
-
-## Diagnostic Translation
+| Strategy | As the climate warms |
+|---|---|
+| shading the glass | keeps working |
+| insulating the roof | keeps working, and matters more |
+| air movement across the body | keeps helping, less on the hottest days |
+| cooling the structure at night | works in fewer months |
+| relying on open windows alone | works in fewer months |
+| a cool room people can reach | matters more |
 
 ::: {.activity}
-For one class guess, translate the sensor placement into a design decision:
-
-- what it measures;
-- what it misses;
-- where it lives architecturally;
-- which competing requirement could make it fail.
+Which row does your project depend on?
 :::
 
-## Exit Artifact
+## A Climate Model Cannot See Your Courtyard
 
-::: {.artifact}
-Write a sensing statement:
+Each kind of evidence works at one scale.
 
-> I would place sensors at `_____` because `_____`; the likely blind spot is `_____`.
+| Evidence scale | What it can support | What it cannot directly prove |
+|---|---|---|
+| global climate model | how much the region warms | your courtyard, facade or street |
+| regional climate model | patterns across the Pearl River Delta | the microclimate at one bench |
+| urban weather model | differences between districts, if set up well | what a person feels |
+| weather file | hourly conditions at one station | your street, or the worst year |
+| your own measurement | one place at one time | the rest of the year, or the future |
+
+:::{.warning}
+To get from the weather file to your site, you have to say what your site changes. The next slides are about that.
 :::
 
-## Carry Forward
+## The City Holds Its Heat At Night
 
-Next week we add surfaces, solar exposure, and mean radiant temperature.
+![](../assets/figures/urban-heat-island-profile.svg){.img-frame}
 
-::: {.key}
-A1 gave us air and humidity. A2 asks what the body sees radiantly.
+::: {.caption}
+Urban heat island profile, Wikimedia Commons. The gap is usually largest at night: the city stores heat, sees less sky, gets less wind, and adds waste heat of its own.
+:::
+
+## Read The Ground Around Your Site
+
+Local Climate Zones describe a neighborhood by its form and surfaces.
+
+| Look for | Because it changes |
+|---|---|
+| compact or open? | sky view, wind access, heat release |
+| high-rise or low-rise? | canyon geometry, shading, longwave trapping |
+| paved or vegetated? | surface temperature, evaporation, heat storage |
+| heavy or lightweight surface stock? | thermal capacity and night-time release |
+| anthropogenic heat present? | waste heat, traffic, equipment, dense occupancy |
+
+:::{.key}
+This is the middle scale, between the weather file and your facade.
+:::
+
+## Which Zone Is Your Site In?
+
+![](../assets/figures/lcz-classification-chart.png){.img-frame}
+
+::: {.caption}
+Local Climate Zone classes, from WUDAPT / Demuzere et al. Pick the closest one, and note what is different about your site.
+:::
+
+## Break
+
+::: {.single-claim}
+Ten minutes. Have your site plan or section ready.
+:::
+
+## On Your Project: The Site Spread {.activity}
+
+Start your own A1 spread. It makes three claims:
+
+1. **One resource** your project will use, and in which months.
+2. **One threat** that grows by the 2080s, and where it lands in the building.
+3. **One thing the weather file cannot see** about your site.
+
+Draw each claim on your plan or section. Put the number beside it.
+
+::: {.notes}
+30 min. Circulate and check that each claim is attached to a place on the drawing.
+:::
+
+## A Claim, Drawn
+
+::: {.example}
+**Threat:** "By the 2080s, hot nights rise from 35 to between 53 and 153 a year. The top-floor dormitory has one window and a concrete roof, so it cannot cool before people sleep."
+:::
+
+It works because it has:
+
+- a number with its range;
+- a place on the drawing;
+- a person;
+- a reason.
+
+## Jury Question {.activity}
+
+Swap spreads with someone who has a different site type.
+
+Ask one question:
+
+> "What about your site would make this better or worse than the weather file says?"
+
+## A1 Checklist {.checklist}
+
+**Shared, in pairs**
+
+- five panels, each with one chart or sketch and one sentence that says what to do
+- the present and the 2080s, with a range and not only one number
+
+**Your own spread**
+
+- one resource, one threat, one thing the file cannot see
+- each drawn on your plan or section
+- your thermal question from Session 1, revised
+- sources, and which project you are using
+
+## How A1 Is Marked
+
+| Question | In A1, that means |
+|---|---|
+| Is the mechanism right? (30%) | you explain why it gets hot or stays hot, not only that it does |
+| Is the evidence honest? (25%) | you give a range, and say what the file leaves out |
+| Does it matter for the design? (30%) | each claim points to something you would draw differently |
+| Does the drawing explain it? (15%) | someone can follow it without you there |
+
+## Before Session 4 {.checklist}
+
+- Submit A1 by Friday, February 19.
+- Choose one person who uses your project. Know their age, what they are doing, and how long they stay.
+- Read the introduction to "Correcting the 120-Watt Assumption."
+
+::: {.caption}
+A2 is issued today. It uses measurements from the climate walk in Session 5, so bring shoes you can walk in that week.
 :::

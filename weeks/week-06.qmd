@@ -1,6 +1,6 @@
 ---
-title: "Week 6 - Thermal Build-Up"
-subtitle: "Capacity, lag, integrals, thresholds, and the mid-semester pulse check"
+title: "Session 6 - Drawing Radiant Heat"
+subtitle: "From measurements to one section that explains itself"
 format:
   revealjs:
     theme: [default, ../slides.scss]
@@ -14,279 +14,203 @@ format:
     code-tools: false
 ---
 
-# Week 6
+# Session 6
 
-Thermal build-up, capacity, and integrals
+Drawing radiant heat
 
-**Failure can be cumulative**
+**Can one section show why two seats feel different?**
 
-<span class="tag time">A3 launch</span>
+<span class="tag radiant">Body</span> <span class="tag action">A2 due March 19</span>
 
-## Where We Are
+## Today
 
 ::: {.progress-row}
 ::: {}
-A1 spatial air field
-:::
-::: {}
-A2 radiant exchange
+A1 climate brief
 :::
 ::: {.active}
-A3 temporal build-up
+A2 radiant section
 :::
 ::: {}
-A4 design action
+A3 two climates
 :::
-:::
-
-::: {.key}
-A3 asks when the condition becomes problematic. The answer may be duration, lag, accumulation, or the hours after the visible heat source has passed.
-:::
-
-## Thermal Capacity
-
-::: {.split}
 ::: {}
-Heavy materials can absorb heat without immediately changing temperature. That can be useful or dangerous depending on the sequence.
-
-Thermal mass may delay a peak, flatten a swing, or keep a space warm after the outdoor condition improves.
-:::
-
-::: {.equation-card}
-Stored heat:
-
-$$
-Q = mc\Delta T
-$$
-
-`m` is mass, `c` is specific heat capacity, and `\Delta T` is temperature change.
+A4 design move
 :::
 :::
 
-## Capacity Is Not The Same As Reflectance
+You have measurements and two positions. Today you turn them into one drawing that a critic can read without you.
 
-Surface temperature depends on both what the material does with incoming radiation and what it does with stored heat.
+## First Guess {.activity}
 
-| Material question | Concept | Time consequence |
-|---|---|---|
-| How much sun is absorbed? | absorptivity / solar absorptance | more absorbed heat enters the surface |
-| How much sun is reflected? | reflectivity / albedo | less stored heat, but possible reflected load elsewhere |
-| How well does it emit longwave? | emissivity | night cooling or longwave exchange changes |
-| How much heat can it store? | thermal capacity | peak is delayed, damped, or released later |
-| How quickly does heat move through it? | conductivity / diffusivity | surface and interior response separate |
+Which bothers people sooner?
+
+- a **ceiling** 10 °C warmer than the rest of the room
+- a **wall** 10 °C warmer than the rest of the room
+
+Say why. Three minutes. Credit is for trying.
+
+::: {.notes}
+5 min. The answer is on the next slide, and it matters for every top-floor project in the room.
+:::
+
+## One-Sided Heat
+
+How uneven surfaces can be before about 1 person in 20 complains:
+
+| The uneven surface | Limit |
+|---|---:|
+| warm ceiling | **5 °C** |
+| cool wall or window | 10 °C |
+| cool ceiling | 14 °C |
+| warm wall | 23 °C |
 
 ::: {.key}
-A light, low-mass surface and a light, high-mass surface can behave differently after sunset. A3 asks when the consequence appears.
+People tolerate a warm wall. They do not tolerate a warm ceiling. An uninsulated roof over a bedroom is close to the worst case.
 :::
-
-## Conduction And Envelope
-
-::: {.equation-card}
-Simple conductive heat flow:
-
-$$
-\dot{Q} = UA\Delta T
-$$
-
-`U` describes thermal transmittance, `A` is area, and `\Delta T` is the temperature difference across the element.
-:::
-
-::: {.example}
-Architectural use: compare roof, wall, window, exposed slab, or shaded facade as heat-flow pathways rather than decorative objects.
-:::
-
-## Dynamic Heat Balance
-
-::: {.equation-card}
-A simplified zone or surface balance:
-
-$$
-C\frac{dT}{dt} = \sum \dot{Q}_{gains} - \sum \dot{Q}_{losses}
-$$
-
-If gains exceed losses, the condition builds. If losses increase through night ventilation, shading, or material change, the trajectory can shift.
-:::
-
-::: {.key}
-This is the equation behind many design decisions: shade reduces gains; insulation changes losses; mass changes the pace; ventilation changes removal.
-:::
-
-## Moisture Also Has Memory
-
-Humidity is not only an air-state variable. It can persist in materials, corners, storage zones, porous finishes, shaded surfaces, and maintenance routines.
-
-::: {.equation-card}
-A simple design reading:
-
-<div class="big-equation">moisture risk = source + cold surface + weak drying path + time</div>
-:::
-
-Architectural consequences:
-
-- a dehumidifier can dry the measured air while closets or wall corners remain damp;
-- cold surfaces can turn vapor into local condensation;
-- porous materials may buffer moisture briefly, then become a reservoir;
-- stagnant air can make drying slow even when the room average looks acceptable.
-
-::: {.key}
-The goal is not to size every system to the maximum. The goal is to identify where moisture accumulates, where it dries, and what architectural path makes that possible.
-:::
-
-## Mold, Materials, And Microclimates
-
-For Hong Kong, moisture risk often becomes a material and microclimate question.
-
-| Risk pattern | Architectural reading | Possible treatment family |
-|---|---|---|
-| cold bridge + humid air | local surface reaches dew point | insulation continuity, surface warming, vapor control |
-| shaded porous finish | slow drying and biological growth risk | material choice, drainage, ventilation gap, access for cleaning |
-| storage / closet pocket | low air exchange and persistent RH | louver, fan assist, spacing, avoid sealed damp cavities |
-| bathroom / kitchen source | moisture pulse overwhelms drying | exhaust path, door strategy, finishes, purge duration |
-| planted / green threshold | beneficial cooling but higher local moisture | separate wet/dry zones, airflow path, maintenance plan |
-
-::: {.warning}
-Microbiome language should be used carefully: the class can discuss dampness, microbial growth risk, and material ecology, but claims need evidence and limits.
-:::
-
-## Degree-Hours
-
-::: {.split}
-::: {}
-![](../assets/figures/thermal-lag-degree-hours.svg){.img-frame}
 
 ::: {.caption}
-Original course diagram. A peak temperature is not the same as accumulated burden.
-:::
-:::
-
-::: {.equation-card}
-Continuous version:
-
-$$
-DH = \int \max(T(t)-T_{thr},0)\,dt
-$$
-
-Student discrete version:
-
-$$
-DH \approx \sum_t \max(T_t-T_{thr},0)\Delta t
-$$
-:::
+Radiant asymmetry limits for comfort, ASHRAE Standard 55 and ISO 7730.
 :::
 
-## Fire Engineering Analogy
+## It Depends On How Much You See
 
 ::: {.split}
 ::: {}
-Fire engineering often treats safety as threshold plus time: smoke layer, heat release, tenability, exposure duration.
+A hot surface matters more when it fills more of your view.
 
-Thermal environmental design can use a gentler version of the same logic: exposure can become risky because it persists.
+Move twice as far from the window and it fills much less of what your body sees. That share is called the **view factor**.
 :::
+
+::: {.equation-card}
+The pull of each surface:
+
+$$
+q_{rad,i} \propto F_i(T_i^4 - T_{body}^4)
+$$
+
+`F` is the share of the view. `T` is the surface temperature. Big and hot beats small and hot.
+:::
+:::
+
+## A Section That Explains Itself
+
+![](../assets/figures/radiant-asymmetry-section.svg){.img-frame}
+
+::: {.caption}
+Two people, same air. The drawing shows what each one sees, and which way the heat goes.
+:::
+
+## What A Good A2 Section Shows
+
+1. **Two people**, drawn to scale, facing the way they really face.
+2. **The surfaces they see**, with temperatures written on them.
+3. **Arrows** for heat, thicker where there is more.
+4. **Two numbers per person:** air, and operative.
+5. **One line of text:** what the design should change.
+
+::: {.key}
+Test it: cover the caption. Can someone still tell who is hotter, and why?
+:::
+
+## What You Can Change
+
+| Element | What it changes | What you can draw |
+|---|---|---|
+| glass facade | sun coming in, and a hot or cold surface to sit beside | shade outside, better glass, move the seat |
+| pavement | heat from below, and reflected sun | paler surface, planting, canopy |
+| canopy | direct sun, and view of the sky | depth, gaps, orientation |
+| exposed slab or roof | stored heat radiating down | insulation, pale finish, night air |
+| wall material | surface temperature, and when it peaks | finish, insulation, ventilated gap |
+
+## Reflected Heat Goes Somewhere
+
+A pale or shiny surface stays cooler by sending the sun away. Where does it land?
+
+- on the person sitting opposite
+- on the building next door
+- back up to the sky
 
 ::: {.warning}
-This analogy is conceptual. We are not turning the course into fire engineering. We are borrowing the habit of thinking in thresholds, duration, and failure modes.
-:::
-:::
-
-## A3 Prompt
-
-::: {.activity}
-Choose one condition from A1/A2 and ask:
-
-1. What time period matters?
-2. What threshold or target is relevant?
-3. What variable will be plotted?
-4. Does the issue come from peak, duration, lag, or accumulated exposure?
-5. What design action might change the trajectory?
+Follow the energy, not the product label. A "cool" facade can make the street hotter for people walking past.
 :::
 
-## A3 Outputs
+## Night Sky As Heat Sink
 
-::: {.artifact}
-Temporal Build-Up Audit:
+Radiation can cool too.
 
-- one time-series or sequence strip;
-- one threshold line or target;
-- one degree-hour, exceedance, or accumulated exposure calculation;
-- explanation of build-up or lag mechanism;
-- one failure statement;
-- one candidate design action.
+On a clear night, surfaces that see the sky lose heat to it. How much depends on:
+
+- how much sky the surface sees;
+- cloud cover and humidity;
+- the finish of the surface;
+- wind;
+- how much daytime heat is still stored.
+
+::: {.warning}
+In Hong Kong, humid air and narrow streets weaken this. It helps most on open roofs in the drier months.
 :::
 
-## Pulse Check
+## Break
 
-::: {.activity}
-Anonymous 5-minute course alignment check:
-
-1. Is the course matching what you expected?
-2. Which concept or tool route needs more support?
-3. What is unclear about A2, A3, or A4?
-4. What should be adjusted before the second half of semester?
+::: {.single-claim}
+Ten minutes. Have your two positions and your measurements ready.
 :::
 
-::: {.checklist}
-The instructor will summarize one or two adjustments in Week 7.
+## On Your Project: Draw It {.activity}
+
+1. Draw the section with both people. **Ten minutes, by hand.**
+2. Write a temperature on every surface each person can see. Mark each one **M** (measured), **S** (simulated) or **A** (assumed).
+3. Estimate the operative temperature for each person: average the air and the surroundings.
+4. Write the one line: what should the design change?
+
+::: {.notes}
+35 min. Check the M/S/A letters. This is the habit the "evidence is honest" criterion marks.
 :::
 
-## Session 2: Diagnostic Round
+## Jury Question {.activity}
 
-::: {.round-steps}
-::: {.round-step}
-**10 min - case scan.** Choose a design where heat or moisture may accumulate, lag, or persist. Lived Hong Kong humidity workarounds are welcome if they can be tied to a spatial condition.
-:::
-::: {.round-step}
-**5 min - Slack post.** Post the image and state the occupied period. Keep the suspected timing hidden.
-:::
-::: {.round-step}
-**20-25 min - round-table guesses.** Classmates guess when the condition fails, whether the issue is peak, duration, lag, moisture build-up, or poor dissipation.
-:::
-::: {.round-step}
-**10-15 min - host reveal.** The host explains the actual temporal concern, current mitigation, and likely threshold or time window.
-:::
+Swap sections. Cover the caption. Say out loud what you think it shows.
+
+Then ask one question:
+
+> "How do you know that surface is `_____` degrees?"
+
+::: {.notes}
+10 min.
 :::
 
-## Week 6 Hint Level
+## A2 Checklist {.checklist}
 
-::: {.hint-card thinner}
-Moderate hints.
+- one section, two people, similar air, different surroundings
+- surface temperatures, each marked measured, simulated or assumed
+- what you took from the climate walk, and why it applies to your project
+- air and operative temperature for each person
+- one line on what the design should change
+- one limit: what this section cannot show
 
-Guess through time:
-
-- morning warm-up;
-- afternoon solar gain;
-- night cooling failure;
-- surface or moisture storage;
-- gusty versus reliable air movement;
-- threshold duration rather than peak.
+::: {.caption}
+Due Friday, March 19. Marked on the same four questions as A1.
 :::
 
-## Diagnostic Translation
+## Halfway Check-In {.activity}
 
-::: {.activity}
-Build a four-frame storyboard from the host case:
+Five minutes, anonymous.
 
-1. starting condition;
-2. heat or moisture gain;
-3. delayed or accumulated response;
-4. candidate design action.
+1. Has anything in your **thesis** changed because of this course? What?
+2. What is still confusing?
+3. What should we do more of, or less of, in the next three weeks?
+
+::: {.notes}
+If fewer than half can answer question 1, slow Session 7 down and spend more time on projects. Report back one or two changes at the start of Session 7.
 :::
 
-::: {.activity}
-Humidity prompt:
+## Before Session 7 {.checklist}
 
-> What do you already know from living or working with humidity? What does a single dehumidifier change, what does it fail to change, and how does it transform the space?
+- Submit A2 by Friday, March 19.
+- Choose **one room or space** in your project for A3.
+- Find or decide: its orientation, window size, roof or floor exposure, and what the walls are made of.
+
+::: {.caption}
+A3 is issued today: the same room in today's climate and a future one.
 :::
-
-## Exit Artifact
-
-::: {.artifact}
-Write a one-sentence failure claim:
-
-> The condition fails when `_____` remains above/below `_____` for `_____`.
-
-This sentence will be tested with EnergyPlus outputs, measured data, curated data, or a simplified calculation in Weeks 7-8.
-:::
-
-## Carry Forward
-
-Next week we introduce simulation outputs as structured hourly exposure states, not as truth or software certification.

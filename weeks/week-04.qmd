@@ -1,6 +1,6 @@
 ---
-title: "Week 4 - Mean Radiant Temperature"
-subtitle: "Surface temperature, operative temperature, and shade as thermal architecture"
+title: "Session 4 - The Body In The Room"
+subtitle: "How a person gains and loses heat, and who the standard person leaves out"
 format:
   revealjs:
     theme: [default, ../slides.scss]
@@ -14,304 +14,218 @@ format:
     code-tools: false
 ---
 
-# Week 4
+# Session 4
 
-Radiant environment and MRT
+The body in the room
 
-**The body sees surfaces**
+**Who is this room too hot for?**
 
-<span class="tag radiant">A2 launch</span>
+<span class="tag radiant">Body</span> <span class="tag action">A2 in progress</span>
 
-## Where We Are
+## Today
 
 ::: {.progress-row}
 ::: {}
-A1 spatial air field
+A1 climate brief
 :::
 ::: {.active}
-A2 radiant exchange
+A2 radiant section
 :::
 ::: {}
-A3 temporal build-up
+A3 two climates
 :::
 ::: {}
-A4 design action
+A4 design move
 :::
 :::
+
+A1 was about the climate outside. From today the question is what reaches a person.
 
 ::: {.key}
-Two spaces can have the same air temperature and still be thermally different because the body's radiant exchange with surrounding surfaces is different.
+A room is not hot by itself. It is hot for someone, doing something, for some length of time.
 :::
 
-## From Air To Surroundings
+## First Guess {.activity}
 
-::: {.split}
-::: {}
-Air temperature tells us about convective exchange.
+Two people sit in the same room at 29 °C.
 
-Mean radiant temperature tells us about the radiant field surrounding the body.
+- **A** is 25, in shorts, under a ceiling fan.
+- **B** is 78, in long sleeves, away from the fan.
 
-Operative temperature gives a simplified combined reading of air and radiation.
+Who is losing heat more easily, and name **two** reasons.
+
+Three minutes, on paper. Credit is for trying.
+
+::: {.notes}
+5 min. Collect reasons on the board under four headings: air, surfaces, sweat, person. You will reuse the headings on the next slide.
 :::
 
-::: {.equation-card}
-Simplified operative temperature:
+## Four Ways Heat Leaves You
 
-$$
-T_{op} \approx wT_a + (1-w)T_{mrt}
-$$
-
-When air speed is low, `T_a` and `T_mrt` often carry comparable weight.
-:::
-:::
-
-## Mean Radiant Temperature
-
-::: {.equation-card}
-Conceptual definition:
-
-$$
-T_{mrt} = \text{uniform surrounding temperature producing the same radiant exchange}
-$$
-
-It compresses a complex surface field into one interpretable thermal coordinate.
-:::
-
-::: {.warning}
-MRT is useful precisely because it is a compression. The architectural work is to remember what got compressed: surface temperatures, view factors, solar exposure, and body orientation.
-:::
-
-## Solar Radiation Has Wattage
-
-Radiant design becomes concrete when students remember that sun and sky are heat sources and sinks, not just lighting conditions.
-
-| Radiant term | Rough design reading | Architectural consequence |
-|---|---|---|
-| direct sun | can approach order-of-magnitude `800-1000 W/m2` under clear conditions | shade depth, canopy, orientation, body exposure |
-| diffuse sky | lower but still spatially meaningful | sky view, courtyard proportion, cloudy humid days |
-| reflected shortwave | depends on ground/facade reflectance | paving, facade finish, glare/heat tradeoff |
-| longwave from hot surfaces | rises with surface temperature and view factor | material, storage, pavement, wall exposure |
-| longwave to cool sky | potential heat sink, especially at night | sky view, roof exposure, night cooling |
-
-::: {.key}
-The numbers are not there for engineering precision in Week 4. They are there to stop "shade" and "surface" from being vague visual categories.
-:::
-
-## What Sunlight Contains
-
-![](../assets/figures/solar-spectrum.png){.img-frame}
+![](../assets/figures/body-heat-balance.svg){.img-frame}
 
 ::: {.caption}
-Solar radiation spectrum, Wikimedia Commons. The design point is simple: solar gain is not one visual phenomenon. Shortwave radiation, atmospheric absorption, glazing transmission, and surface absorption all shape what reaches the body or material.
+Original course diagram. Air, surfaces, sweat and contact. In a hot room, some of these run backwards and add heat.
 :::
 
-## Surface Properties Decide What Happens Next
-
-The same solar wattage does not produce the same surface temperature on every material.
-
-| Property | Design meaning | Architectural example |
-|---|---|---|
-| reflectivity / albedo | fraction of solar radiation sent away | light paving, cool roof, reflective facade |
-| absorptivity | fraction of solar radiation absorbed as heat | dark stone, asphalt, dark metal panel |
-| transmissivity | fraction passing through | glazing and translucent shading |
-| emissivity | effectiveness of longwave radiation exchange | roof membrane, metal, glass, high-emissivity coating |
-| thermal capacity | heat stored for later release | concrete, masonry, water, heavy ground |
-
-:::{.equation-card}
-For an opaque surface:
-
-$$
-\alpha + \rho \approx 1
-$$
-
-where `alpha` is absorptivity and `rho` is reflectivity.
-:::
-
-::: {.warning}
-Color is a clue, not a full material model. The A2 question is what the surface absorbs, reflects, emits, stores, and exposes to the body.
-:::
-
-## Radiant Shift In Operative Temperature
-
-When air speed is low, a change in MRT can move operative temperature substantially.
+## The One Equation For Today
 
 ::: {.equation-card}
-If
-
 $$
-T_{op} \approx 0.5T_a + 0.5T_{mrt}
-$$
-
-then a `6 C` MRT difference contributes roughly `3 C` to operative temperature.
-:::
-
-::: {.example}
-An urban canyon can have similar air temperature at two ground-level positions while sun, shade, pavement, sky view, and facade reflection produce very different `T_{mrt}`.
-:::
-
-## Radiant Exchange Approximation
-
-::: {.equation-card}
-For a teaching-level design reading:
-
-$$
-q_{rad} \approx h_r A(T_{mrt} - T_{skin})
-$$
-
-or, for a surface-facing intuition:
-
-$$
-q_{rad} \approx h_r A(T_{surface} - T_{body})
-$$
-
-Longwave exchange depends on emissivity:
-
-$$
-q_{lw} \approx \epsilon \sigma A(T_s^4 - T_{sur}^4)
+\text{heat you make} = \text{heat lost to air} + \text{to surfaces} + \text{by sweating} + \text{heat stored}
 $$
 :::
+
+- If the first three cannot keep up, the last one grows. That is **heat stress**.
+- When the air and surfaces reach skin temperature, about 35 °C, **sweating is the only way left** to lose heat.
 
 ::: {.key}
-The sign matters. Warm surroundings add radiant load; cold surroundings pull heat from the body.
+Every design move in this course changes one of these terms. Always say which one.
 :::
 
-## Why Outdoors Is So Radiant
+## What Architects Control
 
-::: {.split}
-::: {}
-Outdoor thermal experience can be dominated by radiation because solar load, sky exposure, ground surface temperature, and shade quality change rapidly.
+| How heat moves | What you can draw |
+|---|---|
+| convection | air movement, openings, fans, stagnant zones |
+| radiation | surfaces, glazing, shade, sky exposure |
+| evaporation | humidity, air movement, activity, clothing |
+| conduction | contact surfaces, ground, furniture, envelope |
+| storage in the body | how long someone stays, and where they can recover |
 
-Air temperature may vary slowly. Radiant exposure can change when the body takes two steps.
+::: {.key}
+Point to one row that your project already uses, and one it ignores.
 :::
 
-::: {.example}
-Architectural objects:
+## The Standard Person
 
-- canopy depth;
-- tree shade;
-- pavement material;
-- facade reflection;
-- courtyard sky view;
-- bench orientation.
+Building models often assume every occupant gives off about **120 W**. Where does that come from?
+
+| | Activity | Body area | Heat given off |
+|---|---:|---:|---:|
+| Standard adult, light desk work | 70 W/m² | 1.8 m² | **126 W** |
+| Smaller, older adult, sitting still | 58 W/m² | 1.5 m² | **87 W** |
+| Someone cooking or cleaning | 115 W/m² | 1.7 m² | **about 195 W** |
+
+::: {.key}
+The "standard" person is one body, doing one thing. Yours may not be.
 :::
-:::
-
-## Solar And Sky In The Urban Canyon
-
-At ground level, radiant environment can vary sharply across a few meters:
-
-- sunlit pavement versus shaded pavement;
-- high sky view versus narrow canyon;
-- reflective facade versus absorptive facade;
-- hot ground longwave versus vegetated edge;
-- evening surfaces releasing stored heat after sun has moved.
-
-::: {.warning}
-Do not use air temperature alone to compare a shaded arcade, a sunlit crossing, and a narrow canyon. They may belong to the same weather file but not the same radiant field.
-:::
-
-## Week 4 Worked Case
-
-![](../assets/figures/radiant-asymmetry-section.svg){.img-frame}
 
 ::: {.caption}
-Original course diagram. A2 compares two occupied positions rather than one room average.
+Simple arithmetic with common textbook activity values. For what this does to building models, see Guo, Sun and Xu (2025), "Correcting the 120-Watt Assumption."
 :::
 
-## A2 Prompt
+## Who Gets Left Out
 
-::: {.activity}
-Find or construct two positions where air temperature alone does not explain the thermal condition.
+| Person | What is different | What it means for a room |
+|---|---|---|
+| older adults | sweat less, may not notice the heat | cannot rely on them to act in time |
+| young children | heat up faster, depend on others | someone else controls the window |
+| people working | make two or three times more heat | a "comfortable" kitchen is too hot |
+| people who are ill or on some medicines | cooling system is weaker | need somewhere reliably cool |
+| people saving on bills | the AC stays off | the design has to work without it |
 
-Good cases:
+## Air Movement Is Cheap Cooling
 
-- window seat versus interior seat;
-- shaded bench versus sunlit bench;
-- glass facade perimeter versus deeper plan;
-- concrete courtyard versus vegetated edge;
-- roof terrace sun patch versus shaded threshold.
-:::
-
-::: {.artifact}
-For each position, name the dominant radiant source or sink: direct sun, sky, hot surface, cool surface, reflected solar, or night-sky exposure.
-:::
-
-::: {.key}
-Tool route for the first pass: [A2 Radiant Box Tool](../tools/radiant-box/index.html). Use it to compare two body positions, export a heatmap and CSV, then state what the rectangular proxy cannot prove.
-:::
-
-## What Counts As Radiant Evidence?
-
-::: {.cards-3}
-::: {.example}
-**Direct**
-
-globe temperature, radiant sensor, thermal camera, measured surface temperature.
-:::
-
-::: {.example}
-**Proxy**
-
-sun/shade map, surface material reading, solar exposure, facade orientation.
-:::
-
-::: {.example}
-**Model**
-
-Ladybug/Honeybee, EnergyPlus output, manual MRT estimate, annotated section.
-:::
-:::
+- A fan does not cool the room. It cools the **person**.
+- With a fan, most people accept a room roughly **2 °C warmer**.
+- It works by carrying away heat and helping sweat evaporate.
 
 ::: {.warning}
-Proxy evidence is acceptable if the student states what it can and cannot prove.
+It fades as the air gets hotter. Above about 35 °C a fan starts blowing heat onto you, and it only helps while you can still sweat.
 :::
 
-## Session 2: Radiant Candidate
+## Breeze, Draft, And Local Discomfort
 
-::: {.round-steps}
-::: {.round-step}
-**10 min - case scan.** Choose a plan, section, rendering, or site photo where air temperature is probably insufficient.
-:::
-::: {.round-step}
-**5 min - Slack post.** Post the image with one body position. Keep the suspected radiant issue hidden.
-:::
-::: {.round-step}
-**20-25 min - round-table guesses.** Classmates guess what the body sees radiantly: glass, sky, pavement, wall, canopy, sun, shade, or surface temperature.
-:::
-::: {.round-step}
-**10-15 min - host reveal.** The host reveals the actual radiant concern, current mitigation, and what evidence would confirm or reject it.
-:::
+What matters is where the air lands on the body.
+
+| Condition | Likely reading | Architectural lever |
+|---|---|---|
+| warm humid room + gentle fan | increased convective and evaporative relief | fan placement, air path, body position |
+| cool room + diffuser aimed at neck/ankles | draft discomfort | diffuser direction, velocity, mixing, seating layout |
+| open threshold + gusts | intermittent relief or irritation | screen, vestibule, canopy, operable control |
+| stagnant corner | weak heat and odor removal | cross-flow path, fan assist, program relocation |
+
+::: {.warning}
+On your section, draw where the air reaches a person, not only where it enters the room.
 :::
 
-## Week 4 Hint Level
+## Pick A Yardstick
 
-::: {.hint-card thinner}
-Hints become narrower.
+| Yardstick | Use it for | It does not tell you |
+|---|---|---|
+| **PMV / PPD** | air-conditioned rooms | how one particular person feels |
+| **Adaptive comfort** | naturally ventilated rooms | anything about heatwaves or illness |
+| **UTCI** | streets, courtyards, roofs | what happens indoors |
+| **WBGT** | work and sport in heat | whether a home is comfortable |
+| **A simple temperature line** | comparing two designs | the effect of sun, humidity or air |
 
-Guess through:
-
-- what surface occupies the body's view;
-- whether the body faces or turns away from it;
-- whether shade changes shortwave radiation or only visual glare;
-- what surface temperature would have to be measured.
+::: {.key}
+For most of you a stated temperature line is enough. Say why you chose it.
 :::
 
-## Diagnostic Translation
+## Same Air, Different Vote
 
-::: {.activity}
-Convert one guess into an A2 comparison:
+![](../assets/figures/pmv-ppd-worked-cases.svg){.img-frame}
 
-> Position A differs from position B because the body sees `_____` radiantly.
+::: {.caption}
+Worked examples. Change the clothing, air speed or surfaces, and the predicted share of unhappy people changes with them.
 :::
 
-## Exit Artifact
+## Comfort Is Not Safety
 
-::: {.artifact}
-Write your A2 comparison statement:
+- **Comfort** asks: would most people be content here?
+- **Safety** asks: can this person keep shedding heat for as long as they are here?
 
-> I will compare position A and position B because air temperature alone misses `_____`.
+A room can fail the first and pass the second. In a heatwave, a room that averages fine can still fail the second at 3 am.
+
+::: {.key}
+State which one you are designing for. They lead to different drawings.
 :::
 
-## Carry Forward
+## Break
 
-Next week we turn the radiant comparison into an exchange card: a compact artifact that links surface, body, flux, and architectural action.
+::: {.single-claim}
+Ten minutes. Have your section ready, and the person you chose.
+:::
+
+## On Your Project: Draw One Person {.activity}
+
+Draw them at a real scale, in the position they actually use.
+
+1. Write their **age, activity, clothing** and **how long** they stay.
+2. Draw arrows for heat **in** and heat **out**. Make the biggest arrow the thickest.
+3. Circle the arrow your design controls most.
+
+::: {.notes}
+25 min. Most drawings will show only air. Ask what the person can see: glass, ceiling, sky. That sets up Session 5.
+:::
+
+## If This Arrow Is Biggest...
+
+| Biggest arrow | Try first | Watch out for |
+|---|---|---|
+| sun landing on them | shade outside the glass, or move the seat | losing daylight or view |
+| hot ceiling or wall | insulation, shade, distance | moisture behind new insulation |
+| no air movement | a fan, or openings on two sides | noise, dust, humid air |
+| sweat not drying | air movement, dehumidifying | energy use, drying the wrong room |
+| their own activity | a cooler place to rest nearby | people who cannot move there |
+
+## Jury Question {.activity}
+
+Swap drawings. You are the critic. Ask:
+
+> "What happens if the person using this space is `_____` instead?"
+
+Pick someone from the "left out" table. Write the question on the drawing.
+
+::: {.notes}
+10-15 min.
+:::
+
+## Before Session 5 {.checklist}
+
+- Redraw your person cleanly. This figure goes into your A2 section.
+- Write one sentence: "The heat that matters most to them is `_____`, because `_____`."
+- Wear shoes and clothes for walking outside. **We measure outdoors next week.**
+- Read the handout *Measuring Heat on Site*.

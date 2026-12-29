@@ -1,6 +1,6 @@
 ---
-title: "Week 11 - Roll-Forward Validation"
-subtitle: "Uncertainty, reproducibility, and final defense clinic"
+title: "Session 11 - Does The Move Hold Up?"
+subtitle: "Testing one design move in a hotter future year, live online"
 format:
   revealjs:
     theme: [default, ../slides.scss]
@@ -14,222 +14,127 @@ format:
     code-tools: false
 ---
 
-## Week Question
+# Session 11
 
-How do you defend a thermal action under changed climate or stress assumptions without overclaiming?
+Thesis technical consultations
 
-Week 11 adds the required A4 roll-forward validation note, uncertainty statement, and reproducibility capsule.
+**Does the change still work in a hotter future year?**
 
-:::{.key}
-The design action stays fixed. One stress assumption changes. The conclusion is tested for robustness.
+<span class="tag action">Decision</span> <span class="tag">Live online</span>
+
+## Today
+
+::: {.progress-row}
+::: {}
+A1 climate brief
+:::
+::: {}
+A2 radiant section
+:::
+::: {}
+A3 two climates
+:::
+::: {.active}
+A4 design move
+:::
 :::
 
-## Roll-Forward Validation
-
-![](../assets/figures/roll-forward-validation.svg){fig-alt="Diagram showing a fixed design action tested against a changed stress window or climate assumption" width="82%"}
-
-:::{.caption}
-Roll-forward validation checks whether the A4 action remains defensible when the weather window, climate stress, or evaluation assumption changes.
-:::
-
-## Required A4 Version
-
-Minimum roll-forward validation:
-
-- keep the design action fixed
-- change one stress assumption
-- report whether the action is robust, weakened, censored, or unsupported
-- state one future-proofing implication
-- own one limitation honestly
-
-Changed assumptions may include a hotter week, heatwave, future weather file, longer window, altered occupancy, changed ventilation availability, or changed indoor/outdoor boundary.
-
-## Validation Window Change {.equation-card}
-
-Baseline:
-
-$$
-B = (a^*, W_0, O_0, E_0)
-$$
-
-Roll-forward case:
-
-$$
-R = (a^*, W_1, O_0, E_0)
-$$
-
-Change in accumulated burden:
-
-$$
-\Delta DH_{\theta}
-=
-DH_{\theta}(R)
--
-DH_{\theta}(B)
-$$
-
-The action $a^*$ stays fixed. The window changes from $W_0$ to $W_1$.
-
-## More Than One Window
-
-Distinction-level work may compare multiple windows:
-
-$$
-W_{3d} \subset W_{7d} \subset W_{14d}
-$$
-
-or:
-
-$$
-W_{typical}, \quad W_{hot}, \quad W_{heatwave}
-$$
-
-The point is not more computation. The point is to see whether the design conclusion survives a different slice of climate stress.
-
-## Simple ML Analogy {.equation-card}
-
-The analogy to cross-validation is limited but useful:
-
-$$
-\text{choose action on } W_{dev}:
-\quad
-a^* = f(W_{dev})
-$$
-
-$$
-\text{test fixed action on } W_{holdout}:
-\quad
-DH_{\theta}(a^*, W_{holdout})
-$$
-
-In design terms: do not choose the action and judge it only on the same convenient weather window.
-
-## Outcome Labels
-
-| Label | Meaning |
+| Time | What happens |
 |---|---|
-| robust | action still meets or plausibly supports the target |
-| weakened | action helps, but with reduced margin or residual burden |
-| censored | action does not reach the target within tested assumptions |
-| unsupported | evidence is insufficient to make a roll-forward claim |
+| First 10 minutes | One worked example |
+| Next 100 minutes | I join each group for about 25 minutes. The others work on the breakout task. |
+| Last 10 minutes | Each group reports one result |
 
-:::{.caption}
-Use labels to reduce ambiguity. Then explain the physical reason behind the label.
+::: {.key}
+You leave with **a revised section** and a clear answer: enough, not enough, or cannot tell.
 :::
 
-## Uncertainty Statement
+## Keep The Move. Change The Weather.
 
-A rigorous uncertainty statement names limits without dissolving the claim.
+| | What stays the same | What changes |
+|---|---|---|
+| The room | everything | nothing |
+| The move | everything | nothing |
+| The person, hours and line | everything | nothing |
+| **The weather file** | | **a hotter future year** |
 
-Include:
-
-- measurement uncertainty
-- weather file or climate scenario uncertainty
-- model input uncertainty
-- threshold and occupant assumption
-- variables not measured or simulated
-- schedule or service-state assumptions
-- out-of-support conditions
-
-:::{.key}
-Uncertainty is not an apology. It is the boundary of the claim.
+::: {.key}
+If you change two things at once, you will not know which one mattered.
 :::
 
-## Reproducibility Capsule
+## Worked Example: Shade And Roof
 
-The A4 reproducibility capsule should let another person inspect the evidence path.
+![](../assets/figures/same-room-moves.svg){.img-frame fig-alt="Night-time degree-hours above 28 degrees for five versions of the room in three climates"}
 
-Minimum contents:
-
-- source list
-- data table or CSV
-- notebook, workbook, script, or model file if used
-- exported key figure
-- rerun or inspection instructions
-- known assumptions and limits
-
-No hidden spreadsheet operations. No unlabeled scenario files. No final plot without the input route.
-
-## Lab Activity: Roll-Forward Validation Card {.activity}
-
-Test the selected A4 action against one changed stress assumption.
-
-**Artifact:** a roll-forward validation card with baseline case, changed case, fixed action, changed assumption, degree-hour or failure-hour comparison, outcome label, future-proofing implication, and one limitation.
-
-**A4 mapping:** this card is a required final deliverable. It proves the student can defend the design action under uncertainty rather than only under the original A3 window.
-
-## Lab Activity: Uncertainty And Reproducibility Capsule {.activity}
-
-Prepare the final evidence boundary.
-
-**Artifact:** a one-page uncertainty statement plus a reproducibility checklist naming inputs, files, calculation route, exported figures, and known limits.
-
-**A4 mapping:** this supports the oral defense and prevents the final design claim from exceeding the evidence.
-
-## Session 2: Diagnostic Round
-
-::: {.round-steps}
-::: {.round-step}
-**10 min - case scan.** Choose one A4 action and one changed assumption that could weaken it.
-:::
-::: {.round-step}
-**5 min - Slack post.** Post the baseline design action and baseline claim. Keep the changed assumption hidden.
-:::
-::: {.round-step}
-**20-25 min - round-table guesses.** Classmates guess which assumption should be changed for roll-forward validation and what outcome label may result.
-:::
-::: {.round-step}
-**10-15 min - host reveal.** The host reveals the changed window or scenario, outcome label, future-proofing implication, and limit of claim.
-:::
+::: {.caption}
+Degree-hours above 28 °C while sleeping, May to October. Medians of five climate models.
 :::
 
-## Week 11 Hint Level
+## What You Can Say From It
 
-::: {.hint-card minimal}
-Minimal hints.
+| Claim | Supported? |
+|---|---|
+| "Shade and a better roof cut night heat by about half today." | **Yes.** 8,464 down to 3,977. |
+| "The improved room in the 2080s is better than the room today." | **Yes** with middle emissions (5 of 5 models). **Cannot tell** with high (3 of 5). |
+| "The room will be comfortable in the 2080s." | **No.** Nearly every summer night is above 28 °C. |
+| "It will be exactly 7,744 degree-hours in 2085." | **No.** One room, typical years, five models. |
 
-The strongest guess is not the most dramatic scenario. It is the changed assumption most likely to test the design claim honestly.
+::: {.key}
+The first two are worth building. The third tells you what else the design needs.
 :::
 
-## Defense Clinic
+## Breakout Task 1: Try To Break It {.activity}
 
-Use a five-minute mock defense:
+One project at a time, ten minutes each. The group picks the hardest fair test:
 
-1. condition
-2. evidence
-3. failure mode
-4. design action
-5. roll-forward outcome
-6. uncertainty boundary
-7. next test
+- the high-emissions file instead of the middle one
+- a line 2 °C lower
+- an older person, there all day
+- the screen left open, or the fan broken
+- a power cut on the third hot day
 
-Peers ask only questions that can be answered by pointing to a figure, table, drawing, equation, or declared limitation.
+Does the move still help? What fails first?
 
-## Presenting Censored Results
+## Breakout Task 2: Write The Memo's First Line {.activity}
 
-If the roll-forward result is censored, present it clearly:
+Your memo goes to an environmental consultant who has never seen the project. Write one sentence:
 
-- target and threshold
-- fixed action
-- changed stress assumption
-- remaining degree-hours or failure hours
-- what intervention class would need to change next
-- why the current action remains useful, insufficient, or rejected
+> We propose `[move]` because `[person]` is exposed to `[problem]`; in tests it changes `[number]` from `_____` to `_____`, and it does not solve `_____`.
 
-:::{.key}
-A censored roll-forward result can be a strong future-proofing finding if the remaining burden is visible.
+Read it to the group. Can they repeat it back?
+
+## The Memo, On One Page
+
+1. **The situation:** who, where, when
+2. **What fails:** your line, your count, today and later
+3. **The move:** what you changed, and which heat it acts on
+4. **What it achieves:** enough, not enough, or cannot tell
+5. **What I need from you:** two or three questions for the consultant
+
+::: {.key}
+Part 5 is the most useful skill here. In practice, you will write that list for the rest of your career.
 :::
 
-## Week 11 Exit Ticket {.checklist}
+## Limits Worth Stating
 
-Before Week 12, each student should have:
+Pick the two that matter most to **your** claim. Do not list them all.
 
-- final A4 action
-- final evidence figures from A1, A2, and A3
-- design action ladder
-- roll-forward validation card
-- uncertainty statement
-- reproducibility capsule
-- five-minute jury sequence
+- The weather file is a typical year, not the worst one.
+- The neighbors were assumed to be the same temperature.
+- The model does not know where the breeze goes.
+- Nobody measured this room.
+- I chose the line.
 
-Week 12 is the thermal design jury.
+## Report Back
+
+One person per group, one minute:
+
+> "We tested `_____`. It was `enough / not enough / unclear`, because `_____`."
+
+## Before Session 12 {.checklist}
+
+- Finish the before and after section.
+- Draft the memo. One page.
+- Update your log.
+- Practice your **three-minute** defense out loud, with a timer.
+- Invite your thesis advisor, if they are free.

@@ -1,3 +1,5 @@
 /.quarto/
 .DS_Store
 *.bak
+
+**/*.quarto_ipynb

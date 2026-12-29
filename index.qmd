@@ -1,6 +1,6 @@
 ---
 title: "Thermal Fields in Architecture"
-subtitle: "Bodies · Moisture · Radiation · Climate Stress"
+subtitle: "Designing for Heat in a Changing Climate"
 format:
   html:
     toc: false
@@ -8,108 +8,81 @@ format:
 ---
 
 ::: {.course-thesis}
-Thermal design is not the pursuit of one average indoor condition. It is the shaping of heterogeneous thermal environments across bodies, surfaces, rooms, buildings, and climates under uncertainty.
+The buildings you design now will spend most of their lives in a hotter climate. This course is about what that heat does to a building and the people in it, and what you can change on the drawing.
 :::
 
-Students learn to map thermal variation, stress-test buildings against assumptions and climate scenarios, identify failure modes hidden by averages or compliance metrics, and translate evidence into architectural interventions.
+A 12-session MArch elective at HKU, taught by Hongshan Guo. Semester 2, 2026-27.
 
-A 12-week MArch elective at HKU (Hongshan Guo). Research-led, but the assessed work stays architectural: you build a small **thermal evidence deck** and use it to defend **one mechanism-informed design intervention**.
+**You leave with the climate and thermal pages of your thesis, and practice defending them to a jury.** You work on your own project all semester. No background in building physics is assumed.
 
 ::: {.grid-4}
 ::: {.tile}
 ### [Schedule](schedule.qmd)
-Twelve weeks, two-session classes, what is due when.
+Twelve sessions, and what is due when.
 :::
 ::: {.tile}
-### [Weekly Decks](weeks/week-01.qmd)
-Lecture + a Session-2 thermal diagnostic round.
+### [First Deck](weeks/week-01.qmd)
+What will heat do to your project?
 :::
 ::: {.tile}
 ### [Assignments](assignments.qmd)
-A1 → A4, one accumulating evidence deck.
+Four pieces of work, one set of marking questions.
 :::
 ::: {.tile}
 ### [Resources](resources.qmd)
-Equations, sensing kit, weather data, and tools.
+Weather summaries, a ready-made room, and tools.
 :::
 :::
 
-## The semester asks four questions
-
-Every week attaches one thermal mechanism to one architectural object — a window seat, courtyard, roof slab, shaded bench, facade edge, or a vulnerable occupant.
+## Four Blocks
 
 ::: {.grid-4}
 ::: {.tile}
-<span class="pill">01</span>
-<h3 class="question-title">What is the thermal condition?</h3>
-Not "the room is 24 °C." A thermal condition is a **sampled field** — which location, hour, surface, body, weather, and model.
+<span class="pill climate">Sessions 1-3</span>
+<h3 class="question-title">Climate</h3>
+What Hong Kong offers and threatens, now and in the 2080s.
 :::
 ::: {.tile}
-<span class="pill radiant">02</span>
-<h3 class="question-title">Where does it vary?</h3>
-Spatial heterogeneity is the architectural core. Plan, section, surface, and body all matter.
+<span class="pill radiant">Sessions 4-6</span>
+<h3 class="question-title">Body</h3>
+How heat reaches a person, and who the "standard" person leaves out.
 :::
 ::: {.tile}
-<span class="pill time">03</span>
-<h3 class="question-title">When does it vary?</h3>
-Thermal design is **choreography, not a compliance snapshot** — diurnal swings, heatwaves, failure hours.
+<span class="pill time">Sessions 7-9</span>
+<h3 class="question-title">Building</h3>
+What the envelope lets in, what stays, and when a room fails.
 :::
 ::: {.tile}
-<span class="pill action">04</span>
-<h3 class="question-title">What does design do?</h3>
-Shade, expose, shelter, ventilate, relocate, re-section. **Compliance is not protection.**
+<span class="pill action">Sessions 10-12</span>
+<h3 class="question-title">Decision</h3>
+One design move, tested in a hotter year and defended. Live online.
 :::
 :::
 
-## One accumulating evidence deck
+## What You Make
 
-You are not asked to restart at a final project. Each artifact builds on the last into a single defended argument.
-
-| Weeks | Artifact | Proves |
-|---|---|---|
-| 1–3 | **Condition Card** + Spatial Air Field Map | the condition is specific, and the air/humidity field varies by position |
-| 4–5 | **Radiant Exchange Card** | solar, sky, and surfaces act as heat sources or sinks, so the same air temperature can mean different body heat exchange |
-| 6–9 | **Thermal Build-Up Audit** + System Boundary Box | heat accumulates, lags, or exceeds thresholds inside a declared spatial, temporal, service, and climate boundary |
-| 9–10 | **Design Action Ladder** | a bounded action space — found, censored, or unresolved |
-| 10–12 | **Roll-Forward Validation** + Design Action Memo | the action holds (or weakens) under a changed climate stress |
-| 12 | **Reproducibility Capsule** | another person can inspect or re-run the evidence |
-
-## Portable physics — a few equations, used architecturally
-
-You will not become a thermal engineer. You will learn a small set of equations well enough to reason with them.
-
-| Physics idea | Concept | Architectural consequence |
-|---|---|---|
-| spatial difference | `ΔT = T_B − T_A` | one room or threshold is not one condition |
-| solar surface balance | `absorbed ≈ α·I_solar` | color, coating, albedo, and glazing change surface heating |
-| longwave exchange | `q_lw ≈ ε·σ·A·(T_s^4 − T_sur^4)` | emissivity and sky view shape radiant cooling or heating |
-| conduction | `q = U·A·ΔT` | envelope area, U-value, and temperature difference matter |
-| stored heat | `Q = m·c·ΔT` | material capacity creates thermal build-up and lag |
-| heat balance | `C·dT/dt = gains − losses` | shade, ventilation, insulation, and gains change time behaviour |
-| accumulated exposure | `degree-hours = Σ max(T − T_threshold, 0)` | duration and tail hours matter, not annual averages |
-| radiant exchange | `q_rad ≈ h_r·A·(T_surface − T_body)` | surface temperature and body position change perceived heat |
-
-## From a thermal finding to an architectural action
-
-The payoff is translation — evidence becoming one defensible design move.
-
-| Thermal finding | Architectural translation |
+| | Your thesis gets |
 |---|---|
-| Perimeter zone overheats in the afternoon | external shading, lower SHGC, program relocation, facade depth |
-| Air temperature passes but MRT fails | surface-temperature control, glazing strategy, radiant-asymmetry mitigation |
-| Roof-exposed room fails during a heatwave | roof insulation, cool roof, ventilated cavity, night purge |
-| Average comfort passes but tail hours fail | design for extreme periods, not the annual average |
-| One weather file passes, a future file fails | climate stress-test; robust rather than optimised design |
-| A local breeze or shaded humid threshold is beneficial | organize the difference as refuge, choice, or transition rather than flattening it |
+| **A1 Climate brief** | a climate page for your site |
+| **A2 Radiant section** | a section that explains the heat around a person |
+| **A3 Same room, two climates** | one room, tested today and in the future |
+| **A4 One design move** | a before and after, with evidence and an honest limit |
 
-## How class runs
+## A Taste Of It
 
-Each two-hour class is a lecture/tool demo, then a studio-lab.
+![](assets/figures/hk-hot-nights.svg){fig-alt="Hot nights per year in Hong Kong by decade, for two emission scenarios and five climate models"}
 
-::: {.callout-simple}
-**Session 2 is a thermal diagnostic round, not a generic discussion.** A student hosts one design image; the class makes educated guesses; the host reveals the actual thermal question, evidence, mitigation, and limits. The question is never "is this a bad spot?" — it is **what mechanism is this design organising, ignoring, or worsening, and what intervention acts on it?**
-:::
+Hong Kong now has about 35 hot nights in a typical year. By the 2080s the middle estimate is 85 to 115, depending on emissions. What does that do to a top-floor bedroom, and what would you draw differently?
 
-## What you will be able to say
+## Eight Ideas, Used On Drawings
 
-> I can see thermal environments as uneven, uncertain, embodied, and designed — and translate one thermal finding into one architectural action without overclaiming.
+| Idea | In symbols | What it changes on a drawing |
+|---|---|---|
+| Rooms are uneven | $\Delta T = T_B - T_A$ | where people sit |
+| What a person feels | $T_{op} \approx (T_{air} + T_{surroundings})/2$ | which surfaces they face |
+| Sun is a heater | area × sun × share let through | shade, glass, orientation |
+| Heat through a surface | $Q = U A \Delta T$ | insulation, exposed area |
+| Heat that is stored | $Q = m c \Delta T$ | what is heavy, and where |
+| Heat in minus heat out | $C\, dT/dt = \text{gains} - \text{losses}$ | when the room is hottest |
+| How long it is too hot | degree-hours above a line | which hours you design for |
+| The future is a range | several models, two scenarios | whether the move still works later |

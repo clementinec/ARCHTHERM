@@ -1,6 +1,6 @@
 ---
-title: "Week 8 - Weather Files And Stress Windows"
-subtitle: "EPW, TMY, climate scenarios, and indoor/outdoor stress tests"
+title: "Session 8 - Heat That Stays"
+subtitle: "Storage, lag, and counting how long it is too hot"
 format:
   revealjs:
     theme: [default, ../slides.scss]
@@ -14,355 +14,227 @@ format:
     code-tools: false
 ---
 
-## Week Question
+# Session 8
 
-What happens when the weather file, exposure period, or boundary condition changes?
+Heat that stays
 
-Week 8 uses weather as a stress-test input. The task is not to predict the future perfectly. The task is to show whether an A3 thermal claim depends on one convenient weather slice.
+**Why is the room hottest after the sun has gone?**
 
-:::{.key}
-One EPW or TMY file is a boundary condition, not the climate.
+<span class="tag time">Building</span> <span class="tag action">A3 in progress</span>
+
+## Today
+
+::: {.progress-row}
+::: {}
+A1 climate brief
+:::
+::: {}
+A2 radiant section
+:::
+::: {.active}
+A3 two climates
+:::
+::: {}
+A4 design move
+:::
 :::
 
-:::{.artifact}
-Class starter route: [Future Weather Windows Kit](../starter_kits/future-weather-windows/README.md). Use the checked hot-window CSVs if you need a quick changed-weather comparison; rebuild only when the local CMIP source folder is available.
+Last week: how heat gets in. This week: how long it stays, and how to count it.
+
+::: {.key}
+Most heat problems in Hong Kong housing are night problems. They start in the afternoon.
 :::
 
-## What An EPW File Gives You
+## First Guess {.activity}
 
-An EPW file is an hourly weather sequence used by simulation tools.
+Same top-floor room. Outdoor air peaks at about 3 pm.
 
-Typical fields include:
+- What time is it hottest **inside**?
+- At midnight, how much warmer is the room than the air outside?
 
-- dry-bulb temperature
-- dew point and relative humidity
-- direct and diffuse solar radiation
-- wind speed and direction
-- sky condition and atmospheric indicators
-- time stamp and location metadata
+Write an hour and a number. Credit is for trying.
 
-:::{.caption}
-The same building model can produce different indoor exposure states when the weather boundary changes.
-:::
+## The Room Runs Late
 
-## TMY Is Not An Extreme Year
-
-A typical meteorological year is assembled to represent typical conditions. It is useful for many comparisons, but it can understate tail risk.
-
-For A3 and A4, ask:
-
-- Is the condition evaluated during a typical week, hot week, heatwave, or design period?
-- Does the selected window include the relevant preheat or recovery period?
-- Are solar radiation, humidity, and night cooling represented?
-- Is the weather file being treated as evidence or as an unexamined default?
-
-## Weather As Boundary Condition {.equation-card}
-
-The outdoor state enters the model as a time sequence:
-
-$$
-x_t =
-\left[
-T_{db,t},
-RH_t,
-I_{dir,t},
-I_{dif,t},
-v_t,
-\omega_t
-\right]
-$$
-
-The indoor state is the response:
-
-$$
-s_t = f(x_t, B, O, S)
-$$
-
-Where $B$ is building assumptions, $O$ is occupancy, and $S$ is service or control state.
-
-## From One Snapshot To A Climate Channel
-
-Architecture is often taught through one time snapshot: a design day, a comfort target, a climate-zone label, or a sun-path moment.
-
-For A3, use a temporal channel instead:
-
-| Snapshot | What it represents | A3 use |
-|---|---|---|
-| historical / typical | baseline weather assumption | develop the initial failure claim |
-| hot or humid stress window | sustained present-day stress | test tail-hour or recovery burden |
-| future-adjusted window | shifted climate boundary | prepare A4 roll-forward validation |
-
-:::{.equation-card}
-The same design can be read through multiple climate snapshots:
-
-$$
-s_t^{(j)} = f(x_t^{(j)}, B, O, S)
-\quad
-j \in \{\text{historical},\ \text{stress},\ \text{future}\}
-$$
-:::
-
-:::{.key}
-The point is not to predict the future perfectly. The point is to stop pretending the historical snapshot is the only boundary condition architecture will face.
-:::
-
-## Climate Scenarios Without Overclaiming
-
-Climate scenarios can enter the course through:
-
-- a future or climate-adjusted EPW
-- a hotter representative week
-- a heatwave period
-- a design-day or stress-period construction
-- a GCM/RCM-derived weather product, if provided
-
-Terms to keep straight:
-
-- **GCM:** global climate model, coarse climate forcing.
-- **RCM:** regional climate model, downscaled regional pattern.
-- **WRF:** weather research and forecasting model; often used for higher-resolution weather or urban-climate studies when assumptions and boundary conditions are declared.
-- **Weather file:** hourly sequence used by the building or microclimate analysis.
-
-## Resolution Is Not Architectural Detail
-
-Climate evidence arrives at different spatial scales.
-
-| Evidence scale | What it can support | What it cannot directly prove |
-|---|---|---|
-| GCM grid | broad climate forcing and scenario logic | courtyard, facade, or street-canyon exposure |
-| RCM / downscaled product | regional pattern and local climate tendency | exact microclimate at a bench or window seat |
-| WRF / urban weather model | finer weather or urban-climate field, if set up well | comfort without body, material, and exposure assumptions |
-| EPW / weather file | hourly boundary for building simulation | all future extremes or every local microclimate |
-| field measurement | specific place and period | the whole climate or future condition |
-
-:::{.warning}
-A climate grid cell is not a room, courtyard, facade, or body. It becomes architectural evidence only after the system boundary and spatial translation are stated.
-:::
-
-## LCZ As Urban Climate Translation
-
-Local Climate Zone (LCZ) language helps translate climate from "the city" to urban form and surface cover.
-
-| LCZ question | Architectural reading |
-|---|---|
-| compact or open? | sky view, wind access, heat release |
-| high-rise or low-rise? | canyon geometry, shading, longwave trapping |
-| paved or vegetated? | surface temperature, evaporation, heat storage |
-| heavy or lightweight surface stock? | thermal capacity and night-time release |
-| anthropogenic heat present? | waste heat, traffic, equipment, dense occupancy |
-
-:::{.key}
-LCZ is not a replacement for site analysis. It is a useful middle scale between a regional weather file and the exact courtyard, roof, street, or facade that architecture changes.
-:::
-
-## LCZ Visual Vocabulary
-
-![](../assets/figures/lcz-classification-chart.png){.img-frame}
+![](../assets/figures/same-room-average-day.svg){.img-frame fig-alt="Average hot day in the course room: indoor operative temperature peaks around 6 pm, three hours after the outdoor air, and stays about 7 degrees above outdoors at midnight"}
 
 ::: {.caption}
-Local Climate Zone classes from WUDAPT / Demuzere et al. The design reading is morphology plus surface cover: compactness, height, vegetation, paving, material stock, and anthropogenic heat.
+The course's Hong Kong room, no AC. One climate model, middle emissions. A deliberately hard case: bare concrete roof, clear west glass.
 :::
 
-## Climate Zones Can Drift
+## What The Chart Says
 
-Climate-zone labels are useful shorthand, but they can become dangerous defaults if treated as permanent.
+- Outdoor air peaks around **3 pm**. The room peaks around **6 pm**.
+- At midnight the room is still about **7 °C warmer** than outside.
+- It is coolest at about **8 am**, when people leave.
 
-Architectural questions:
-
-- Is the project designed for a historical climate category that is shifting?
-- Does the future condition become more hot-humid, less night-cooling-friendly, or more extreme in tail periods?
-- Which passive strategy weakens when the climate-zone assumption drifts?
-- Which design feature creates choice or refuge across multiple future states?
-
-:::{.key}
-For architecture, climate-zone drift matters because it changes which defaults remain defensible: ventilation, shade, thermal mass, glazing, refuge, drainage, and control access.
+::: {.key}
+Open windows are not enough here. The concrete heats the room faster than the night air can cool it.
 :::
 
-## UHI As Night-Time Recovery Problem
+## Heavy Things Hold Heat
 
-![](../assets/figures/urban-heat-island-profile.svg){.img-frame}
+::: {.split}
+::: {}
+Concrete soaks up a lot of heat before it feels warm. Then it gives it back for hours.
+
+Whether that helps depends on **when** it gives it back, and who is there.
+:::
+
+::: {.equation-card}
+Stored heat:
+
+$$
+Q = mc\Delta T
+$$
+
+Mass × how much heat each kilogram holds × how much it warms.
+:::
+:::
+
+## Try The Numbers: The Slab
+
+A 30 m² concrete slab, 150 mm thick, weighs about 10,800 kg. Warming it by 5 °C stores:
+
+$$
+Q = 10{,}800 \times 0.84 \times 5 \approx 45{,}000\ \text{kJ} \approx 12.6\ \text{kWh}
+$$
+
+That is like running a **1,500 W heater for more than eight hours**. If the slab warms in the afternoon, it runs through the night.
+
+## When Is Mass Your Friend?
+
+| Situation | Mass helps? | Why |
+|---|---|---|
+| used in the day, cool nights | **yes** | it soaks up the day and empties at night |
+| used at night, hot nights | **no** | it gives back the day's heat while people sleep |
+| shaded and insulated outside | **yes** | it never fills up with sun |
+| sunlit and bare | **no** | it is a slow radiator |
+
+::: {.key}
+From Session 3: summer nights below 26 °C fall by more than half by the 2080s. Mass that relies on them works less each decade.
+:::
+
+## Peak Is Not The Whole Story
+
+Two rooms both reach 33 °C.
+
+- **Room A** is above 28 °C for two hours.
+- **Room B** is above 28 °C from noon until 4 am.
+
+Same peak. Very different night. We need to count **how long** and **how far**.
+
+## Count It: Degree-Hours
+
+::: {.split}
+::: {}
+![](../assets/figures/thermal-lag-degree-hours.svg){.img-frame}
 
 ::: {.caption}
-Urban heat island profile, Wikimedia Commons. For this course, UHI is not only "the city is hotter." It is a recovery problem: surface storage, sky view, wind, waste heat, and night-time longwave loss determine whether heat leaves.
+Original course diagram. The shaded area is what you are counting.
+:::
 :::
 
-## Sustained Climate Situations
+::: {.equation-card}
+For every hour above your line, add the degrees above it:
 
-Do not only ask for the hottest hour.
-
-Look for situations that architecture has to endure:
-
-- hot nights that prevent recovery;
-- humid heat that weakens evaporative cooling;
-- low wind that makes air movement unreliable;
-- cloudy humid periods with poor drying;
-- heatwave duration rather than peak temperature;
-- future windows where present-day thresholds are crossed more often.
-
-:::{.artifact}
-A3 can use a simple pair: baseline window plus one changed climate or stress snapshot. A4 can later ask whether the selected action still holds.
+$$
+DH \approx \sum_t \max(T_t-T_{thr},0)\Delta t
+$$
+:::
 :::
 
-## Indoor/Outdoor Continuity
+## Try It By Hand
 
-Indoor and outdoor stress tests share the same logic:
+Line at **28 °C**. Four hours at 27, 29, 31 and 30 °C.
 
-| Indoor condition | Outdoor or threshold analogue |
+| Hour | Temperature | Above the line |
+|---|---:|---:|
+| 1 | 27 | 0 |
+| 2 | 29 | 1 |
+| 3 | 31 | 3 |
+| 4 | 30 | 2 |
+| **Total** | | **3 hours, 6 degree-hours** |
+
+::: {.key}
+Report both. Hours say how long. Degree-hours say how bad.
+:::
+
+## Where Do You Draw The Line?
+
+| Line | Why someone might choose it |
 |---|---|
-| roof-exposed room | roof terrace or top-floor walkway |
-| glass perimeter | sun-exposed bench or facade edge |
-| night cooling failure | courtyard heat retention |
-| mixed-mode classroom | shaded threshold with weak air movement |
-| humidity burden | low evaporative cooling potential |
+| 26 °C | a typical upper limit for air-conditioned comfort |
+| **28 °C** | the same level as a Hong Kong "hot night" |
+| 30 °C | still air is too warm, but a fan might make it bearable |
+| 35 °C | near skin temperature; only sweating still works |
 
-The variables differ, but the question is the same: what exposure does the body receive over time?
-
-## Stress-Test Comparison {.equation-card}
-
-Compute degree-hours for the same condition under two weather or exposure assumptions:
-
-$$
-DH_{\theta}(W, E)
-=
-\sum_{t \in W}
-\max \left(T_t(E) - T_{\theta}, 0 \right)\Delta t
-$$
-
-Where:
-
-- $W$ is the weather or time window
-- $E$ is the exposure or model assumption
-- $T_t$ is the chosen state variable, such as $T_{op,t}$ or $T_{a,t}$
-
-## Failure Hours {.equation-card}
-
-Failure hours count duration beyond a threshold:
-
-$$
-FH_{\theta}
-=
-\sum_{t \in W}
-\mathbf{1}\left[T_t > T_{\theta}\right]\Delta t
-$$
-
-Use both metrics when useful:
-
-- failure hours show duration
-- degree-hours show accumulated burden above the line
-- maximum temperature shows peak severity but not persistence
-
-## Weather-Window Cross-Validation
-
-![](../assets/figures/weather-window-cross-validation.svg){fig-alt="Diagram comparing thermal conclusions across typical, hot, and heatwave weather windows" width="82%"}
-
-:::{.caption}
-The analogy is simple: do not tune the design claim to only one slice of weather. Check whether the conclusion survives another stress window.
+::: {.key}
+The line is a design decision, not a fact. Say why you chose it, and check whether a nearby line changes your answer.
 :::
 
-## Simple Cross-Validation Analogy {.equation-card}
+## Damp Lasts Longer Than Heat
 
-The A4 version will come later, but the logic begins in A3:
+Storage works for moisture as well. In Hong Kong it often shows up as mold.
 
-$$
-\text{develop on } W_1:
-\quad
-\text{interpret } DH_{\theta}(W_1)
-$$
-
-$$
-\text{check on } W_2:
-\quad
-\text{compare } DH_{\theta}(W_2)
-\text{ and } FH_{\theta}(W_2)
-$$
-
-This is not machine learning. It is a disciplined way to avoid overclaiming from one selected window.
-
-## Stress-Test Matrix
-
-Use a small comparison, not a scenario catalog.
-
-| Keep fixed | Change one item | Report |
+| Risk pattern | Architectural reading | Possible treatment family |
 |---|---|---|
-| zone model | typical week to hot week | change in degree-hours |
-| shade condition | weather file | change in failure hours |
-| outdoor position | sun exposure window | change in maximum and duration |
-| occupancy schedule | heatwave length | change in tail burden |
-| threshold | indoor/outdoor boundary | whether the claim still holds |
+| cold bridge + humid air | local surface reaches dew point | insulation continuity, surface warming, vapor control |
+| shaded porous finish | slow drying and biological growth risk | material choice, drainage, ventilation gap, access for cleaning |
+| storage / closet pocket | low air exchange and persistent RH | louver, fan assist, spacing, avoid sealed damp cavities |
+| bathroom / kitchen source | moisture pulse overwhelms drying | exhaust path, door strategy, finishes, purge duration |
+| planted / green threshold | beneficial cooling but higher local moisture | separate wet/dry zones, airflow path, maintenance plan |
 
-:::{.checklist}
-If more than one assumption changes, say so. Do not hide a moving target.
+::: {.warning}
+If your A3 is about damp, count hours above 80% humidity at the surface, the same way you count hours above a temperature.
 :::
 
-## Lab Activity: Stress-Test Memo {.activity}
+## Break
 
-Run or inspect a two-case stress test for the same condition.
-
-**Artifact:** a one-page A3 stress-test memo with two time-series plots or one paired plot, a degree-hour or failure-hour table, and a sentence naming the changed weather, window, or exposure assumption. The future-weather kit can supply the changed weather slice when students do not have a project-specific EPW route yet.
-
-**A3 mapping:** this memo is the Week 8 development layer for the Temporal Build-Up Audit. It shows whether the A3 failure statement is stable or dependent on one weather slice.
-
-## Lab Activity: Boundary Explanation {.activity}
-
-Write a boundary explanation for the stress-test memo.
-
-**Artifact:** a five-row table listing spatial boundary, weather file or window, modeled service state, occupancy or exposure schedule, and the variable used for threshold evaluation.
-
-**A3 mapping:** this table defines the assumptions behind the A3 degree-hour or failure-hour comparison. It also becomes the first draft of the A4 roll-forward validation assumption.
-
-## Session 2: Diagnostic Round
-
-::: {.round-steps}
-::: {.round-step}
-**10 min - case scan.** Choose a design condition whose conclusion may change under a different weather, exposure, or occupancy window.
-:::
-::: {.round-step}
-**5 min - Slack post.** Post the image and baseline claim. Keep the stress window you worry about hidden.
-:::
-::: {.round-step}
-**20-25 min - round-table guesses.** Classmates guess which changed weather or stress assumption could reverse, amplify, or weaken the claim.
-:::
-::: {.round-step}
-**10-15 min - host reveal.** The host reveals the stress window and identifies whether the claim is stable, amplified, shifted, masked, or unsupported.
-:::
+::: {.single-claim}
+Ten minutes. Open your hourly file when you come back.
 :::
 
-## Week 8 Hint Level
+## On Your Project: Count The Present {.activity}
 
-::: {.hint-card thinner}
-Hints are now about uncertainty, not answers.
+Using today's climate only:
 
-Guess:
+1. Plot operative temperature for the hottest two weeks.
+2. Draw your line. Shade the hours when your person is there.
+3. Count **hours** and **degree-hours** above it.
+4. Finish the sentence below.
 
-- typical week versus heatwave;
-- dry-hot versus humid-hot;
-- short stress window versus long window;
-- current EPW versus future-adjusted EPW;
-- indoor boundary versus outdoor exposure.
+> The room fails when `_____` stays above `_____` for `_____`, because `_____`.
+
+::: {.notes}
+40 min. The degree-hours kit does the count: set A3_THRESHOLD_C=28. A spreadsheet with MAX(T-28,0) is just as good. Watch for students counting hours when nobody is home.
 :::
 
-## Interpreting A Changed Result
+## Two Ways To Count
 
-Use precise labels:
+- **Spreadsheet:** one new column, `=MAX(T-28, 0)`. Sum it. Count the cells above zero.
+- **[Degree-Hours Kit](../starter_kits/temporal-degree-hours/README.md):** point it at your file and set the line.
 
-- **stable:** the threshold conclusion is similar in both windows
-- **amplified:** the hotter or longer window increases burden
-- **shifted:** failure moves to a different hour or surface condition
-- **masked:** service or schedule hides an underlying exposure
-- **unsupported:** the evidence cannot support the comparison
-
-:::{.key}
-A changed result is useful. It tells you which assumption the design claim depends on.
+::: {.key}
+Next week you repeat exactly the same count with a future file. Change nothing else.
 :::
 
-## Week 8 Exit Ticket {.checklist}
+## Jury Question {.activity}
 
-Before Week 9, each student should have:
+Swap plots. Ask:
 
-- one baseline A3 window
-- one changed weather, window, or exposure assumption
-- a degree-hour or failure-hour comparison
-- one sentence explaining why the result changed or did not change
-- one candidate design target for the inverse ladder
+> "If you moved your line by 2 °C, would you still say the room fails?"
 
-Week 9 asks the inverse question: what intervention reaches the target?
+::: {.notes}
+10 min.
+:::
+
+## Before Session 9 {.checklist}
+
+- Finish the present-day count, with your line and your reason for it.
+- Repeat it with the **2080s** file. Change only the weather.
+- Pin up **one page**: both plots, both counts, one sentence on what fails and why.
+
+::: {.caption}
+Session 9 is the A3 pin-up, in person, the week of April 5. A3 is due Friday, April 9.
+:::

@@ -1,4 +1,6 @@
-# ARCH7XXX Course Planning Skeleton
+# ARCHTHERM Course Planning Skeleton
+
+> Semester 2, 2026-27: the current plan is in `dcp/DCP_ARCH7XXX_Draft_HGuo_Dec29_2026.md`, the course pages (`*.qmd`) and `weeks/`. The other planning notes still describe the June 2026 version.
 
 Working folder for a new MArch-facing course on thermal environments, uncertainty, and architectural consequence.
 

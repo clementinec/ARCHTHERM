@@ -5,122 +5,127 @@ format:
     code-tools: false
 ---
 
-The assessment spine is deliberately separable. Each assignment owns one physical idea and one visual output, so grading can focus on whether the thermal reasoning is accurate, bounded, and architecturally consequential.
+Four assignments, all on your own project. Together they give you the climate and thermal pages of your thesis.
 
-| Assignment | Weight | Physical Idea | Required Output | Core Test |
-|---|---:|---|---|---|
-| A1 Spatial Air Field Map | 20% | air temperature, humidity, sampling uncertainty | plan/section with Ta/RH points, optional contour/heat map, protocol, claim/limit | Can the student show that a thermal condition is sampled rather than universal? |
-| A2 Radiant Exchange Card | 20% | solar/sky radiation, surface temperature, reflectivity, absorptivity, emissivity, MRT, radiant flux, body exposure | two-position radiant comparison, body orientation, source/sink note, material-property note, air-vs-radiant distinction | Can the student explain why same air temperature is not same radiant heat exchange? |
-| A3 Temporal Build-Up Audit | 25% | thermal capacity, lag, surface storage/release, accumulated exposure, threshold exceedance, system boundary | time-series, boundary box, threshold, degree-hour/exceedance calculation, failure statement | Can the student show when thermal risk accumulates or persists within a declared system boundary? |
-| A4 Mechanism-Informed Thermal Design Intervention | 35% | bounded intervention, validation, uncertainty, architectural defense | assembled evidence deck, design action memo, roll-forward note, reproducibility capsule | Can the student turn evidence into one defensible architectural action without flattening every thermal difference? |
+| Task | Weight | Due | You make |
+|---|---:|---|---|
+| First guesses | 5% | in class, Sessions 1-9 | short answers on your own drawing |
+| [A1 Climate brief](#a1-climate-brief) | 20% | Feb 19 | a shared climate reading, and one spread for your site |
+| [A2 Radiant section](#a2-radiant-section) | 20% | Mar 19 | one section, two people, same air, different heat |
+| [A3 Same room, two climates](#a3-same-room-two-climates) | 20% | Apr 9 | one room, today and in the 2080s |
+| [A4 One design move](#a4-one-design-move) | 35% | Session 12, files by Apr 30 | a before and after section, tested and defended |
 
-## A1 Map Standard
+## How You Are Marked
 
-A1 can be submitted as a point map, gradient map, or contour/heat map.
+A1 to A4 use the same four questions.
 
-- Minimum: sampled or curated `Ta/RH` points on a plan or section.
-- Stronger: interpolated contour or heat map with sampled points still visible.
-- Best: thermal field plus architectural overlay: body position, program, facade, opening, diffuser, shade, material, or threshold.
+| Question | Weight | Strong work |
+|---|---:|---|
+| Is the mechanism right? | 30% | names the main way heat is moving and why; numbers are the right size |
+| Is the evidence honest? | 25% | says what is measured, simulated or assumed; states a limit that matters |
+| Does it matter for the design? | 30% | the evidence changes the design, or shows convincingly why it should not |
+| Does the drawing explain it? | 15% | a reader gets the point without the text |
 
-Use the [A1 Ta/RH Spatial Field Kit](starter_kits/ta-rh-spatial-field/README.md) when you need a transparent point-to-field workflow. The IDW map is a hypothesis from sampled points, not proof that every location was measured.
+Software skill earns nothing by itself. A simple method that is right and clearly explained can get the highest grade.
 
-Any smooth field must state how it was produced. A heat map is a spatial hypothesis unless every location was actually measured.
+**First guesses** are pass/fail for trying. Seven attempts out of nine earns the full 5%. Wrong answers cost nothing.
 
-CO2, odor, particulates, or IAQ observations may be included when they affect the design question, but they do not replace the thermal evidence. If used, state whether the claim is about thermal air movement, ventilation quantity, ventilation effectiveness, or perceived air quality.
+## Using Your Thesis Or Studio Project
 
-## A2 Radiant Card Standard
+- Use one project all semester, and name it in A1.
+- This course marks the thermal argument, not the studio design.
+- Work you submit here must be new work made for this course.
+- No suitable project? Use the [course's Hong Kong room](starter_kits/same-room-two-climates/README.md).
 
-A2 treats solar, sky, and surfaces as heat sources or sinks.
+With your permission, selected A1 and A4 pages go into a shared class booklet on heat in Hong Kong.
 
-Use the [A2 Radiant Box Tool](tools/radiant-box/index.html) when you need a transparent fallback model for a two-position comparison. Advanced workflows are welcome, but the required artifact is the comparison and claim, not the software route.
+## A1 Climate Brief
 
-Each card should include:
+**20%. Due Friday, February 19. Part in pairs, part on your own.**
 
-- two occupied positions with similar or comparable air-temperature context;
-- body orientation and major surfaces in view;
-- dominant radiant source or sink: direct sun, diffuse sky, reflected solar, hot surface, cool surface, or night sky;
-- approximate magnitude where possible: solar wattage order of magnitude, surface temperature, MRT difference, or operative-temperature contribution;
-- material-property note where relevant: reflectivity/albedo, absorptivity, emissivity, thermal capacity, or glazing transmittance;
-- one design implication: shade, surface temperature, material, sky view, body offset, facade depth, canopy, or controlled radiant surface;
-- one uncertainty statement.
+*What does Hong Kong's climate offer your building, and what does it threaten, now and later?*
 
-::: {.key}
-A2 does not ask students to design homogeneous comfort. It asks them to identify how architecture can block, expose, cool, warm, store, or release radiant energy.
+**In pairs: the shared reading.** Five small panels, each with one chart or sketch and one sentence that tells a designer what to do.
+
+1. Temperature, day and night through the year
+2. Moisture
+3. Sun, by facade and season
+4. Wind
+5. Nights: when can night air cool a building?
+
+Include the present and the 2080s. Give a range, not one number.
+
+**On your own: the site spread.** One spread with three claims, each drawn on your plan or section with its number beside it.
+
+1. One **resource** your project will use, and in which months
+2. One **threat** that grows by the 2080s, and where it lands in the building
+3. One thing **the weather file cannot see** about your site
+
+**Also include** your thermal question from Session 1, the name of the project you are using, and your sources.
+
+**Start from** the [Hong Kong Climate Summary](starter_kits/hong-kong-climate/README.md).
+
+::: {.callout-simple}
+**A good claim has a number with its range, a place on the drawing, a person, and a reason.** "By the 2080s, hot nights rise from 35 to between 53 and 153 a year. The top-floor dormitory has one window and a concrete roof, so it cannot cool before people sleep."
 :::
 
-## A3 Boundary Standard
+**Marks:** the shared reading and your own spread are marked together. Partners get the same mark for the shared panels.
 
-A3 is not just a plot of temperature over time. It must show where the analysis box is drawn.
+## A2 Radiant Section
 
-Each submission includes a system boundary box:
+**20%. Due Friday, March 19. On your own, using your group's measurements.**
 
-| Boundary | Required statement |
-|---|---|
-| spatial | room, zone, threshold, facade edge, outdoor position, or body location |
-| temporal | baseline window, timestep, occupied hours, preheat/recovery period |
-| climate | historical/typical, hot-humid stress, measured period, or future-adjusted snapshot |
-| service | passive, fan-assisted, conditioned, mixed-mode, refuge, or other control state |
-| evidence | measured, simulated, curated, assumed, excluded |
+*Why do two places with the same air temperature feel different?*
 
-The required A3 comparison can be modest: one baseline window and one changed weather, exposure, or climate snapshot. The goal is to show whether the failure claim depends on a single convenient time slice.
+One section of your project with two people in it.
 
-Students do not need a local EnergyPlus installation to complete A3. They may use the [A3 EnergyPlus Exposure-State Kit](starter_kits/energyplus-exposure-state/README.md), their own measured/logger data, a Honeybee/EnergyPlus export, or another bounded hourly dataset as long as the system boundary and variables are explicit.
+- both people drawn to scale, facing the way they really face
+- temperatures on the surfaces they see, each marked **M** measured, **S** simulated or **A** assumed
+- arrows for heat, thicker where there is more
+- air and operative temperature for each person
+- what you took from the climate walk, and why it applies here
+- one line on what the design should change
+- one thing this section cannot show
 
-Use the [A3 Temporal Degree-Hours Kit](starter_kits/temporal-degree-hours/README.md) to turn an hourly CSV into failure hours, degree-hours, and a threshold plot.
+**Helpful:** the [Radiant Box Tool](tools/radiant-box/index.html), and the [Ta/RH Field Kit](starter_kits/ta-rh-spatial-field/README.md) for plotting the walk.
 
-For the changed weather or climate snapshot, students may also use the [Future Weather Windows Kit](starter_kits/future-weather-windows/README.md). It provides small hourly slices for Guangzhou and Phoenix under SSP245 and SSP585, so the comparison can be about weather-boundary reasoning rather than data hunting.
+## A3 Same Room, Two Climates
 
-::: {.key}
-Students are not expected to become climate modelers. They are expected to state which climate snapshot their design claim depends on.
-:::
+**20%. Pin-up in Session 9. Due Friday, April 9. On your own.**
 
-## A4 Is An Assembly
+*What fails later that works now?*
 
-A4 is assembled from A1-A3. It should not be restarted from scratch in Weeks 10-12.
+One page. Same room, same person, same hours, same line. Only the weather changes.
 
-Use the [A4 Reproducibility Capsule](starter_kits/reproducibility-capsule/README.md) as the final package landing place for files, assumptions, thresholds, rerun notes, and limits of claim.
+- a plot of operative temperature today and in the 2080s
+- your line, and why you chose it
+- **hours** and **degree-hours** above it, in both climates
+- the boundary table: space, time, climate, people and windows, what is left out
+- one sentence: "The room fails when ... stays above ... for ..., because ..."
 
-Students choose one condition and one bounded action route:
+**Data, any one of:** the [course's Hong Kong room](starter_kits/same-room-two-climates/README.md), your own Honeybee or EnergyPlus model, or your own measurements with the weather summaries. There is no extra credit for harder software. The [Degree-Hours Kit](starter_kits/temporal-degree-hours/README.md) or a spreadsheet will do the count.
 
-- room or interior condition;
-- facade or envelope edge;
-- outdoor or threshold microclimate;
-- operational or air-movement choice.
+## A4 One Design Move
 
-The final intervention may reduce a harmful heterogeneity or deliberately organize a beneficial one. Students must name the intervention posture:
+**35%. Defended in Session 12, online. Files due Friday, April 30. On your own.**
 
-| Posture | What it does | A4 example |
-|---|---|---|
-| suppress | removes a harmful difference | reduce condensation risk at a cold bridge |
-| buffer | absorbs, delays, or softens exposure | shaded threshold, thermal mass, moisture-buffering material |
-| redirect | moves burden away from bodies or programs | exhaust humid air, shift seating, re-section airflow |
-| celebrate | makes useful difference spatially legible | cool refuge, breezy threshold, shaded humid garden edge |
+*What should the design change, and does it still work in a hotter future?*
 
-::: {.key}
-Celebrating heterogeneity is acceptable only when the mechanism, body consequence, evidence limit, and climate-stress risk are explicit.
-:::
+1. **Before and after section.** One move, drawn.
+2. **One-page memo**, written as a brief to an environmental consultant: the situation, what fails, the move, what it achieves, and what you need from them.
+3. **A test in a hotter future year.** Keep the move, person, hours and line. Change only the weather.
+4. **Consultation log** from Sessions 10 to 12: the question, the advice, and what you changed or why you did not.
+5. **A short defense:** three minutes, then three minutes of questions.
+6. **The data or file behind each figure**, so someone else could check it. The [checking template](starter_kits/reproducibility-capsule/README.md) helps.
 
-## Roll-Forward Validation
+Say which answer you reached:
 
-The required final note is not a decade-by-decade retrofit thesis. Each student changes one stress assumption and asks whether the action still holds.
+- **Enough:** it gets below your line in the hours that matter.
+- **Not enough:** it helps, but the line is still crossed. Say by how much, and what comes next.
+- **Cannot tell:** the evidence does not settle it. Say what would.
 
-Examples:
+All three can earn an A.
 
-- hotter week instead of typical week;
-- 3-day, 7-day, or 14-day stress window;
-- current versus future-adjusted weather;
-- dry-hot versus humid-hot period;
-- changed occupancy schedule;
-- changed glazing/window assumption.
+## Using AI Tools
 
-The outcome should be labeled **robust**, **weakened**, **censored**, or **unsupported**. Multi-window reruns are distinction-level evidence when they improve architectural judgment, not because they add computation.
-
-## Grading Emphasis
-
-- Physical reasoning is correct and portable.
-- Visual evidence makes spatial or temporal difference visible.
-- Claims stay within the evidence.
-- Uncertainty is owned, not hidden.
-- Design action follows from the failure mechanism.
-- Intervention posture is named and defended.
-- Reproducibility is sufficient for a reader to inspect or rerun the result.
+Say where you used them and what you checked. An AI output is not evidence by itself.

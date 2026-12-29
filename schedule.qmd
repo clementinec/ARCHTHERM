@@ -5,45 +5,43 @@ format:
     code-tools: false
 ---
 
-The semester is structured around four accumulative artifacts. Weeks 1-6 teach physical and sensing concepts; Weeks 7-12 turn those concepts into stress tests, design action, validation, and defense.
+Semester 2, 2026-27. Twelve two-hour sessions, starting the week of January 25, 2027. Day, time and room to be confirmed.
 
-| Week | Main Question | Concepts | In-Class Artifact | Assignment |
+| Session | Week of | Question | You work on | Due |
 |---:|---|---|---|---|
-| 1 | Why is air temperature not enough? | Ta, RH, air speed, stagnant air, ventilation context, psychrometrics, point-to-field mapping, moisture action ladder preview, hidden defaults | thermal claim autopsy + field-map teaser | A1 launch |
-| 2 | How does a body exchange heat with space? | metabolism, clothing, convection, draft/breeze, radiation, evaporation, dehumidification, heat-stress pathways, PMV/PPD, adaptive comfort, UTCI, WBGT, heat index | body heat-balance sketch | A1 evidence setup |
-| 3 | What can sensing prove? | sensors, sampling bias, spatial field, interpolation, RH/Ta capture limits, air-movement observation, ventilation versus local exposure, CO2/IAQ as competing air claim | Ta/RH/air-movement transect + point/contour protocol | A1 due |
-| 4 | Why does radiant environment change the reading? | solar wattage, sky/surface source-sink logic, reflectivity, absorptivity, emissivity, surface temperature, MRT, operative temperature, outdoor exposure | radiant plan/section | A2 launch |
-| 5 | How does radiant asymmetry become architecture? | view factor, orientation, glass, shade, flux delivery, material property levers, indoor daytime variation, night-sky cooling, UHI recovery | radiant exchange card | A2 due |
-| 6 | When does heat build up? | capacity, lag, heat balance, optical/radiant surface properties, degree-hours, thresholds, condensation, mold risk, material moisture storage | temporal storyboard + pulse check | A3 launch |
-| 7 | What is a simulation output actually? | EnergyPlus exposure states, Ta/MRT/Top/RH, system boundary box, airflow-network and CFD solver literacy | hourly state log + boundary box | A3 development |
-| 8 | What changes when weather changes? | EPW, TMY, GCM/RCM/WRF, spatial resolution, LCZ, stress windows, future weather, climate-zone drift | weather stress memo + climate snapshot comparison | A3 development |
-| 9 | What does it take to reach a target? | inverse query, found/censored action ladder | action ladder checkpoint | A3 due / A4 launch |
-| 10 | What must change architecturally? | failure modes, thresholds, pivot logic, suppress/buffer/redirect/celebrate heterogeneity | design action alternatives | A4 development |
-| 11 | Does the action survive changed assumptions? | roll-forward validation, uncertainty, reproducibility | validation note + defense clinic | A4 draft |
-| 12 | Can the thermal argument be defended? | synthesis, limits, design consequence | thermal design jury | A4 due |
+| | | **Climate** | | |
+| [1](weeks/week-01.qmd) | Jan 25 | What will heat do to your project? | your project and one thermal question | |
+| [2](weeks/week-02.qmd) | Feb 1 | What does the climate offer, and what does it threaten? | shared reading of Hong Kong's climate | |
+| | *Feb 6-12* | *Lunar New Year, no class* | | |
+| [3](weeks/week-03.qmd) | Feb 15 | How do you design for a climate you cannot be sure of? | your site spread | **A1, Feb 19** |
+| | | **Body** | | |
+| [4](weeks/week-04.qmd) | Feb 22 | Who is this room too hot for? | one person, drawn with their heat | |
+| [5](weeks/week-05.qmd) | Mar 1 | What is the body looking at? | climate walk and measurements | |
+| | *Mar 8-13* | *Reading Week, no class* | | |
+| [6](weeks/week-06.qmd) | Mar 15 | Can one section show why two seats feel different? | your radiant section | **A2, Mar 19** |
+| | | **Building** | | |
+| [7](weeks/week-07.qmd) | Mar 22 | Where does the heat get in? | the biggest heat path in your room | |
+| [8](weeks/week-08.qmd) | Mar 29 | Why is the room hottest after the sun has gone? | counting hours that are too hot | |
+| [9](weeks/week-09.qmd) | Apr 5 | What fails later that works now? | pin-up, and choosing one design move | **A3, Apr 9** |
+| | | **Decision (live online)** | | |
+| [10](weeks/week-10.qmd) | Apr 12 | Is this the right problem? | group consultation | |
+| [11](weeks/week-11.qmd) | Apr 19 | Does the move hold up in a hotter year? | group consultation | |
+| [12](weeks/week-12.qmd) | Apr 26 | Can you defend it? | final defense | **A4, Apr 30** |
 
-## Rhythm
+## How A Session Runs
 
-Each week has a short conceptual lecture, a worked example, and an artifact-building session. Session 2 is a diagnostic round: students bring one design image, classmates make educated guesses under the weekly lens, and the host reveals the actual thermal question, mitigation, and evidence limit.
+**Sessions 1 to 9, in person**
 
-## Session 2 Diagnostic Round
+- **First guess (5 minutes).** You answer a question on your own drawing before the idea is explained. Credit is for trying. Wrong answers are fine.
+- **The idea (about 50 minutes).** One main idea, with a worked Hong Kong example.
+- **Your project (about 50 minutes).** You apply it to your own drawing, and a classmate asks you the question a jury would ask.
 
-| Phase | Time | What Happens | Output |
-|---|---:|---|---|
-| Candidate scan | 10 min | students choose their own or existing design image | one plan, section, rendering, or site photo |
-| Slack post | 5 min | host posts image and minimal context; diagnosis stays hidden | shared image thread |
-| Round-table guesses | 20-25 min | classmates guess problem spot, mechanism, intervention, and competing constraint | annotated guesses / votes |
-| Host reveal + translation | 10-15 min | host explains actual issue, mitigation, evidence, and uncertainty | assignment seed or revision note |
+Session 5 is mostly outdoors. If it rains, it swaps with Session 6.
 
-Hints are generous in Weeks 1-3, moderate in Weeks 4-8, and deliberately thinner in Weeks 9-12.
+**Sessions 10 to 12, live online**
 
-## Week 6 Pulse Check
+These are live online consultations. You'll work in small groups on the thermal question in your thesis, with direct feedback every week. Each group has about 25 minutes with the instructor, and a set task for the rest of the time.
 
-An anonymous 5-minute pulse check asks:
+## Check-Ins
 
-- Is the course matching what you expected?
-- Which concept or tool route needs more support?
-- What is unclear about A2, A3, or the final package?
-- What should be adjusted before the second half of semester?
-
-The instructor summarizes one or two adjustments in Week 7.
+In Sessions 6 and 12 you will be asked, anonymously, what has changed in your thesis because of this course. The Session 6 answers shape the second half of the semester.

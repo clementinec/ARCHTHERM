@@ -10,6 +10,8 @@ project:
     - schedule.qmd
     - assignments.qmd
     - resources.qmd
+    - starter_kits/hong-kong-climate/README.md
+    - starter_kits/same-room-two-climates/README.md
     - starter_kits/energyplus-exposure-state/README.md
     - starter_kits/future-weather-windows/README.md
     - starter_kits/ta-rh-spatial-field/README.md
@@ -29,7 +31,7 @@ project:
     - weeks/week-12.qmd
 
 website:
-  title: "ARCH7XXX: Thermal Fields in Architecture"
+  title: "ARCHTHERM: Thermal Fields in Architecture"
   navbar:
     left:
       - href: index.qmd
@@ -55,31 +57,37 @@ website:
           - schedule.qmd
           - assignments.qmd
           - resources.qmd
-      - section: "Weekly Decks"
+      - section: "1 Climate"
         contents:
-          - text: "W1: Air Is Not Enough"
+          - text: "S1: What Will Heat Do?"
             href: weeks/week-01.qmd
-          - text: "W2: Body Heat Balance"
+          - text: "S2: Reading A Climate"
             href: weeks/week-02.qmd
-          - text: "W3: Sensing Fields"
+          - text: "S3: Future Climate + City"
             href: weeks/week-03.qmd
-          - text: "W4: MRT + Radiant Exchange"
+      - section: "2 Body"
+        contents:
+          - text: "S4: The Body In The Room"
             href: weeks/week-04.qmd
-          - text: "W5: Radiant Asymmetry"
+          - text: "S5: Radiation + Climate Walk"
             href: weeks/week-05.qmd
-          - text: "W6: Thermal Build-Up"
+          - text: "S6: Drawing Radiant Heat"
             href: weeks/week-06.qmd
-          - text: "W7: Exposure States"
+      - section: "3 Building"
+        contents:
+          - text: "S7: The Envelope"
             href: weeks/week-07.qmd
-          - text: "W8: Weather + Climate Stress"
+          - text: "S8: Heat That Stays"
             href: weeks/week-08.qmd
-          - text: "W9: Inverse Questions"
+          - text: "S9: Same Room, Two Climates"
             href: weeks/week-09.qmd
-          - text: "W10: Failure To Action"
+      - section: "4 Decision (Online)"
+        contents:
+          - text: "S10: Is It The Right Problem?"
             href: weeks/week-10.qmd
-          - text: "W11: Roll-Forward Defense"
+          - text: "S11: Does The Move Hold Up?"
             href: weeks/week-11.qmd
-          - text: "W12: Thermal Jury"
+          - text: "S12: Defend It"
             href: weeks/week-12.qmd
 format:
   html:

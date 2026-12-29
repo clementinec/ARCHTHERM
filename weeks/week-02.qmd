@@ -1,6 +1,6 @@
 ---
-title: "Week 2 - Body Heat Balance"
-subtitle: "Human heat exchange, PMV/PPD, and why comfort is not just a number"
+title: "Session 2 - Reading A Climate"
+subtitle: "What Hong Kong offers your building, and what it threatens"
 format:
   revealjs:
     theme: [default, ../slides.scss]
@@ -14,523 +14,230 @@ format:
     code-tools: false
 ---
 
-# Week 2
+# Session 2
 
-Body, surface, air, and moisture
+Reading a climate
 
-**The body is the site where the thermal field becomes consequence**
+**What does the climate offer, and what does it threaten?**
 
-<span class="tag">A1 support</span> <span class="tag radiant">comfort models</span>
+<span class="tag">Climate</span> <span class="tag action">A1 in progress</span>
 
-## Where We Are
+## Today
 
 ::: {.progress-row}
 ::: {.active}
-A1 spatial air field
+A1 climate brief
 :::
 ::: {}
-A2 radiant exchange
+A2 radiant section
 :::
 ::: {}
-A3 temporal build-up
+A3 two climates
 :::
 ::: {}
-A4 design action
+A4 design move
 :::
 :::
+
+By the end of today you and your partner will have a first draft of the shared climate reading for A1.
 
 ::: {.key}
-Thermal fields matter because the body has to receive them. Air, surfaces, moisture, wind, clothing, activity, and duration become consequential only when they change body heat exchange.
+A climate is a set of things your building can use and things it has to resist. Often they are the same thing in different months.
 :::
 
-## Heat Balance Is Not Abstract
+## First Guess {.activity}
 
-![](../assets/figures/body-heat-balance.svg){.img-frame}
+Name one thing Hong Kong's climate gives your building for free.
+
+In which months is it available?
+
+Three minutes, on your own drawing. Mark where the building would use it. Credit is for trying.
+
+::: {.notes}
+5 min. Sort the answers on the board into sun, wind, night air and dry air. Come back to the list after the monthly chart.
+:::
+
+## What A Weather File Contains
+
+A weather file (EPW) lists the weather at one station for every hour of one year: 8,760 rows.
+
+Each row includes:
+
+- dry-bulb temperature
+- dew point and relative humidity
+- solar radiation, direct and from the sky
+- wind speed and direction
+- cloud and sky condition
+- date, hour and location
+
+:::{.caption}
+It describes an open weather station, not your street or your courtyard.
+:::
+
+## Hong Kong Through The Year
+
+![](../assets/figures/hk-monthly-climate.svg){.img-frame fig-alt="Monthly average daily low to high temperature and dew point for Hong Kong in the 2020s"}
 
 ::: {.caption}
-Original course diagram. The same body can read different spaces differently because the exchange pathways change.
+Median of five climate models, Hong Kong sAMY typical-year files, middle emissions, 2020s.
 :::
 
-## The Small Equation That Organizes The Week
+## What The Chart Says
 
-::: {.equation-card}
-Use the heat-balance equation as a map of design levers, not as an engineering derivation.
-
-$$
-M - W = C + R + E + K + S
-$$
-
-where `M` is metabolic heat, `W` is external work, `C` is convection, `R` is radiation, `E` is evaporation, `K` is conduction, and `S` is body heat storage.
-:::
-
-::: {.warning}
-The architectural question is not "can I solve the full physiology model?" The question is "which exchange term is my design changing?"
-:::
-
-## Heat Balance As Design-Lever Map
-
-| Heat-exchange term | Architectural lever |
-|---|---|
-| convection | air movement, openings, fans, stagnant zones |
-| radiation | surfaces, glazing, shade, sky exposure |
-| evaporation | humidity, air movement, activity, clothing |
-| conduction | contact surfaces, ground, furniture, envelope |
-| storage | duration, exposure, thermal build-up |
+- **July nights are not a resource.** The average nightly low is close to 28 °C.
+- **The air is wet for five months.** From May to September the dew point stays above 22 °C.
+- **There is a cool, drier season.** From November to February the average is between about 18 and 23 °C.
 
 ::: {.key}
-This is the Week 2 translation move: each term points to a design decision, not just a variable in a formula.
+From May to October, only about one night-time hour in five is below 26 °C.
 :::
-
-## Heat Transfer Modes
-
-::: {.split}
-::: {}
-![](../assets/figures/heat-transfer-modes-web.jpg){.img-frame}
 
 ::: {.caption}
-Downloaded reference figure: Wikimedia Commons.
-:::
-:::
-
-::: {}
-Architectural translations:
-
-- **conduction**: contact with seat, floor, slab, envelope;
-- **convection**: air speed, fan, downdraft, ventilation path;
-- **radiation**: warm glass, cold window, sun patch, hot pavement;
-- **evaporation**: humidity and sweat effectiveness.
-
-The same modes appear in building physics, outdoor microclimate, and fire/tenability thinking.
-:::
+Night-time here means 10 pm to 7 am. 344 of 1,656 hours, same files.
 :::
 
-## Heat Exchange Is A Multi-Input Function
+## Resource Or Threat?
 
-Each heat-transfer mode depends on more than one variable.
-
-| Term | Simplified dependency | Design translation |
-|---|---|---|
-| convection `C` | `f(T_skin, T_a, v_a, clothing, posture)` | fan, diffuser, opening, body position |
-| radiation `R` | `f(T_skin, T_mrt, surface temps, view factors)` | glass, shade, surface material, orientation |
-| evaporation `E` | `f(RH, vapor pressure, air speed, sweating, clothing)` | dehumidification, ventilation, fan, activity |
-| conduction `K` | `f(contact area, material, surface temp)` | seat, floor, handrail, slab, ground |
-| storage `S` | `f(exposure duration, metabolism, heat loss)` | risk accumulates over time |
-
-## What "Analytically Solved" Means Here
-
-::: {.equation-card}
-Given assumptions and inputs, the model computes a result from heat-balance logic:
-
-<div class="big-equation">comfort/stress output = f(T<sub>a</sub>, RH, v<sub>a</sub>, T<sub>mrt</sub>, M, I<sub>cl</sub>, time)</div>
-:::
-
-This is not a vibe score.
-
-It is also not pure truth.
-
-::: {.warning}
-Analytical solution means the calculation follows declared equations and coefficients. The result is only as good as the inputs, domain, and assumptions.
-:::
-
-## Air Speed Belongs To The Body Diagram
-
-::: {.equation-card}
-Air speed changes convection and evaporation at the body:
-
-$$
-C \sim h_c(v_a)(T_{skin}-T_a)
-$$
-
-$$
-E \sim h_e(v_a)(p_{skin}-p_a)
-$$
-
-The exact coefficients can wait. The design consequence cannot.
-:::
-
-::: {.key}
-Fans, openings, diffusers, shafts, and corridor pressure paths change the body heat balance even when the thermostat value stays the same.
-:::
-
-## Breeze, Draft, And Local Discomfort
-
-Air movement is judged locally.
-
-| Condition | Likely reading | Architectural lever |
-|---|---|---|
-| warm humid room + gentle fan | increased convective and evaporative relief | fan placement, air path, body position |
-| cool room + diffuser aimed at neck/ankles | draft discomfort | diffuser direction, velocity, mixing, seating layout |
-| open threshold + gusts | intermittent relief or irritation | screen, vestibule, canopy, operable control |
-| stagnant corner | weak heat and odor removal | cross-flow path, fan assist, program relocation |
-
-::: {.warning}
-Do not call air speed "good" in general. Ask where it lands on the body, at what temperature, with what humidity, for how long.
-:::
-
-## Humidity, Evaporation, And Dehumidification
-
-High humidity affects the body's cooling pathway because evaporation becomes less effective.
-
-For buildings, this becomes a design and operation question:
-
-- dehumidification can improve thermal tolerance without simply lowering `Ta`;
-- very humid interiors can support mold risk and material damage;
-- humid outdoor air can make ventilation costly or uncomfortable;
-- dry air can also become a health and comfort problem in other climates.
-
-::: {.activity}
-For your A1 case, name whether the likely comfort issue is primarily air temperature, humidity, air movement, radiation, or an interaction.
-:::
-
-## Heat Stress Is A Body Failure
-
-Comfort asks whether a condition is acceptable. Heat stress asks whether the body can keep rejecting heat.
-
-::: {.equation-card}
-In hot-humid conditions, the dangerous direction is:
-
-<div class="big-equation">heat production + heat gain > heat loss</div>
-:::
-
-Architectural warning signs:
-
-- high humidity weakens evaporation;
-- low air speed limits convective and evaporative relief;
-- high radiant load keeps adding heat even if `Ta` looks moderate;
-- long duration turns discomfort into accumulated physiological burden;
-- vulnerable occupants, activity, clothing, and access to control change the risk.
-
-::: {.key}
-This is why Week 2 treats indices as claim systems. PMV, WBGT, UTCI, heat index, and adaptive comfort do not make the same promise.
-:::
-
-## Sensible And Latent Are Different Levers
-
-Cooling air and removing moisture are related, but they are not identical design actions.
-
-| Burden | What changes | Possible intervention |
-|---|---|---|
-| sensible heat | dry-bulb temperature, surface heat, stored heat | shade, insulation, cool roof, ventilation, cooling |
-| latent moisture | water vapor load and evaporative potential | dehumidification, outdoor-air control, exhaust, desiccant concept |
-| coupled hot-humid stress | body cannot reject enough heat | lower MRT, increase safe air movement, reduce activity exposure, provide refuge |
-
-::: {.warning}
-Do not let "more ventilation" become the default answer in Hong Kong. Fresh air may improve perceived air quality while importing latent load.
-:::
-
-## Human Thermal Image
-
-::: {.split}
-::: {}
-![](../assets/figures/human-infrared.jpg){.img-frame}
-
-::: {.caption}
-Downloaded reference figure: Wikimedia Commons.
-:::
-:::
-
-::: {}
-A thermal image reminds us that the body is not a single uniform node.
-
-This matters for architecture because a window, wall, fan, floor, or shade device may affect one side of the body more than another.
-
-::: {.example}
-Window-seat discomfort can be local, asymmetric, and body-position dependent. A whole-room thermostat may miss it.
-:::
-:::
-:::
-
-## Thermal Indices Are Claim Systems
-
-PMV, adaptive comfort, UTCI, WBGT, and heat index are not interchangeable labels.
-
-Each one makes a different kind of claim:
-
-| Claim system | Better question |
-|---|---|
-| PMV / PPD | What does a declared indoor heat-balance model predict for a population? |
-| adaptive comfort | What indoor range is plausible under occupant adaptation and outdoor history? |
-| UTCI | What outdoor thermal stress does a standard reference person receive? |
-| WBGT | What heat-stress screening signal matters for work, sport, or exposure management? |
-| heat index | How does hot-humid air translate into public warning language? |
-
-::: {.key}
-Choose the claim system that matches the architectural question, then state what it cannot see.
-:::
-
-## PMV/PPD As A Useful But Limited Model
-
-::: {.equation-card}
-The PPD relation often used with PMV is:
-
-$$
-PPD = 100 - 95e^{-0.03353PMV^4 - 0.2179PMV^2}
-$$
-
-It turns predicted mean vote into a predicted percentage dissatisfied.
-:::
-
-::: {.key}
-The lesson is not that PMV is useless. The lesson is that every model has a domain, assumptions, and blind spots.
-:::
-
-## PMV Comfort Representations
-
-::: {.split}
-::: {}
-![](../assets/figures/pmv-ppd-curve.svg){.img-frame}
-
-::: {.caption}
-Course-authored PPD curve generated from the standard PMV/PPD relation.
-:::
-:::
-
-::: {}
-PMV/PPD is a population-level prediction, not a certificate of individual experience.
-
-The curve is useful because it makes one thing visible: even at predicted neutrality, some dissatisfaction remains. Thermal comfort is not a universal yes/no state.
-:::
-:::
-
-## PMV/PPD Worked Cases
-
-![](../assets/figures/pmv-ppd-worked-cases.svg){.img-frame}
-
-::: {.caption}
-Course-authored examples computed with PMV/PPD inputs. They are illustrative, not a substitute for checking model assumptions.
-:::
-
-## How To Read The PMV Example
-
-::: {.activity}
-For each case, ask:
-
-1. What changed besides air temperature?
-2. Which heat-exchange term changed most?
-3. Does PPD rise because the model predicts too warm, too cool, or both?
-4. What would an architect change first?
-:::
-
-::: {.key}
-PMV is not a single-temperature comfort calculator. It is a multi-input heat-balance model that turns declared assumptions into a population-level prediction.
-:::
-
-## GH Bridge: Ladybug Comfort Route
-
-[Ladybug Tools](https://www.ladybug.tools/) gives Grasshopper/Rhino users a bridge into climate and comfort workflows.
-
-For Week 2, the relevant workflow is:
-
-::: {.equation-card}
-`Ta + MRT + RH + air speed + met + clo`
-
-`-> PMV / PPD or comfort map`
-
-`-> discomfort hours, spatial comparison, or design alternative`
-:::
-
-::: {.warning}
-The component can calculate quickly. It cannot choose the right input assumptions for you.
-:::
-
-## Ladybug Route: What To Export
-
-If students use Ladybug Tools later, ask them to document:
-
-- which comfort model or component they used;
-- the source of `Ta`, MRT, RH, and air speed;
-- metabolic rate and clothing assumptions;
-- whether the case is indoor, outdoor, mixed-mode, or naturally ventilated;
-- whether the output is point-in-time, annual hours, or a scenario comparison;
-- what the model does not see.
-
-::: {.artifact}
-GH output only becomes course evidence when the input assumptions and model limits are visible.
-:::
-
-## PMV Comfort Zones
-
-::: {.split}
-::: {}
-![](../assets/figures/pmv-psychrometric-chart.png){.img-frame}
-
-::: {.caption}
-PMV psychrometric representation, Wikimedia Commons.
-:::
-:::
-
-::: {}
-![](../assets/figures/pmv-temperature-rh-chart.png){.img-frame}
-
-::: {.caption}
-PMV temperature-RH representation, Wikimedia Commons.
-:::
-:::
-:::
-
-## Indoor Comfort Claim Systems
-
-Indoor comfort models answer different claims about bodies, rooms, and assumptions.
-
-::: {.key}
-Do not ask one metric to do every job. Comfort, heat stress, outdoor exposure, occupational safety, and perceived stuffiness are related but not identical claims.
-:::
-
-| Claim system | Inputs it cares about | Typical use | Main caution |
+| | A resource when... | A threat when... | What you draw |
 |---|---|---|---|
-| PMV / PPD | `Ta`, MRT, air speed, RH, metabolic rate, clothing | mechanically conditioned indoor comfort | population prediction, not individual truth |
-| Adaptive comfort | prevailing outdoor temperature, operative temperature, adaptation context | naturally ventilated or mixed-mode comfort | valid only within defined model conditions |
-| SET / two-node models | heat balance, clothing, activity, air, radiant, humidity | translating combined exposures to standard condition | stronger physiology assumptions |
+| **Sun** | it warms a winter room or lights a deep plan | it lands on west glass or a roof in summer | shade outside the glass |
+| **Wind** | it moves heat off the body | it brings in humid air or gusts | openings on two sides |
+| **Night air** | it cools the structure, late autumn to spring | it is too warm to help, June to September | a path for air past exposed mass |
+| **Dry air** | it dries the building, November to February | rarely, here | ventilated cavities and storage |
+| **Sky** | roofs and courts lose heat to a clear night sky | cloud and humidity block it | sky view from surfaces that need to cool |
 
-::: {.caption}
-These are comfort models, not full health-protection guarantees.
+## Humidity Changes What Heat Means
+
+::: {.split}
+::: {}
+Two locations can share the same air temperature but differ in evaporation potential.
+
+In humid air, sweat evaporation is less effective. In dry air, the same `Ta` can feel different and can stress the body differently.
 :::
-
-## Heat-Stress And Outdoor Claim Systems
-
-| Claim system | Inputs it cares about | Typical use | Main caution |
-|---|---|---|---|
-| Heat Index / humidity index | air temperature + humidity | public hot-humid warning language | usually shade/light-wind assumptions |
-| WBGT | wet bulb, globe temperature, dry bulb; sometimes workload | occupational, sports, heat-stress screening | screening index, not architectural diagnosis |
-| UTCI | air temperature, wind, humidity, radiation, clothing/activity assumptions | outdoor biometeorology and urban climate comparison | complex model; still not a design answer alone |
-
-::: {.warning}
-Outdoor indices often contain radiation and wind more explicitly than indoor comfort shortcuts. That is why shaded streets and exposed plazas cannot be reduced to air temperature.
-:::
-
-## Standards And Reference Bodies
-
-| Body / standard family | What it is commonly used for in this course |
-|---|---|
-| ASHRAE Standard 55 | indoor thermal environmental conditions for occupancy, including PMV and adaptive approaches |
-| ISO 7730 | PMV/PPD and local thermal discomfort evaluation |
-| ISO 7243 | WBGT-based heat stress assessment |
-| National weather agencies | public heat-index or apparent-temperature warning systems |
-| Occupational health agencies | workload, rest, hydration, exposure management, and heat-stress guidance |
-| UTCI consortium / biometeorology community | outdoor thermal climate comparison and urban microclimate interpretation |
-
-::: {.key}
-The architect's job is to choose the index that matches the claim, then state what that index cannot see.
-:::
-
-## What The Model Requires
-
-| Input | Architectural reading |
-|---|---|
-| air temperature | location, height, time, HVAC control |
-| mean radiant temperature | surfaces, glass, sun, shade, material |
-| air speed | fan, opening, diffuser, draft path, stagnant pocket |
-| relative humidity | evaporative potential, latent stress, dehumidification |
-| metabolic rate | activity, program, task |
-| clothing insulation | season, culture, expectation, control |
-
-::: {.warning}
-If a student cannot state the input assumptions, they should not overstate the comfort claim.
-:::
-
-## Adaptive Comfort As A Boundary
-
-![](../assets/figures/adaptive-comfort-chart.png){.img-frame}
-
-::: {.caption}
-Adaptive comfort chart source: Wikimedia Commons. The boundary links acceptable indoor operative temperature to prevailing outdoor temperature.
-:::
-
-## Adaptive Comfort As Search Space
-
-![](../assets/figures/adaptive-search-space.svg){.img-frame}
-
-::: {.key}
-The adaptive zone is useful because it bounds the plausible search space. It says: within this domain, extrapolation is more meaningful; outside it, the claim needs a different model or stronger evidence.
-:::
-
-## Machine-Learning Analogy
 
 ::: {.equation-card}
-Model output is reliable only inside a represented domain:
+Relative humidity:
 
-<div class="big-equation">x<sub>case</sub> &isin; X<sub>trained / validated / standardized</sub></div>
-:::
+$$
+RH = 100 \times \frac{p_v}{p_{sat}(T_a)}
+$$
 
-For architecture:
-
-- do not use PMV to answer every outdoor heat question;
-- do not use adaptive comfort for sealed mechanically conditioned assumptions without care;
-- do not use heat index to diagnose radiant asymmetry;
-- do not use UTCI as a facade-detail answer without spatial translation.
-
-::: {.activity}
-For your case, name the metric you would start with and one reason it might be the wrong metric.
-:::
-
-## A1 Link: Better Sampling
-
-::: {.activity}
-**Upgrade last week's A1 seed**
-
-For your chosen condition, add one body note:
-
-1. What is the person doing?
-2. How long are they there?
-3. What clothing or expectation seems plausible?
-4. Which heat-exchange term might dominate?
-:::
-
-::: {.artifact}
-This does not turn A1 into a full comfort-model submission. It makes the air/humidity map more honest.
-:::
-
-## Session 2: Diagnostic Round
-
-::: {.round-steps}
-::: {.round-step}
-**10 min - case scan.** Choose a design image where a body occupies a clear position: seat, desk, walkway, bed, bench, queue, or threshold.
-:::
-::: {.round-step}
-**5 min - Slack post.** Post the image and identify only the body position. Keep your suspected thermal mechanism hidden.
-:::
-::: {.round-step}
-**20-25 min - round-table guesses.** Classmates guess which heat-exchange pathway dominates and what design intervention would differ if another pathway dominated.
-:::
-::: {.round-step}
-**10-15 min - host reveal.** The host clarifies their actual concern and names which pathway the design currently addresses or ignores.
+`p_v` is water vapor pressure. `p_sat(T_a)` is saturation vapor pressure at the same air temperature.
 :::
 :::
 
-## Week 2 Hint Level
+## The Psychrometric Chart
 
-::: {.hint-card}
-Still generous.
+::: {.split-40}
+::: {}
+![](../assets/figures/psychrometric-chart-sealevel-si.svg){.img-frame}
 
-Guess through the body:
-
-- convection: air speed, fan, downdraft, still pocket;
-- radiation: hot/cold surface, sun patch, glass, sky view;
-- evaporation: humidity, sweat, dehumidification, clothing;
-- conduction: floor, seat, wall contact;
-- metabolism: activity and duration.
+::: {.caption}
+Psychrometric chart source: Wikimedia Commons.
+:::
 :::
 
-## Diagnostic Translation
+::: {}
+What to take from it:
 
-::: {.activity}
-After the host reveal, sketch one body in the selected condition and label the dominant heat-exchange pathway.
+- temperature is only one axis;
+- the curved lines are relative humidity;
+- cool a surface far enough and moisture condenses on it;
+- Hong Kong summers sit in the hot, wet corner.
 
-Then name the architectural lever and the competing constraint.
+::: {.warning}
+You do not need to memorize this. Remember that warm air at 80% humidity and warm air at 50% are different design problems.
+:::
+:::
 :::
 
-## Exit Artifact
+## A Typical Year Leaves Things Out
 
-::: {.artifact}
-Complete this sentence:
+Most weather files describe a typical year. That is useful for comparing designs, but the worst heatwaves are missing by definition.
 
-> If `_____` dominates the body's heat exchange, the design response should change by `_____`, but the competing constraint is `_____`.
-:::
+Before you use one, ask:
 
-## Carry Forward
+- Is my question about an ordinary week or a dangerous one?
+- Does it include the hot nights before the hot day?
+- Am I using sun, humidity and wind, or only temperature?
+- Which years was it made from?
 
-Next week we ask whether our sensing protocol can actually support the claim.
+## Worked Example: A West-Facing Studio
+
+| Question | What the file says | What it means |
+|---|---|---|
+| When does the sun arrive? | afternoons, when the air is already warmest | shade the west glass first |
+| Can we cool it at night? | July nights stay close to 28 °C | not in midsummer; yes from November to April |
+| Can wind help? | yes at the station, about 4 m/s on average | much less on a sheltered street; check two-sided openings |
+| When can we switch off? | November to April | make that season work without cooling |
 
 ::: {.key}
-The first course skill is not running software. It is knowing what a thermal claim would need before it deserves confidence.
+One resource, one threat, one design move. That is all a climate reading has to deliver.
+:::
+
+## Tools You Can Use
+
+| Route | Good for | Status |
+|---|---|---|
+| [Hong Kong climate summary](../starter_kits/hong-kong-climate/README.md) | the numbers and charts in these slides | ready |
+| [CBE Clima Tool](https://clima.cbe.berkeley.edu/) | reading any weather file in a browser | public |
+| Ladybug for Grasshopper | sun and wind on your own model | optional |
+| sAMY Grasshopper component | present and future Hong Kong files inside Rhino | **link update pending** |
+
+::: {.caption}
+Any route is fine, including a spreadsheet. The marks are for the reading, not the tool.
+:::
+
+## Break
+
+::: {.single-claim}
+Ten minutes. Sit with your A1 partner when you come back.
+:::
+
+## In Pairs: The Shared Reading {.activity}
+
+Draft five small panels. One chart or sketch and one sentence each.
+
+1. **Temperature:** day and night through the year
+2. **Moisture:** when the air is wet, when it is dry
+3. **Sun:** which facades and which months
+4. **Wind:** when it helps, when it does not
+5. **Nights:** when night air can cool a building
+
+::: {.notes}
+30 min. Each sentence must say what a designer should do, not what the chart shows. Panel 5 is the one most pairs get wrong.
+:::
+
+## Say What It Means
+
+| Describes the chart | Says what it means |
+|---|---|
+| "July is hot and humid." | "In July, opening the window at night will not cool this building." |
+| "Wind is mostly from the east." | "Open the east side, and check whether the tower next door blocks it." |
+| "Winter is mild." | "For four or five months this building should need no cooling at all." |
+
+::: {.key}
+Every panel needs the right-hand kind of sentence.
+:::
+
+## Jury Question {.activity}
+
+Join another pair. Take turns as critics.
+
+Pick their most confident sentence and ask:
+
+> "Which hours is that true for, and which is it not?"
+
+::: {.notes}
+10-15 min.
+:::
+
+## Before Session 3 {.checklist}
+
+- Finish the five panels with your partner.
+- Bring a site plan or section of your own project.
+- Look up what surrounds your site: height, paving, planting, water.
+
+::: {.caption}
+No class during Lunar New Year. Session 3 is the week of February 15. A1 is due that Friday, February 19.
 :::

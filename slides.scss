@@ -120,14 +120,14 @@ $presentation-line-height: 1.35 !default;
 
 .reveal .split {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: 1fr 1fr;
   gap: 0.55em;
   align-items: start;
 }
 
 .reveal .split-40 {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: 2fr 3fr;
   gap: 0.55em;
   align-items: start;
 }
@@ -139,11 +139,11 @@ $presentation-line-height: 1.35 !default;
 }
 
 .reveal .cards-3 {
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(3, 1fr);
 }
 
 .reveal .cards-4 {
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(4, 1fr);
 }
 
 .reveal .equation-card,
@@ -337,6 +337,19 @@ $presentation-line-height: 1.35 !default;
 
 .reveal .diagnostic-frame p {
   font-size: 0.9em;
+}
+
+/* When a whole slide is a task or checklist, colour the slide, not a box inside it. */
+.reveal .slides section.activity,
+.reveal .slides section.checklist,
+.reveal .slides section.equation-card,
+.reveal .slides section.key {
+  background: transparent;
+  border: 0;
+  max-width: none;
+  padding: 0.35em 0.1em;
+  font-size: inherit;
+  line-height: inherit;
 }
 
 @media (max-width: 900px) {

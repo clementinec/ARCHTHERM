@@ -1,6 +1,6 @@
 ---
-title: "Week 1 - Air Is Not Enough"
-subtitle: "Ta, RH, air speed, ventilation context, and the average-room trap"
+title: "Session 1 - What Will Heat Do To Your Project?"
+subtitle: "Hong Kong now and in the 2080s"
 format:
   revealjs:
     theme: [default, ../slides.scss]
@@ -14,334 +14,159 @@ format:
     code-tools: false
 ---
 
-# Week 1
+# Session 1
 
 Thermal Fields in Architecture
 
-**Air is not enough**
+**What will heat do to your project?**
 
-<span class="tag">A1 launch</span> <span class="tag action">spatial air field</span>
+<span class="tag">Climate</span> <span class="tag action">A1 issued</span>
 
-## Full-Semester Build
+## What You Leave With
 
 ::: {.progress-row}
 ::: {.active}
-A1 spatial air field
+A1 climate brief
 :::
 ::: {}
-A2 radiant exchange
+A2 radiant section
 :::
 ::: {}
-A3 temporal build-up
+A3 two climates
 :::
 ::: {}
-A4 design action
+A4 design move
 :::
 :::
+
+- **A climate page** for your own site
+- **A section** that explains the radiant heat around a person
+- **One room** tested in today's climate and a future one
+- **One design move** that you have tested and defended
 
 ::: {.key}
-The course starts by asking students to distrust one-number thermal claims. A room is not thermally comfortable because one thermostat says so.
+These are made for your thesis. By the end of April you should have its climate and thermal pages, and have practiced defending them.
 :::
 
-## The First Question
+## First Guess {.activity}
+
+It is 3 pm in July. The air in the room is 26 °C everywhere.
+
+- **Seat A** is beside a west-facing window, in the sun.
+- **Seat B** is four meters further in.
+
+Which seat feels hotter, by roughly how many degrees, and why?
+
+Three minutes, on paper. You get credit for trying. **Wrong answers are fine.**
+
+::: {.notes}
+5 min including a show of hands. Ask for the number as well as the seat. Photograph or collect the sheets for participation credit.
+:::
+
+## What The Thermometer Missed
+
+| | Seat A | Seat B |
+|---|---:|---:|
+| Air temperature | 26 °C | 26 °C |
+| Average temperature of the surfaces around the body | 36 °C | 26 °C |
+| Roughly what the body responds to | **31 °C** | **26 °C** |
+
+::: {.key}
+Same thermostat reading, about 5 °C apart at the body. That is before counting the sun landing directly on the person.
+:::
+
+::: {.caption}
+Illustrative numbers. In still air, the body responds to roughly the average of air and surrounding surface temperature. Session 5 explains why.
+:::
+
+## One Number Is Not A Condition
 
 **What does it mean to say a space is hot, cold, comfortable, stuffy, drafty, or risky?**
 
 ::: {.split}
 ::: {}
-Common claim:
+A claim from a crit:
 
-> "This studio is 24 C."
+> "This studio is 24 °C."
 
-Thermal reasoning question:
+The question to ask back:
 
-> Which position, height, time, humidity state, air speed, ventilation context, exposure, body, and activity does that number represent?
+> Where, at what hour, how humid, how much air movement, how much sun, and for whom?
 :::
 
 ::: {.artifact}
-**A1 output by Week 3**
+**What this course trains**
 
-Students make a spatial air field map with `Ta`, RH, air-movement observations, sampling points, an uncertainty note, one defensible claim, and one claim they cannot defend.
+Turning a claim like this into something you can draw, check and defend.
 :::
 :::
 
-## Air Temperature Is A Sample
+## Hong Kong, Now And Later
 
-::: {.equation-card}
-Spatial difference is already a thermal argument:
+| Hot nights in a typical year | |
+|---|---:|
+| 2020s | **35** |
+| 2080s, middle emissions | **85** |
+| 2080s, high emissions | **115** |
 
-$$
-\Delta T_a = T_{a,B} - T_{a,A}
-$$
-
-If `A` is the window seat and `B` is the shaded interior, the sign and magnitude of `\Delta T_a` tell us whether one room-temperature claim is hiding a spatial field.
-:::
-
-::: {.activity}
-**Artifact move**
-
-Draw a plan or section. Mark 3-5 positions. Give each position a `Ta` value, an RH value, and a time stamp.
-:::
-
-## From Points To Thermal Field
-
-![](../assets/figures/thermal-field-contour-map.svg){.img-frame}
+A **hot night** is one when the temperature never falls below 28 °C.
 
 ::: {.caption}
-Course-authored contour example. The sampled points stay visible because the smooth field is an interpolation, not a direct measurement everywhere.
+Median of five climate models, from Hong Kong sAMY typical-year weather files (Guo and He, 2026). Use the change between decades. These are not forecasts for a particular year.
 :::
 
-## What A Field Map Adds
-
-::: {.activity}
-A point map answers:
-
-> What did we measure here?
-
-A field map asks:
-
-> What spatial pattern might connect those measurements, and where does that pattern matter architecturally?
+::: {.notes}
+The 2020s value is 35 for the middle scenario and 38 for the high one. Ask what a night like this does to a flat without air conditioning before moving on.
 :::
 
-::: {.warning}
-Heat maps are powerful because they look certain. For A1, students must state whether a gradient is measured, interpolated, assumed, or only diagrammed.
-:::
-
-## Humidity Changes The Meaning Of Heat
-
-::: {.split}
-::: {}
-Two locations can share the same air temperature but differ in evaporation potential.
-
-In humid air, sweat evaporation is less effective. In dry air, the same `Ta` can feel different and can stress the body differently.
-:::
-
-::: {.equation-card}
-Relative humidity:
-
-$$
-RH = 100 \times \frac{p_v}{p_{sat}(T_a)}
-$$
-
-`p_v` is water vapor pressure. `p_sat(T_a)` is saturation vapor pressure at the same air temperature.
-:::
-:::
-
-## Psychrometric Reading
-
-::: {.split-40}
-::: {}
-![](../assets/figures/psychrometric-chart-sealevel-si.svg){.img-frame}
-
-::: {.caption}
-Psychrometric chart source: Wikimedia Commons.
-:::
-:::
-
-::: {}
-What this figure gives students:
-
-- dry-bulb temperature as only one axis;
-- relative humidity as a state relation, not decoration;
-- wet-bulb and moisture content as signals of evaporative stress;
-- a reason Hong Kong thermal claims cannot ignore humidity.
-
-::: {.warning}
-The point is not to memorize the chart in Week 1. The point is to see that air has more than one thermally relevant coordinate.
-:::
-:::
-:::
-
-## Air Has More Than One Coordinate
-
-::: {.equation-card}
-An air-based thermal claim needs more than dry-bulb temperature:
-
-$$
-\text{air state for design}
-\approx
-\left[T_a,\ RH,\ v_a,\ \text{ventilation context}\right]
-$$
-
-where `v_a` is local air speed at the occupied position.
-:::
-
-::: {.key}
-Week 1 does not ask students to solve the whole airflow field. It asks them to stop pretending air temperature alone describes the condition.
-:::
-
-## Stagnant Air Is A Thermal Condition
-
-Same `Ta`, same RH, different experience:
-
-- air does not remove heat from the body effectively;
-- sweat evaporation may feel weaker in humid air;
-- moisture and odors can linger;
-- a corner, alcove, deep plan, or blocked path can become a local pocket;
-- the room average may look acceptable while the occupied position does not.
-
-::: {.artifact}
-For A1, students can mark air movement qualitatively: still, weak, noticeable, fan-driven, diffuser-driven, cross-flow, or draft-prone.
-:::
-
-## Air Movement Can Help Or Hurt
-
-::: {.equation-card}
-Convective heat exchange increases when air speed increases:
-
-$$
-q_{conv} \approx h_c(v_a)A(T_{skin}-T_a)
-$$
-
-`h_c` rises with air speed, but the consequence depends on air temperature, humidity, clothing, activity, and body location.
-:::
-
-::: {.warning}
-Warm breeze can support cooling. Cold unwanted air movement can become draft discomfort. Air speed is not automatically good or bad.
-:::
-
-## Week 1 Intervention: Move Air Deliberately
-
-The first intervention students can understand is not complicated:
-
-> increase, redirect, or localize air velocity.
-
-| Move | Helps when | Can fail when |
-|---|---|---|
-| fan or local breeze | body needs convective / evaporative relief | air is too cold, too humid, or poorly aimed |
-| cross-flow path | stagnant pocket needs removal | outdoor air imports heat, moisture, noise, or pollution |
-| diffuser adjustment | draft or bypass flow is visible | air mixes at the sensor but misses the body |
-| program relocation | body can move to the better air path | the design simply displaces the burden |
-
-::: {.key}
-Week 1 gives one understandable action: move air. Week 2 asks what that does to the body and when comfort or heat-stress indices support the claim.
-:::
-
-## Ventilation Is Not Cooling
-
-Increasing outdoor air can improve perceived air quality and dilute pollutants.
-
-It may also add:
-
-- sensible heat load when outdoor air is hot;
-- latent load when outdoor air is humid;
-- local draft near openings or diffusers;
-- uneven exposure if the airflow path bypasses occupied areas.
-
-::: {.key}
-Ventilation, air movement, cooling, and comfort overlap, but they are not the same design claim.
-:::
-
-## Moisture Is Not One Problem
-
-Moisture becomes useful only when students can name the problem type.
-
-| Moisture problem | What to look for | First action family |
-|---|---|---|
-| humid heat stress | high RH, dew point, wet bulb, weak evaporative cooling | shade, air movement, lower MRT, cool refuge |
-| latent load | outdoor air or occupancy adds moisture | ventilation timing, dehumidification, desiccant concept, zoning |
-| stagnant humid pocket | deep plan, closet, corner, weak mixing | fan assist, cross-flow, exhaust path, program shift |
-| condensation risk | cold surface near dew point | insulation, thermal bridge reduction, surface warming, vapor control |
-| mold / material risk | persistent dampness, porous surfaces, shaded storage | drying path, material choice, drainage, maintenance access |
-| comfort misread | `Ta` looks fine but space feels sticky | RH/dew-point check, air speed, MRT check, body activity note |
-
-::: {.warning}
-The course will revisit moisture, but the question stays bounded: which row are you in, and which intervention family actually acts on that mechanism?
-:::
-
-## Air-Based Cooling Primer
-
-![](../assets/figures/vapor-compression-cycle.svg){.img-frame}
-
-::: {.caption}
-Course-authored schematic. The cycle helps explain why many buildings start by conditioning air, while thermal experience still depends on humidity, air movement, surfaces, radiation, and position.
-:::
-
-## What AC Can Miss
+## Why Nights Matter
 
 ::: {.cards-3}
 ::: {.example}
-**Stagnant corner**
+**The building**
 
-The system may condition return air while an occupied pocket remains weakly mixed.
+Concrete and masonry warmed during the day can only cool if the night air is cooler.
 :::
 
 ::: {.example}
-**Draft path**
+**The body**
 
-A diffuser or leakage path can overcool one body position while the room average looks normal.
+Sleep is when people recover from a hot day.
 :::
 
 ::: {.example}
-**Radiant load**
+**The strategy**
 
-Cool air may not remove one-sided heat from glass, sun, pavement, or warm surfaces.
+Opening the windows at night only works if the night is cool.
 :::
+:::
+
+::: {.key}
+The longest run of hot nights grows from about 7 in the 2020s to about 10 in the 2080s with middle emissions, and about 27 with high emissions.
+:::
+
+## Your Building Will Be There
+
+A building that opens in 2032 turns 50 in 2082.
+
+::: {.key}
+You are designing for the climate at the end of its life as well as the one at the start.
 :::
 
 ::: {.activity}
-Week 1 question: which of these is visible in your case image, and which would need measurement?
+Write down the year your thesis project would turn 50.
 :::
 
-## GH Bridge: Butterfly / OpenFOAM
+## Three Things You Cannot Be Sure Of
 
-If the design claim is about where air moves, [Butterfly / OpenFOAM](https://www.ladybug.tools/butterfly.html) can provide a Grasshopper bridge later.
-
-::: {.equation-card}
-`Rhino / GH geometry`
-
-`-> Butterfly case setup`
-
-`-> OpenFOAM solver`
-
-`-> velocity / pressure field`
-
-`-> occupied-zone interpretation`
-:::
-
-::: {.warning}
-Butterfly is not a Week 1 requirement. It is a route for questions about stagnant pockets, drafts, courtyard flushing, fan effects, or opening strategies.
-:::
-
-## Butterfly Route: What Must Be Declared
-
-Before trusting an airflow image, document:
-
-- opening and inlet/outlet assumptions;
-- boundary conditions;
-- fan, heat source, or buoyancy assumptions;
-- mesh and solver setup;
-- where the body is located;
-- what the model does not include.
+| Uncertain | The question | When we work on it |
+|---|---|---|
+| **The climate** | How hot will it get, and how often? | Sessions 1-3 |
+| **The person** | Who is in the room, and what can they cope with? | Sessions 4-6 |
+| **The building** | What does the evidence actually show? | Sessions 7-9 |
 
 ::: {.key}
-No boundary condition, no airflow claim. A beautiful CFD image is not evidence by itself.
-:::
-
-## Worked Example: Studio Perimeter
-
-::: {.split}
-::: {}
-An architecture student says:
-
-> "The desk near the curtain wall is always uncomfortable."
-
-Possible readings:
-
-- higher `Ta` near the facade;
-- higher RH because air is stagnant;
-- solar gain through glass;
-- warm surface radiation;
-- no air movement;
-- draft from diffuser or leakage path;
-- expectation or task duration.
-:::
-
-::: {.artifact}
-**A1 only takes the first step.**
-
-This week we do not solve the whole condition. We map whether the air, humidity, and air-movement field supports the claim.
-:::
+Sessions 10-12 are your decision. You do not need certainty to make a good one. You need to know what you are unsure about.
 :::
 
 ## Hidden Defaults
@@ -349,99 +174,115 @@ This week we do not solve the whole condition. We map whether the air, humidity,
 | Default | What it hides | Architectural consequence |
 |---|---|---|
 | one room | perimeter/core, height, threshold, exterior edge | plan and section matter |
-| one body | clothing, age, activity, sensitivity | occupant profile matters |
+| one body | clothing, age, activity, health | who the space is for matters |
 | one hour | morning, afternoon, heatwave, shoulder season | time matters |
-| one sensor | placement, height, logging interval | evidence protocol matters |
+| one sensor | placement, height, logging interval | how you measured matters |
 | one air speed | stagnant pockets, drafts, bypass flow | ventilation path matters |
-| one model | missing variables, calibration, weather assumptions | uncertainty matters |
+| one weather file | extreme years, future years | the climate you choose matters |
 
-## A1 Visual Grammar
+## The Semester
 
-![](../assets/figures/air-rh-field-map.svg){.img-frame}
-
-::: {.caption}
-Original course diagram. The map is intentionally simple: location plus `Ta/RH` plus claim limit.
-:::
-
-## Session 2: Diagnostic Round
-
-![](../assets/figures/diagnostic-round-workflow.svg){.img-frame}
+| Sessions | Dates | Block | You make |
+|---|---|---|---|
+| 1-3 | Jan 25 - Feb 19 | **Climate** | A1 Climate brief |
+| 4-6 | Feb 22 - Mar 19 | **Body** | A2 Radiant section |
+| 7-9 | Mar 22 - Apr 9 | **Building** | A3 Same room, two climates |
+| 10-12 | Apr 12 - Apr 30 | **Decision** | A4 One design move |
 
 ::: {.caption}
-The host reveals the diagnosis only after classmates make educated guesses.
+No class during Lunar New Year (Feb 6-12) or Reading Week (Mar 8-13). Sessions 10-12 are live online consultations in small groups.
 :::
 
-## Session 2 Timebox
+## How You Are Marked
 
-::: {.round-steps}
-::: {.round-step}
-**10 min - case scan.** Choose your own studio project or an existing design. Use one plan, section, rendering, or site photo.
-:::
-::: {.round-step}
-**5 min - Slack post.** Post the image with minimal context: project type, location or climate, and where the body might be.
-:::
-::: {.round-step}
-**20-25 min - round-table guesses.** Classmates guess where `Ta/RH` may vary, why, and what design feature may already mitigate or worsen it.
-:::
-::: {.round-step}
-**10-15 min - host reveal.** The host explains the actual concern, the evidence they have, the mitigation they believe exists, and what remains uncertain.
-:::
+| Task | Weight | The marker asks | Weight |
+|---|---:|---|---:|
+| First guesses (try 7 of 9) | 5% | Is the mechanism right? | 30% |
+| A1 Climate brief | 20% | Is the evidence honest? | 25% |
+| A2 Radiant section | 20% | Does it matter for the design? | 30% |
+| A3 Same room, two climates | 20% | Does the drawing explain it? | 15% |
+| A4 One design move | 35% | | |
+
+::: {.key}
+The same four questions apply to A1, A2, A3 and A4. Software skill earns nothing by itself.
 :::
 
-## Week 1 Hint Level
+## Using Your Thesis Project
 
-::: {.hint-card}
-Hints are generous this week.
+- Use one project all semester. Your thesis is ideal.
+- Tell me which project it is in A1.
+- This course marks the thermal argument, not the studio design.
+- What you submit here must be new work made for this course.
+- No suitable project? Use the Hong Kong room provided.
 
-Guess using these lenses:
+## Break
 
-- facade edge, roof, floor, threshold, courtyard, shaded interior;
-- high/low `Ta`;
-- high/low RH;
-- stagnant air pocket;
-- sensor location that could mislead the claim.
+::: {.single-claim}
+Ten minutes. When you come back, have one section or plan of your project in front of you.
 :::
 
-## Diagnostic Translation
+## On Your Project: Mark The Heat {.activity}
 
-::: {.activity}
-The class is not judging whether the design is good or bad. The class is practicing thermal reading.
+On your section or plan, mark:
 
-For every guess, name:
+1. **Red:** where the sun lands between 2 and 5 pm in summer.
+2. **Orange:** where someone stays for more than an hour.
+3. **Blue:** where heat can leave at night.
 
-1. the suspected problem spot;
-2. the mechanism;
-3. the design feature that might help;
-4. the competing constraint.
+Circle any place where red and orange overlap and there is no blue nearby.
+
+::: {.notes}
+25 min. Walk the room. Students without a project use the Hong Kong room. If a plan has no section yet, sketch one now.
 :::
 
-## Exit Artifact
+## Places Worth A Second Look
 
-::: {.artifact}
-Write a 4-line A1 seed:
+| If your project has... | Ask |
+|---|---|
+| west or east glass | who sits behind it in the afternoon or morning? |
+| a top floor under a roof slab | what is it like at 10 pm? |
+| a deep plan | how does air reach the middle? |
+| a covered outdoor route | is it shaded at the hour people use it? |
+| a paved plaza | what does the ground feel like at 6 pm? |
+| a cool lobby | could it be a refuge on a hot day? |
 
-1. My case image is...
-2. The suspected `Ta/RH` difference is...
-3. The design feature that may matter is...
-4. The air-movement condition seems...
-5. The claim I cannot yet defend is...
-:::
+## Jury Question {.activity}
 
-## What Carries Forward
+Swap drawings with a neighbor. You are the critic.
 
-::: {.progress-row}
-::: {.active}
-A1 spatial air field
-:::
-::: {}
-A2 radiant exchange
-:::
-::: {}
-A3 temporal build-up
-:::
-::: {}
-A4 design action
-:::
+Ask one question that starts:
+
+> "What happens to the person at `_____` when `_____`?"
+
+Write it on their drawing. Then swap back.
+
+::: {.notes}
+15 min. Take three examples in front of the class. The aim is a question the student cannot yet answer.
 :::
 
-Next week: the body enters the diagram. Air and humidity matter because the body must exchange heat with a space.
+## Your Thermal Question {.activity}
+
+Finish this sentence. It will guide your whole semester.
+
+> In `[space]`, what happens to `[who]` when `[hour, season or event]`, and what in the design controls it?
+
+::: {.example}
+In the top-floor reading room, what happens to elderly visitors on the third hot afternoon in a row, and is it the roof or the glass that controls it?
+:::
+
+## A1 Climate Brief: Due February 19 {.activity}
+
+**In pairs:** a shared reading of Hong Kong's climate, now and later.
+
+**On your own:** one spread showing what it means for your site.
+
+::: {.caption}
+Full brief on the [Assignments](../assignments.qmd) page. We build the shared part in Session 2 and your own spread in Session 3.
+:::
+
+## Before Session 2 {.checklist}
+
+- Choose the project you will use all semester.
+- Bring your thermal question, typed, in one sentence.
+- Find a partner for the shared part of A1.
+- Read the Olgyay excerpt.

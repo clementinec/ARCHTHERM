@@ -1,6 +1,6 @@
 ---
-title: "Week 12 - Thermal Fields Jury"
-subtitle: "Synthesis, defense, and final mechanism-informed intervention"
+title: "Session 12 - Defend It"
+subtitle: "Final defenses in small groups, live online"
 format:
   revealjs:
     theme: [default, ../slides.scss]
@@ -14,159 +14,127 @@ format:
     code-tools: false
 ---
 
-## Jury Purpose
+# Session 12
 
-The final jury tests whether a student can make and defend one mechanism-informed thermal design intervention under uncertainty.
+Defend it
 
-The expected outcome is not a universal solution. It is a bounded architectural claim with evidence, mechanism, validation, and limits.
+**What should the design change, and how do you know?**
 
-:::{.key}
-The final package answers: what should the architect change, why, and under what limits?
+<span class="tag action">Decision</span> <span class="tag">Live online</span> <span class="tag radiant">A4 due April 30</span>
+
+## Today
+
+::: {.progress-row}
+::: {}
+A1 climate brief
+:::
+::: {}
+A2 radiant section
+:::
+::: {}
+A3 two climates
+:::
+::: {.active}
+A4 design move
+:::
 :::
 
-## Presentation Order
+| Time | What happens |
+|---|---|
+| First 10 minutes | Everyone together: how it runs |
+| Next 100 minutes | Defenses in your groups. I join each group for about 25 minutes. |
+| Last 10 minutes | Everyone together: what changed |
 
-Use this sequence:
-
-1. the condition
-2. the evidence
-3. the heterogeneity
-4. the failure mode
-5. the design action ladder
-6. the minimum found action or censored result
-7. the roll-forward validation note
-8. the architectural proposal
-9. the uncertainty statement
-10. what should be tested next
-
-## Final Evidence Stack
-
-The jury should see a chain, not separate assignments.
-
-| Evidence layer | Artifact | Role in A4 |
-|---|---|---|
-| condition | photo, plan, section, body position | defines the claim boundary |
-| spatial air field | $T_a + RH$ map | shows heterogeneity |
-| radiant exchange | surface, MRT, or radiant proxy card | explains body heat exchange |
-| temporal build-up | time-series and threshold | shows duration, lag, or accumulation |
-| action ladder | found/censored table | tests sufficiency |
-| roll-forward note | changed stress assumption | tests robustness |
-
-## Design Claim Formula {.equation-card}
-
-A final claim should be compact enough to defend:
-
-$$
-\text{claim}
-=
-\text{condition}
-+ \text{mechanism}
-+ \text{evidence}
-+ \text{action}
-+ \text{limit}
-$$
-
-Example structure:
-
-For this occupied condition, the dominant thermal burden is caused by this mechanism, shown by these artifacts, reduced by this design action, and limited by this uncertainty.
-
-## What Counts As Convincing
-
-A convincing jury presentation:
-
-- names the occupied position and time window
-- distinguishes air, radiant, operative, and humidity evidence
-- uses at least one portable equation correctly
-- reports accumulated exposure, not only peak temperature
-- shows a bounded action ladder
-- states found, censored, or unresolved outcome
-- includes roll-forward validation
-- owns uncertainty without abandoning the claim
-
-## What Counts As Weak
-
-Weak final arguments usually:
-
-- treat a single temperature as the whole condition
-- show a plot without a threshold or mechanism
-- rely on software authority instead of evidence
-- change weather, design, and target at the same time
-- hide censored or unsupported results
-- propose a broad redesign instead of one bounded action
-- omit reproducibility information
-
-:::{.caption}
-The jury should reward clarity of reasoning, not visual density or tool difficulty.
+::: {.key}
+Three minutes to present. Three minutes of questions. One section on screen.
 :::
 
-## Jury Activity: Final A4 Presentation {.activity}
-
-Deliver the final five-minute thermal design jury presentation.
-
-**Artifact:** final A4 mechanism-informed intervention with condition board, A1/A2/A3 evidence, design action ladder, roll-forward validation note, uncertainty statement, reproducibility capsule, and architectural proposal.
-
-**A4 mapping:** this is the final assessed synthesis. It demonstrates that the design action follows from spatial, radiant, temporal, and validation evidence.
-
-:::{.artifact}
-Final package route: [A4 Reproducibility Capsule](../starter_kits/reproducibility-capsule/README.md). Use it to make the evidence inputs, boundaries, thresholds, rerun steps, and limits inspectable.
+::: {.notes}
+Groups defend in turn while the instructor is present: six minutes per student, so 16 students fill the 100 minutes. With more, ask a guest or advisor to chair a second room. Guests and advisors join a group, not the whole session.
 :::
 
-## Jury Activity: Next-Test Note {.activity}
+## Your Three Minutes
 
-After the presentation, write the next-test note before revising the final submission.
+1. **The person and the place** (20 seconds)
+2. **What fails, now and later** (40 seconds)
+3. **The move, before and after** (60 seconds)
+4. **What it achieves, and what it does not** (40 seconds)
+5. **What you would ask or test next** (20 seconds)
 
-**Artifact:** a short note with one claim to keep, one claim to narrow, one uncertainty to state more clearly, and one future test that would strengthen the action.
+## Questions You Should Expect
 
-**A4 mapping:** this note becomes the final "what should be tested next" element of the intervention package.
+- Which heat does this act on?
+- How do you know that number? Was it measured, simulated or assumed?
+- Who is still too hot after your move?
+- What if the future is hotter than your file?
+- What did you give up to do this?
+- What would change your mind?
 
-## Questions The Jury Can Ask
+::: {.key}
+"I don't know, but here is how I would find out" is a strong answer.
+:::
 
-Good questions should locate the evidence:
+## While Other Groups Defend {.activity}
 
-- Which figure proves the condition is spatially uneven?
-- Which surface, solar, or MRT evidence explains the radiant burden?
-- Which time window produces the temporal failure?
-- Which action first reaches the target, or why is the result censored?
-- What happens when the weather window changes?
-- What is outside the claim?
-- What would you test next if this became a studio or practice decision?
+Finish the memo with a partner.
 
-## Final Submission Checklist {.checklist}
+1. Swap one-page memos.
+2. Underline the sentence that says **what changes in the design**. If you cannot find it, tell them.
+3. Circle every number. Is each one marked measured, simulated or assumed?
+4. Write one question you would ask as the consultant.
 
-Submit:
+## How A4 Is Marked
 
-- final boards or slide package
-- design action memo
-- roll-forward validation note
-- uncertainty statement
-- reproducibility capsule
-- source files or exported tables needed to inspect the figures
+| Question | In A4, that means |
+|---|---|
+| Is the mechanism right? (30%) | the move acts on the heat that causes the failure |
+| Is the evidence honest? (25%) | the same line and hours before and after, a hotter test, a real limit |
+| Does it matter for the design? (30%) | the section changed, or you show why it should not |
+| Does the drawing explain it? (15%) | the before and after are clear without the memo |
 
-Every figure needs a title, units, time window, threshold where relevant, and a short caption explaining the design consequence.
+## Final Package {.checklist}
 
-## Course Synthesis
+By **Friday, April 30**:
 
-The course started by rejecting the average-room claim.
+- before and after section
+- one-page memo to an environmental consultant
+- your test in a hotter future year, with the count
+- consultation log, Sessions 10 to 12
+- the data or file behind each figure, so someone else can check it
 
-It ends with a different design habit:
+::: {.caption}
+The [checking template](../starter_kits/reproducibility-capsule/README.md) helps with the last item. One page is enough.
+:::
 
-- sample the field
-- separate air, radiant, humidity, and temporal evidence
-- expose assumptions
-- test sufficiency
-- report found, censored, or unresolved results
-- validate the action under changed stress
-- translate the result into one architectural decision
+## What You Can Now Do
 
-## Closing Statement
+- Read a climate, now and later, and say what it means for a section
+- Draw what heat does to a person, not only to a thermometer
+- Compare one room in two climates, and count the difference
+- Propose one move, test it, and say honestly what it does not fix
 
-Thermal design under uncertainty is not the absence of judgment.
+::: {.key}
+These pages are yours. Put them in the thesis.
+:::
 
-It is a way to make judgment visible:
+## Last Question {.activity}
 
-- what was measured or simulated
-- what was assumed
-- what changed
-- what remained risky
-- what action follows
-- what should be tested next
+Five minutes, anonymous.
+
+1. What in your **thesis** is different because of this course?
+2. Which session helped most? Which could go?
+3. What should next year's students know on day one?
+
+::: {.notes}
+Compare question 1 with the Session 6 answers. Keep both for the course review.
+:::
+
+## Thank You
+
+::: {.single-claim}
+You will rarely be certain about the climate, the person or the model. You can still make a good decision, and say what it rests on.
+:::
+
+::: {.caption}
+With your permission, selected A1 and A4 pages go into a shared class booklet on heat in Hong Kong.
+:::
