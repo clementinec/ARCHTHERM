@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 470" role="img" aria-label="Plan of a flat where a portable air conditioner cools the bedroom and heats the study">
+<rect width="1180" height="470" fill="#ffffff"/>
+<defs><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b34838"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#626a74"/></marker></defs>
+<rect x="40" y="40" width="560" height="360" fill="#e3eef4"/><rect x="600" y="40" width="540" height="360" fill="#f6dcd5"/>
+<path d="M40 40H1140V400H40Z" fill="none" stroke="#15171a" stroke-width="10"/><path d="M600 40V205M600 265V400" stroke="#15171a" stroke-width="10"/>
+<rect x="80" y="165" width="180" height="120" rx="8" fill="#fff" stroke="#15171a" stroke-width="2.5"/><rect x="92" y="180" width="42" height="90" rx="6" fill="#dfe5ea" stroke="#15171a" stroke-width="2"/>
+<rect x="950" y="165" width="150" height="70" rx="4" fill="#fff" stroke="#15171a" stroke-width="2.5"/><circle cx="1025" cy="268" r="22" fill="#fff" stroke="#15171a" stroke-width="2.5"/>
+<rect x="430" y="190" width="90" height="90" rx="8" fill="#15171a"/>
+<text x="475" y="242" font-size="26" fill="#fff" font-weight="700" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">AC</text>
+<path d="M520 235H700" stroke="#b9bec4" stroke-width="34"/><path d="M520 235H700" stroke="#8d949c" stroke-width="34" stroke-dasharray="3 9"/>
+<path d="M712 235H845" stroke="#b34838" stroke-width="13" marker-end="url(#r)"/>
+<path d="M290 235H415" stroke="#b34838" stroke-width="9" marker-end="url(#r)"/>
+<path d="M475 372V292" stroke="#626a74" stroke-width="4" marker-end="url(#g)"/>
+<text x="70" y="92" font-size="24" fill="#15171a" font-weight="700" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">BEDROOM</text>
+<text x="70" y="124" font-size="21" fill="#15171a" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">cool enough to sleep</text>
+<text x="1110" y="92" font-size="24" fill="#15171a" font-weight="700" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif">STUDY</text>
+<text x="1110" y="124" font-size="21" fill="#15171a" font-weight="400" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif">too hot to work</text>
+<text x="345" y="205" font-size="21" fill="#8f3225" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">2.5 kW of heat</text>
+<text x="462" y="350" font-size="21" fill="#4a515a" font-weight="600" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif">+ 1 kW of electricity</text>
+<text x="775" y="205" font-size="21" fill="#8f3225" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">3.5 kW of heat</text>
+<text x="590" y="445" font-size="19" fill="#626a74" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Round numbers for a small portable unit. The hose passes through the wall between the two rooms.</text>
+</svg>

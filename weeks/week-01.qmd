@@ -1,6 +1,6 @@
 ---
 title: "Session 1 - What Will Heat Do To Your Project?"
-subtitle: "Hong Kong now and in the 2080s"
+subtitle: "Why heat is a design problem now"
 format:
   revealjs:
     theme: [default, ../slides.scss]
@@ -22,6 +22,95 @@ Thermal Fields in Architecture
 
 <span class="tag">Climate</span> <span class="tag action">A1 issued</span>
 
+::: {.notes}
+Plan for 110 minutes. Why this course: 10. Two seats: 12. Hong Kong nights: 8. Paris and the traded room: 26. Your building, the semester and marking: 8. Break: 10. Mark the heat: 18. Jury question: 8. Thermal question and A1: 7. If you run late, skip Fifty Years Later and Three Hot Spots first.
+:::
+
+## The Rooms Under The Roof {.photo background-image="../assets/cases/s01-paris-zinc-attics.jpg" background-size="cover" background-position="40% 50%" aria-label="Paris roof covered in gray zinc sheets, with a row of small attic windows, two roof windows and chimneys."}
+
+::: {.place}
+Attic rooms under zinc roofs, Paris
+:::
+
+Nearly 15,000 people died in France in the August 2003 heat. Among older people living at home, those with a bedroom right under the roof had about four times the odds of dying.
+
+::: {.look}
+Find the windows. What is between those bedrooms and the sun?
+:::
+
+::: {.credit}
+Image: [besopha](https://commons.wikimedia.org/wiki/File:Fameux_toits_en_zinc_de_Paris.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Cropped.
+:::
+
+::: {.notes}
+Start here, before any course information. The figure is an odds ratio of 4.1, from 259 matched pairs in Paris, Orléans, Tours and Val-de-Marne. It shows a link, not proof of a cause. The photo shows typical Paris attic rooms, not homes from the study. Session 2 comes back to the summer of 2003.
+:::
+
+## Heat Is Already Here
+
+::: {.cards-3}
+::: {.example}
+**The world**
+
+About **489,000** heat-related deaths a year, 2000 to 2019.
+:::
+::: {.example}
+**France**
+
+**5,764** more deaths than normal between June 17 and July 2, 2026. This is a first estimate.
+:::
+::: {.example}
+**Hong Kong**
+
+Deaths rise by about **8%** on the day after five hot nights in a row.
+:::
+:::
+
+::: {.key}
+The heat arrives from outside. The building decides how much of it reaches the person, and for how long.
+:::
+
+::: {.caption}
+Sources: [World Health Organization, 2024](https://www.who.int/news/item/25-07-2024-united-nations-secretary-general-calls-for-global-action-on-extreme-heat); [Santé publique France, 2026](https://www.santepubliquefrance.fr/en/press/5764-excess-deaths-france-during-heat-wave-june-17-july-2); [Ho et al., 2017](https://doi.org/10.1007/s00484-017-1383-4).
+:::
+
+::: {.notes}
+Some students may know someone affected, so take this slide slowly. The World Health Organization calls heat stress the leading cause of weather-related deaths. The French count is for the areas and days under heat alert, all causes, 36% above normal; two thirds were aged 75 or older. A hot night in Hong Kong never falls below 28 °C. The Hong Kong figure is 7.99% for all causes, and the same study found no significant link with runs of hot days.
+:::
+
+## Three Lines On A Drawing
+
+| The decision | What the evidence says | We work on it in |
+|---|---|---|
+| A bedroom right under the roof | About **4 times** the odds of dying, for older people at home in France in 2003 | Sessions 2 and 4 |
+| Where the air conditioners blow their heat | Paris streets **0.5 °C** warmer, and **2 °C** if that heat doubled (model) | Session 3 |
+| Shade outside the glass, and a better roof | Night heat cut by about **half** in our simulated Hong Kong room | Sessions 7 to 9 |
+
+::: {.key}
+None of these is only an engineer's choice. Each one starts as a line on an architect's drawing. That is why this course exists.
+:::
+
+::: {.caption}
+Sources: [Bretin et al., 2005](https://invs.santepubliquefrance.fr/en/climat/fortes-chaleurs-canicule/reportsummary/study-risk-factors-death-among-older-adults-living-home-during-august-2003-heat-wave-july-2004); [de Munck et al., 2013](https://bibliotheque.meteo.fr/pub/DOC00018024-how-much-can-air-conditioning-increase-air-tempera.html); the course's [Hong Kong room](../starter_kits/same-room-two-climates/README.md).
+:::
+
+::: {.notes}
+Read one row aloud and ask who in the project team decided it. The French result is a comparison between people who died and similar people who did not, so it shows a link, not proof of a cause. The Paris street figures come from a model that compares the city with and without air conditioning, and the effect is larger at night. The Hong Kong room is simulated, not measured.
+:::
+
+## The Course In Four Questions
+
+| | The question | What an architect controls | Sessions |
+|---|---|---|---|
+| **Climate** | How hot will it get, how often and for how long? | which climate you design for | 1-3 |
+| **Body** | Who is in the room, and what reaches them? | sun, surfaces, air and time | 4-6 |
+| **Building** | What does the room do with the heat? | roof, facade, openings and mass | 7-9 |
+| **Decision** | What would you change, and does it hold up? | one design move | 10-12 |
+
+::: {.key}
+You will never be certain about the climate, the person or the building. This course is about making a good decision anyway.
+:::
+
 ## What You Leave With
 
 ::: {.progress-row}
@@ -39,13 +128,15 @@ A4 design move
 :::
 :::
 
-- **A climate page** for your own site
-- **A section** that explains the radiant heat around a person
-- **One room** tested in today's climate and a future one
-- **One design move** that you have tested and defended
+| You make | You can use it |
+|---|---|
+| **A climate page** for your own site | in your thesis site analysis |
+| **A section** of the radiant heat around a person | when a critic asks "what is it like to sit there?" |
+| **One room** in today's climate and a future one | to brief an environmental consultant |
+| **One design move**, tested and defended | in your final review and your portfolio |
 
 ::: {.key}
-These are made for your thesis. By the end of April you should have its climate and thermal pages, and have practiced defending them.
+All four are made for your thesis, and finished by the end of April.
 :::
 
 ## First Guess {.activity}
@@ -135,32 +226,6 @@ The question to ask back:
 
 Turning a claim like this into something you can draw, check and defend.
 :::
-:::
-
-## One House, Many Temperatures
-
-:::: {.keyfig}
-![](../assets/cases/s01-khmer-house-thermal.jpg){fig-alt="Timber house with a thatched lower roof, next to a thermal image of the same wall. The roof is white and red, the wall is yellow and green, and the window openings are blue."}
-
-::: {}
-::: {.place}
-Timber house, Cambodia, 2006
-:::
-
-The camera's single reading is 40 °C. The roof is close to 50 °C, and the window openings are far cooler. No single number describes this house.
-
-::: {.look}
-Find the 40.0 label. What does it leave out?
-:::
-
-::: {.credit}
-Image: [Cam42](https://commons.wikimedia.org/wiki/File:Cambo_626.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
-:::
-:::
-::::
-
-::: {.notes}
-A thermal camera reads surfaces, not air. Use the color bar on the right, which runs from 31 to about 50 °C.
 :::
 
 ## Hong Kong, Now And Later
@@ -261,6 +326,86 @@ Which one, and why?
 2 min. Ungraded, and any answer counts for the 5%. No single right answer. The window helps if it is cooler outside than in, which is often true under a hot roof. A fan cools the person, not the room. The roof removes a cause. We come back to these in Sessions 4, 7 and 8.
 :::
 
+## The Heat Has To Go Somewhere {.photo background-image="../assets/cases/s01-ac-hose-tape.jpg" background-size="cover" background-position="50% 50%" aria-label="Close view of a ribbed white exhaust hose, patched with tape, bending from a portable air conditioner to a window."}
+
+::: {.place}
+Exhaust hose of a portable unit in a school, Iloilo, Philippines, 2024
+:::
+
+Paris does not allow air conditioners on street facades. A portable one usually needs no permission, just a hose through a half-open window. Then hot air comes back in.
+
+::: {.look}
+What is the tape trying to stop?
+:::
+
+::: {.credit}
+Image: [Curpharar](https://commons.wikimedia.org/wiki/File:Portable_air_conditioner_tube_at_a_school.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+Say that the photo is from a school in the Philippines, not Paris; the machine is the same kind. The City of Paris asks for shared cooling systems first, and rules out units on the street side. Work on other facades needs permission, and usually the agreement of the other owners. In the week of June 8 to 14, 2026, air-conditioner sales in France were reported to be about seven times those of a year earlier.
+:::
+
+## What If The Hose Goes Next Door?
+
+![](../assets/figures/traded-room.svg){.img-frame fig-alt="Plan of a two-room flat. A portable air conditioner takes 2.5 kilowatts of heat out of the bedroom, adds 1 kilowatt of electricity, and blows 3.5 kilowatts through a hose into the study."}
+
+::: {.key}
+One room gets cool because another gets too hot to use. The flat has traded **space** for **cooling**.
+:::
+
+::: {.notes}
+3 min. This is a thought experiment with round numbers for a small portable unit, so say so. 3.5 kW is like two electric heaters running in the study. The flat as a whole gets hotter, because the electricity also ends up as heat. The hose also blows out air from the bedroom, so warm air leaks in to replace it. Add your own Paris story here.
+:::
+
+## The Room You Gave Up {.activity}
+
+In groups of three or four. Use this flat, or a plan from your own project.
+
+1. **Which room do you give up,** and at what hours?
+2. **What is that room now?** Who loses the most?
+3. **You are the architect.** Do you design for this trade, or design so that nobody has to make it? Draw **one move**.
+
+::: {.key}
+Report back with one drawing and one sentence.
+:::
+
+::: {.notes}
+10 min in groups, then 3 min for two reports. Push with: What if the flat has only one room? Does the heat reach the neighbor through the wall? Could the hot room dry clothes or store things? Does the trade change between day and night? Accepting the trade can lead to a buffer room, a shaft for hot air, or one shared cool room on each floor. Refusing it leads to shade, a better roof and night air. Both are good answers.
+:::
+
+## A Room Kept For Hot Nights {.photo background-image="../assets/cases/s01-sleeping-porch.jpg" background-size="cover" background-position="30% 50%" aria-label="Bright corner room with a single bed, green blinds and windows along two walls."}
+
+::: {.place}
+Sleeping porch, Eleanor Roosevelt's house, Hyde Park, New York
+:::
+
+This trade was planned from the start. Before air conditioning, some American houses had a sleeping porch: a second place for the bed, with windows on several sides.
+
+::: {.look}
+When is this room useful, and when is it wasted space?
+:::
+
+::: {.credit}
+Image: [Rolf Müller](https://commons.wikimedia.org/wiki/File:EleanorRooseveltNationalHistoricSite_SleepingPorch_2007_02.jpg), [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/). Cropped.
+:::
+
+::: {.notes}
+Compare it with the groups' answers. Here the plan gives heat its own room, instead of losing one by accident. Sleeping porches were also promoted for fresh air and health. Session 9 has another one, on the roof of the White House.
+:::
+
+## What Is Climate Stress, To You? {.activity}
+
+On your own, two minutes. Finish these sentences:
+
+> Climate stress is `_____`. I have seen it when `_____`.
+
+Then compare with a neighbor. Did you describe the **weather**, the **person** or the **building**?
+
+::: {.notes}
+4 min. No right answer. Ask for a show of hands for each of the three. Most people start with the weather. Point out that giving up a room is climate stress too, and it appears in the plan, not on a thermometer. Session 4 gives heat stress a precise meaning for the body.
+:::
+
 ## Your Building Will Be There
 
 A building that opens in 2032 turns 50 in 2082.
@@ -291,39 +436,6 @@ Image: [CHi PSLAI aomma](https://commons.wikimedia.org/wiki/File:HK_Tai_Hang_Lai
 
 ::: {.notes}
 Same arithmetic as the slide before: 1976 plus 50 is about now, and 2032 plus 50 is 2082. The Observatory averaged 0.6 hot nights a year in 1884-1913 and 30.1 in 1996-2025.
-:::
-
-## Three Things You Cannot Be Sure Of
-
-| Uncertain | The question | When we work on it |
-|---|---|---|
-| **The climate** | How hot will it get, and how often? | Sessions 1-3 |
-| **The person** | Who is in the room, and what can they cope with? | Sessions 4-6 |
-| **The building** | What does the evidence actually show? | Sessions 7-9 |
-
-::: {.key}
-Sessions 10-12 are your decision. You do not need certainty to make a good one. You need to know what you are unsure about.
-:::
-
-## Hidden Defaults
-
-| Default | What it hides | Architectural consequence |
-|---|---|---|
-| one room | perimeter/core, height, threshold, exterior edge | plan and section matter |
-| one body | clothing, age, activity, health | who the space is for matters |
-| one hour | morning, afternoon, heatwave, shoulder season | time matters |
-| one sensor | placement, height, logging interval | how you measured matters |
-| one air speed | stagnant pockets, drafts, bypass flow | ventilation path matters |
-| one weather file | extreme years, future years | the climate you choose matters |
-
-## Quick Question: Which Default Is Yours? {.activity}
-
-Look at your own project. Which of these defaults is it using right now?
-
-Point to the place on your drawing where that would go wrong first.
-
-::: {.notes}
-2 min. Ungraded, and any answer counts for the 5%. Take two answers. If nobody offers one, ask who has drawn their building at night.
 :::
 
 ## The Semester
@@ -378,7 +490,7 @@ On your section or plan, mark:
 Circle any place where red and orange overlap and there is no blue nearby.
 
 ::: {.notes}
-25 min. Walk the room. Students without a project use the Hong Kong room. If a plan has no section yet, sketch one now.
+15 min. Walk the room. Students without a project use the Hong Kong room. If a plan has no section yet, sketch one now.
 :::
 
 ## Places Worth A Second Look
@@ -433,26 +545,6 @@ Images, left to right: [J. Carmichael](https://commons.wikimedia.org/wiki/File:S
 Link each picture to its row in the table. Ask for the hour when each place is at its worst.
 :::
 
-## A Bank That Gives Away Shade {.photo background-image="../assets/cases/s01-hsbc-plaza.jpg" background-size="cover" background-position="60% 50%" aria-label="Open ground floor beneath the HSBC building, with a glass ceiling, two long escalators and people crossing the plaza."}
-
-::: {.place}
-HSBC Main Building, Foster, Hong Kong, 1986
-:::
-
-The base of the bank is lifted, so the ground below is an open public plaza. The building itself is the shade, and air can move through from the street.
-
-::: {.look}
-Who could use this space on a hot day without buying anything?
-:::
-
-::: {.credit}
-Image: [Wpcpey](https://commons.wikimedia.org/wiki/File:HSBC_Main_Building_GF_Plaza_2017.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
-:::
-
-::: {.notes}
-Use it for the last row of the table: a refuge does not have to be an air-conditioned lobby. Ask what the ground floor of each project gives to the street.
-:::
-
 ## Jury Question {.activity}
 
 Swap drawings with a neighbor. You are the critic.
@@ -464,7 +556,7 @@ Ask one question that starts:
 Write it on their drawing. Then swap back.
 
 ::: {.notes}
-15 min. Take three examples in front of the class. The aim is a question the student cannot yet answer.
+8 min. Take two examples in front of the class. The aim is a question the student cannot yet answer.
 :::
 
 ## Your Thermal Question {.activity}
