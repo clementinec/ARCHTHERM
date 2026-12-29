@@ -12,12 +12,14 @@ Openly licensed pictures used in the slides and course pages. Slides may show th
 | `p-climate-harbour-sun.jpg` | A person sits by the seaside during a heatwave in Hong Kong | Hong Kong Free Press | CC BY 4.0 | <https://commons.wikimedia.org/wiki/File:A_person_sits_by_the_seaside_during_a_heatwave_in_Hong_Kong.jpg> |
 | `p-decision-bench-shade.jpg` | An empty bench by the seaside is cast in the shadows during a sunny heatwave in Hong Kong | Hong Kong Free Press | CC BY 4.0 | <https://commons.wikimedia.org/wiki/File:An_empty_bench_by_the_seaside_is_cast_in_the_shadows_during_a_sunny_heatwave_in_Hong_Kong.jpg> |
 | `p-index-kowloon-july-2022.jpg` | 2022年7月-九龍全貌 | 建園春秋 | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:2022%E5%B9%B47%E6%9C%88-%E4%B9%9D%E9%BE%8D%E5%85%A8%E8%B2%8C.jpg> |
+| `s01-ac-hose-tape.jpg` | Portable air conditioner tube at a school | Curpharar | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Portable_air_conditioner_tube_at_a_school.jpg> |
 | `s01-covered-walkway.jpg` | Ping Shek Estate Covered Walkway | Exploringlife | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Ping_Shek_Estate_Covered_Walkway.jpg> |
 | `s01-hsbc-plaza.jpg` | HSBC Main Building GF Plaza 2017 | Wpcpey | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:HSBC_Main_Building_GF_Plaza_2017.jpg> |
-| `s01-khmer-house-thermal.jpg` | Cambo 626 | Cam42 | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:Cambo_626.jpg> |
 | `s01-lai-tak-tsuen.jpg` | HK Tai Hang Lai Tak Tsuen Road Bus Terminus view January 2021 SSG | CHi PSLAI aomma | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:HK_Tai_Hang_Lai_Tak_Tsuen_Road_Bus_Terminus_view_January_2021_SSG.jpg> |
 | `s01-monster-building-ac.jpg` | Dense city living, Hong Kong (48429963527) | Romain Pontida | CC BY-SA 2.0 | <https://commons.wikimedia.org/wiki/File:Dense_city_living,_Hong_Kong_(48429963527).jpg> |
 | `s01-paris-roof-sleepers.jpg` | La chaleur à Paris [hommes dormant sur les toits] : [photographie de presse] / [Agence Rol | Agence Rol; Bibliothèque nationale de France | Public domain | <https://commons.wikimedia.org/wiki/File:La_chaleur_%C3%A0_Paris_(hommes_dormant_sur_les_toits)_-_btv1b6920610v.jpg> |
+| `s01-paris-zinc-attics.jpg` | Fameux toits en zinc de Paris | besopha | CC BY 2.0 | <https://commons.wikimedia.org/wiki/File:Fameux_toits_en_zinc_de_Paris.jpg> |
+| `s01-sleeping-porch.jpg` | EleanorRooseveltNationalHistoricSite SleepingPorch 2007 02 | Rolf Müller | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:EleanorRooseveltNationalHistoricSite_SleepingPorch_2007_02.jpg> |
 | `s01-spinlab-seats.jpg` | Indoor layout of Room A, SPINLab (Figure 1b, cropped) | Hsing-Yun Huang et al., Energies 17(6), 1388 | CC BY 4.0 | <https://www.mdpi.com/1996-1073/17/6/1388> |
 | `s01-statue-square-paving.jpg` | Hong Kong (2017) - 009 | Another Believer | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Hong_Kong_(2017)_-_009.jpg> |
 | `s01-top-floor-roofs.jpg` | Sham Shui Po rooftops | J. Carmichael | Public domain | <https://commons.wikimedia.org/wiki/File:Sham_Shui_Po_rooftops.JPG> |
