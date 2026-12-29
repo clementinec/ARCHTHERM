@@ -30,11 +30,12 @@ The numbers and charts behind Sessions 1 to 3 and A1. Use them if you do not wan
 
 40 Hong Kong weather files: five climate models, two scenarios, four decades. They were made with the sAMY method (Guo and He, 2026, *Energy and Buildings* 364, 117508).
 
-**The weather files and the Grasshopper component are not here yet: link update pending.**
+**The weather files are not here yet: link update pending. The sAMY Grasshopper plug-in is tentative (TBU).**
 
 ## Limits To State In A1
 
 - These are **typical** years. The worst heatwaves are left out by design.
+- **They run low on hot nights.** The files give about 35 a year for the 2020s. The Hong Kong Observatory counted [50](https://www.hko.gov.hk/en/wxinfo/pastwx/2020/ywx2020.htm), [61](https://www.hko.gov.hk/en/wxinfo/pastwx/2021/ywx2021.htm), [52](https://www.hko.gov.hk/en/wxinfo/pastwx/2022/ywx2022.htm), [56](https://www.hko.gov.hk/en/wxinfo/pastwx/2023/ywx2023.htm), [50](https://www.hko.gov.hk/en/wxinfo/pastwx/2024/ywx2024.htm) and [54](https://www.hko.gov.hk/en/wxinfo/pastwx/2025/ywx2025.htm) in 2020 to 2025.
 - In testing against station records, the files gave Hong Kong only about three-quarters of the station's hottest hours. Real extremes are likely to be hotter.
 - The climate-model cells nearest Hong Kong are partly over sea, which softens the warming.
 - They describe an open station, not your street.

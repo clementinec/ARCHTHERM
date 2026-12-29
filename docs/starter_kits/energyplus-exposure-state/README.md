@@ -5,7 +5,7 @@ format:
     code-tools: false
 ---
 
-This kit gives A3 a runnable simulation route without making EnergyPlus installation the assignment.
+An example of how a simulation is set up and run, for students who want to go further. It uses a generic building and made-up weather, so **do not use its numbers in A3**. For A3, use the [Hong Kong room](../same-room-two-climates/README.md).
 
 Use it in two ways:
 
@@ -52,32 +52,17 @@ The kit makes these assumptions inspectable:
 | heating setpoint | is the model carrying a control assumption that matters? |
 | cooling output, if present | where does the system mask or reveal thermal burden? |
 
-## A3 Use
+## Using It With Your Own Model
 
-For A3, students can use the checked CSV directly.
+Example only. Do not use these numbers in A3 or A4.
 
-Minimum A3 transformation:
+If you build your own Honeybee or EnergyPlus model, the same steps apply:
 
-1. choose a variable: air temperature, operative temperature, or another justified output;
-2. declare a threshold;
-3. count exceedance hours or degree-hours across the two-week window;
-4. add the boundary table;
-5. write a mechanism note explaining whether the pattern is driven by weather, service, storage, exposure, or model limits.
-
-This is enough for a defensible temporal build-up audit. Rerunning EnergyPlus is optional.
-
-## A4 Use
-
-For A4, this kit can become a seed rather than a final answer.
-
-Possible extensions:
-
-- change the evaluation window;
-- compare the checked CSV with a student-generated Honeybee or EnergyPlus export;
-- hold the threshold fixed and test one design assumption;
-- use the plot as a model-limit example when explaining why a studio project needs a different boundary.
-
-The final claim must stay bounded. A stock model can teach exposure-state reasoning; it cannot prove a student's building performs.
+1. choose a variable, such as operative temperature;
+2. set your line;
+3. count the hours and degree-hours above it;
+4. fill in the boundary table;
+5. write one sentence on what drives the pattern, and one on what the model cannot show.
 
 ## Optional Local Run
 

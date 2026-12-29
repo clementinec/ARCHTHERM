@@ -5,7 +5,7 @@ format:
     code-tools: false
 ---
 
-This kit fills the A1 spatial half of the course.
+Use this kit in A2 if you want to map your climate walk readings.
 
 It turns sampled air temperature and relative humidity points into an interpolated field hypothesis, while keeping the measured points visible. The purpose is not to pretend the whole room was measured. The purpose is to make sampling, interpolation, and spatial uncertainty explicit.
 
@@ -13,7 +13,7 @@ It turns sampled air temperature and relative humidity points into an interpolat
 
 | File | Use |
 |---|---|
-| [`sample_points.csv`](sample_points.csv) | editable A1 sample-point template |
+| [`sample_points.csv`](sample_points.csv) | editable sample-point template |
 | [`ta_rh_idw_notebook.py`](ta_rh_idw_notebook.py) | runnable notebook-style script |
 | [`ta_rh_idw_notebook.ipynb`](ta_rh_idw_notebook.ipynb) | Jupyter wrapper for the same workflow |
 | [`outputs/ta_rh_idw_grid.csv`](outputs/ta_rh_idw_grid.csv) | gridded `Ta/RH` field generated from the sample points |
@@ -39,9 +39,9 @@ Optional settings:
 A1_POINTS_CSV="sample_points.csv" A1_IDW_POWER=2.0 python ta_rh_idw_notebook.py
 ```
 
-## A1 Use
+## Using It In A2
 
-Minimum A1 transformation:
+At a minimum:
 
 1. replace `sample_points.csv` with your measured or curated points;
 2. run the notebook;
@@ -51,7 +51,7 @@ Minimum A1 transformation:
 
 ## What To Claim
 
-Acceptable A1 claims:
+Acceptable claims:
 
 - the sampled field suggests a warmer facade-adjacent zone;
 - RH and `Ta` do not necessarily peak at the same location;

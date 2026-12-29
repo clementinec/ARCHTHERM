@@ -147,13 +147,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span class="menu-text">Resources</span></a>
   </li>  
 </ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/"> <i class="bi bi-github" role="img" aria-label="GitHub">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-</ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
@@ -347,7 +340,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul>
   <li><a href="#files" id="toc-files" class="nav-link active" data-scroll-target="#files">Files</a></li>
   <li><a href="#run" id="toc-run" class="nav-link" data-scroll-target="#run">Run</a></li>
-  <li><a href="#a1-use" id="toc-a1-use" class="nav-link" data-scroll-target="#a1-use">A1 Use</a></li>
+  <li><a href="#using-it-in-a2" id="toc-using-it-in-a2" class="nav-link" data-scroll-target="#using-it-in-a2">Using It In A2</a></li>
   <li><a href="#what-to-claim" id="toc-what-to-claim" class="nav-link" data-scroll-target="#what-to-claim">What To Claim</a></li>
   <li><a href="#grasshopper-bridge" id="toc-grasshopper-bridge" class="nav-link" data-scroll-target="#grasshopper-bridge">Grasshopper Bridge</a></li>
   </ul>
@@ -375,7 +368,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>This kit fills the A1 spatial half of the course.</p>
+<p>Use this kit in A2 if you want to map your climate walk readings.</p>
 <p>It turns sampled air temperature and relative humidity points into an interpolated field hypothesis, while keeping the measured points visible. The purpose is not to pretend the whole room was measured. The purpose is to make sampling, interpolation, and spatial uncertainty explicit.</p>
 <section id="files" class="level2">
 <h2 class="anchored" data-anchor-id="files">Files</h2>
@@ -389,7 +382,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tbody>
 <tr class="odd">
 <td><a href="sample_points.csv"><code>sample_points.csv</code></a></td>
-<td>editable A1 sample-point template</td>
+<td>editable sample-point template</td>
 </tr>
 <tr class="even">
 <td><a href="ta_rh_idw_notebook.py"><code>ta_rh_idw_notebook.py</code></a></td>
@@ -427,9 +420,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Optional settings:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="va">A1_POINTS_CSV</span><span class="op">=</span><span class="st">"sample_points.csv"</span> <span class="va">A1_IDW_POWER</span><span class="op">=</span>2.0 <span class="ex">python</span> ta_rh_idw_notebook.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="a1-use" class="level2">
-<h2 class="anchored" data-anchor-id="a1-use">A1 Use</h2>
-<p>Minimum A1 transformation:</p>
+<section id="using-it-in-a2" class="level2">
+<h2 class="anchored" data-anchor-id="using-it-in-a2">Using It In A2</h2>
+<p>At a minimum:</p>
 <ol type="1">
 <li>replace <code>sample_points.csv</code> with your measured or curated points;</li>
 <li>run the notebook;</li>
@@ -440,7 +433,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="what-to-claim" class="level2">
 <h2 class="anchored" data-anchor-id="what-to-claim">What To Claim</h2>
-<p>Acceptable A1 claims:</p>
+<p>Acceptable claims:</p>
 <ul>
 <li>the sampled field suggests a warmer facade-adjacent zone;</li>
 <li>RH and <code>Ta</code> do not necessarily peak at the same location;</li>

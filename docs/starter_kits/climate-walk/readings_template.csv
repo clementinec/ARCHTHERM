@@ -1,0 +1,10 @@
+group,date,sky,visit,time,spot,material,sun_or_shade,surface_temp_C,air_temp_C,surface_minus_air_C,heat_given_off_W_per_m2,wind,how_it_feels,notes
+,,,1,about 15:00,1 concrete in sun,,,,,,,,,
+,,,1,about 15:00,2 concrete in shade,,,,,,,,,
+,,,1,about 15:00,3 your choice,,,,,,,,,
+,,,2,about 18:00,1 concrete in sun,,,,,,,,,
+,,,2,about 18:00,2 concrete in shade,,,,,,,,,
+,,,2,about 18:00,3 your choice,,,,,,,,,
+,,,3,about 21:00,1 concrete in sun,,,,,,,,,
+,,,3,about 21:00,2 concrete in shade,,,,,,,,,
+,,,3,about 21:00,3 your choice,,,,,,,,,

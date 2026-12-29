@@ -147,13 +147,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span class="menu-text">Resources</span></a>
   </li>  
 </ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/"> <i class="bi bi-github" role="img" aria-label="GitHub">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-</ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
@@ -348,8 +341,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#files" id="toc-files" class="nav-link active" data-scroll-target="#files">Files</a></li>
   <li><a href="#what-this-demonstrates" id="toc-what-this-demonstrates" class="nav-link" data-scroll-target="#what-this-demonstrates">What This Demonstrates</a></li>
   <li><a href="#variables-to-inspect" id="toc-variables-to-inspect" class="nav-link" data-scroll-target="#variables-to-inspect">Variables To Inspect</a></li>
-  <li><a href="#a3-use" id="toc-a3-use" class="nav-link" data-scroll-target="#a3-use">A3 Use</a></li>
-  <li><a href="#a4-use" id="toc-a4-use" class="nav-link" data-scroll-target="#a4-use">A4 Use</a></li>
+  <li><a href="#using-it-with-your-own-model" id="toc-using-it-with-your-own-model" class="nav-link" data-scroll-target="#using-it-with-your-own-model">Using It With Your Own Model</a></li>
   <li><a href="#optional-local-run" id="toc-optional-local-run" class="nav-link" data-scroll-target="#optional-local-run">Optional Local Run</a></li>
   <li><a href="#grasshopper-honeybee-bridge" id="toc-grasshopper-honeybee-bridge" class="nav-link" data-scroll-target="#grasshopper-honeybee-bridge">Grasshopper / Honeybee Bridge</a></li>
   </ul>
@@ -377,7 +369,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>This kit gives A3 a runnable simulation route without making EnergyPlus installation the assignment.</p>
+<p>An example of how a simulation is set up and run, for students who want to go further. It uses a generic building and made-up weather, so <strong>do not use its numbers in A3</strong>. For A3, use the <a href="../../starter_kits/same-room-two-climates/README.html">Hong Kong room</a>.</p>
 <p>Use it in two ways:</p>
 <ol type="1">
 <li><strong>Checked-output route:</strong> inspect the provided CSV and chart.</li>
@@ -502,30 +494,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tbody>
 </table>
 </section>
-<section id="a3-use" class="level2">
-<h2 class="anchored" data-anchor-id="a3-use">A3 Use</h2>
-<p>For A3, students can use the checked CSV directly.</p>
-<p>Minimum A3 transformation:</p>
+<section id="using-it-with-your-own-model" class="level2">
+<h2 class="anchored" data-anchor-id="using-it-with-your-own-model">Using It With Your Own Model</h2>
+<p>Example only. Do not use these numbers in A3 or A4.</p>
+<p>If you build your own Honeybee or EnergyPlus model, the same steps apply:</p>
 <ol type="1">
-<li>choose a variable: air temperature, operative temperature, or another justified output;</li>
-<li>declare a threshold;</li>
-<li>count exceedance hours or degree-hours across the two-week window;</li>
-<li>add the boundary table;</li>
-<li>write a mechanism note explaining whether the pattern is driven by weather, service, storage, exposure, or model limits.</li>
+<li>choose a variable, such as operative temperature;</li>
+<li>set your line;</li>
+<li>count the hours and degree-hours above it;</li>
+<li>fill in the boundary table;</li>
+<li>write one sentence on what drives the pattern, and one on what the model cannot show.</li>
 </ol>
-<p>This is enough for a defensible temporal build-up audit. Rerunning EnergyPlus is optional.</p>
-</section>
-<section id="a4-use" class="level2">
-<h2 class="anchored" data-anchor-id="a4-use">A4 Use</h2>
-<p>For A4, this kit can become a seed rather than a final answer.</p>
-<p>Possible extensions:</p>
-<ul>
-<li>change the evaluation window;</li>
-<li>compare the checked CSV with a student-generated Honeybee or EnergyPlus export;</li>
-<li>hold the threshold fixed and test one design assumption;</li>
-<li>use the plot as a model-limit example when explaining why a studio project needs a different boundary.</li>
-</ul>
-<p>The final claim must stay bounded. A stock model can teach exposure-state reasoning; it cannot prove a student’s building performs.</p>
 </section>
 <section id="optional-local-run" class="level2">
 <h2 class="anchored" data-anchor-id="optional-local-run">Optional Local Run</h2>
